@@ -7,7 +7,9 @@
     { name: 'Mahe', exam: 'cdip', hash: '368c0eafc2fbd8da7ea98c0d0429b1e3292c4ef7914eeb6e47a11fa1c26b184d' },
     { name: 'Rahul', exam: 'cdip', hash: '45878fb4be730f671a50907dcdc8c4f78a5ea05cc4b586d98200e55c274c6f84' },
     { name: 'Meera', exam: 'absite', hash: '9367fb73c9f1d87053a4e03c77c288b804df94197be67706401a2751aa4bc496' },
-    { name: 'Pooja', exam: 'absite', hash: '130400b0812eda744d8376680827ebb819dbe1103fd9241dd5bb9140f7c1c57d' }
+    { name: 'Pooja', exam: 'absite', hash: '130400b0812eda744d8376680827ebb819dbe1103fd9241dd5bb9140f7c1c57d' },
+    // `layout: 'qst'` swaps the study tabs for the Qstream tests demo in qst.js.
+    { name: 'qst', exam: 'absite', layout: 'qst', hash: '3764469bf3831fd08a186948aab4cb45c9f3b25184de15ed9abb795040f84ba0' }
   ];
   // Each user studies for one focus exam. It decides the content in Learn, the domains and the goal.
   var EXAMS = {
@@ -36,6 +38,7 @@
   var content = null; // the signed-in user's focus exam content
   var exam = null;
   var user = null;
+  var qst = false; // true while the signed-in user has the Qstream tests layout
   var progress = Core.emptyProgress();
   var tab = 'learn';
   var login = { selected: null, failed: false };
@@ -59,6 +62,8 @@
     user = account.name;
     exam = EXAMS[account.exam];
     content = library[account.exam];
+    qst = account.layout === 'qst';
+    if (qst) Qst.init({ library: library, exams: EXAMS, user: user, store: store });
     loadProgress();
   }
   function loadProgress() {
@@ -426,7 +431,7 @@
   function startSession() {
     tab = 'learn';
     learn = newLearn();
-    nextItem();
+    if (!qst) nextItem();
   }
 
   // ---- Render ------------------------------------------------------------
@@ -436,9 +441,20 @@
   function render(keepScroll) {
     if (!library) { app.innerHTML = '<p class="empty">Loading...</p>'; return; }
     if (!user) {
+      document.body.classList.remove('wide');
       app.innerHTML = loginHTML();
       var input = document.getElementById('passcode');
       if (input) input.focus();
+      return;
+    }
+    document.body.classList.toggle('wide', qst);
+    if (qst) {
+      var pane = document.querySelector('.qs-main');
+      var top = keepScroll && pane ? pane.scrollTop : 0;
+      var page = keepScroll ? window.scrollY : 0;
+      app.innerHTML = Qst.html();
+      document.querySelector('.qs-main').scrollTop = top;
+      window.scrollTo(0, page);
       return;
     }
     var view = tab === 'learn' ? learnHTML() : tab === 'analytics' ? analyticsHTML() : settingsHTML();
@@ -460,6 +476,11 @@
     if (!el) return;
     var action = el.getAttribute('data-action');
     var keepScroll = false;
+    if (qst && action !== 'signout') {
+      var done = Qst.act(action, el);
+      if (done) render(!done.top);
+      return;
+    }
     switch (action) {
       case 'pick': login.selected = el.getAttribute('data-name'); login.failed = false; break;
       case 'tab':
@@ -471,7 +492,7 @@
       case 'reveal': if (learn.kind !== 'c' || learn.revealed) return; learn.revealed = true; keepScroll = true; break;
       case 'know': answerCard(true); break;
       case 'dontknow': answerCard(false); break;
-      case 'signout': user = null; exam = null; content = null; store('absite.user', null); progress = Core.emptyProgress(); break;
+      case 'signout': user = null; qst = false; exam = null; content = null; store('absite.user', null); progress = Core.emptyProgress(); break;
       default: return;
     }
     render(keepScroll);
@@ -481,7 +502,7 @@
   var touch = null;
   app.addEventListener('touchstart', function (event) {
     var el = event.target.closest('.card');
-    if (!el || tab !== 'learn' || learn.kind !== 'c' || !learn.revealed) { touch = null; return; }
+    if (!el || qst || tab !== 'learn' || learn.kind !== 'c' || !learn.revealed) { touch = null; return; }
     var t = event.touches[0];
     touch = { x: t.clientX, y: t.clientY, dx: 0, dy: 0, el: el };
   }, { passive: true });
@@ -510,7 +531,7 @@
 
   // Keyboard on a computer: Space reveals, Right arrow = Know, Left arrow = Don't know.
   document.addEventListener('keydown', function (event) {
-    if (!user || tab !== 'learn' || learn.kind !== 'c' || !learn.item) return;
+    if (!user || qst || tab !== 'learn' || learn.kind !== 'c' || !learn.item) return;
     if (event.target && event.target.tagName === 'INPUT') return;
     if (!learn.revealed && (event.key === ' ' || event.key === 'Enter')) { learn.revealed = true; }
     else if (learn.revealed && event.key === 'ArrowRight') { answerCard(true); }

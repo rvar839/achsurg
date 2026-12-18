@@ -24,6 +24,9 @@ Do not create empty or filler commits to pad the graph.
 - The web app gives each user a focus exam (`USERS` and `EXAMS` in `web/app.js`): ABSITE or CDIP.
   CDIP content lives in `tools/cdip_questions.py` and `tools/cdip_cards.py` and is built for the web app only.
   Focus exams, exam domains and the rate-of-improvement analytics are not in the iPhone app yet.
+- A user with `layout: 'qst'` in `USERS` gets the Qstream tests demo instead of the study tabs: a sidebar with
+  Qstream (sources and test generation), Current (unfinished tests) and Completed (scores and review).
+  It lives in `web/qst.js`, is web only, and saves tests in the browser under `absite.qst.<user>`.
 - Scoring, scheduling and analytics exist twice and must stay in step:
   `web/core.js` and `Absite/Core/*.swift`.
 - Never put a plain-text passcode in the repo. Users are stored as SHA-256 of `absite.v1:` + passcode.
