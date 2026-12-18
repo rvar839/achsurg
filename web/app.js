@@ -19,7 +19,6 @@
   var tab = 'learn';
   var login = { selected: null, failed: false };
   var learn = newLearn();
-  var settings = { confirmReset: false };
 
   // ---- Storage -----------------------------------------------------------
 
@@ -281,13 +280,7 @@
       main: '<div class="label section">Account</div><div class="panel">' +
         '<div class="row"><span>Signed in as</span><b>' + esc(user) + '</b></div><hr>' +
         '<button class="link" data-action="signout">Sign out</button></div>' +
-        '<div class="label section">Progress</div><div class="panel">' +
-        (settings.confirmReset
-          ? '<p>Reset all progress? This cannot be undone.</p><div class="row">' +
-            '<button class="link" data-action="reset-cancel">Cancel</button>' +
-            '<button class="link bad" data-action="reset-confirm">Reset</button></div>'
-          : '<button class="link bad" data-action="reset">Reset my progress</button>') +
-        '</div><p class="muted small">Progress is saved in this browser on this device. Use the same browser each time, and avoid private browsing.</p>' +
+        '<p class="muted small">Progress is saved in this browser on this device. Use the same browser each time, and avoid private browsing.</p>' +
         '<div class="label section">About</div><div class="panel">' +
         '<a class="link" href="privacy.html">Privacy Policy</a><hr><a class="link" href="support.html">Support</a></div>'
     };
@@ -365,7 +358,6 @@
       case 'pick': login.selected = el.getAttribute('data-name'); login.failed = false; break;
       case 'tab':
         tab = el.getAttribute('data-tab');
-        settings.confirmReset = false;
         if (tab === 'learn' && !learn.item) nextItem();
         break;
       case 'choose': choose(Number(el.getAttribute('data-index'))); keepScroll = true; break;
@@ -374,11 +366,6 @@
       case 'know': answerCard(true); break;
       case 'dontknow': answerCard(false); break;
       case 'signout': user = null; store('absite.user', null); progress = Core.emptyProgress(); break;
-      case 'reset': settings.confirmReset = true; keepScroll = true; break;
-      case 'reset-cancel': settings.confirmReset = false; keepScroll = true; break;
-      case 'reset-confirm':
-        progress = Core.emptyProgress(); save(); settings.confirmReset = false; startSession(); tab = 'settings';
-        break;
       default: return;
     }
     render(keepScroll);
