@@ -230,14 +230,16 @@
   function cardHTML(card) {
     var state = progress.cards[card.id];
     var points = (card.points && card.points.length ? card.points : [card.extra]);
+    // Key-term cards hide the term and keep their two bullets on show as clues.
+    var term = card.kind === 'term';
+    var list = '<ul class="points">' + points.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul>';
     var html = '<div class="card' + (learn.revealed ? ' revealed' : '') + '" data-action="reveal">' +
       '<div class="row">' + chip(card) +
       '<span class="tag ' + (card.fromMissed ? 'warn' : 'muted') + '">' +
       (card.fromMissed ? 'Missed question' : !state ? 'New' : state.lapses ? 'Relearning' : 'Review') + '</span></div>' +
-      '<p class="cloze-text">' + clozeHTML(card.text, learn.revealed, card.target) + '</p>' +
-      (learn.revealed
-        ? '<ul class="points">' + points.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul>'
-        : '<p class="hint">Tap to reveal</p>') + '</div>';
+      '<p class="cloze-text' + (term ? ' term' : '') + '">' + clozeHTML(card.text, learn.revealed, card.target) + '</p>' +
+      (learn.revealed || term ? list : '') +
+      (learn.revealed ? '' : '<p class="hint">' + (term ? 'Name the term, then tap to check' : 'Tap to reveal') + '</p>') + '</div>';
     var off = learn.revealed ? '' : ' disabled';
     var now = Date.now();
     return {

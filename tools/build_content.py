@@ -13,7 +13,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from cards import CARDS  # noqa: E402
 from questions import QUESTIONS  # noqa: E402
-from cdip_cards import CARDS as CDIP_CARDS  # noqa: E402
+from cdip_cards import TERMS as CDIP_TERMS  # noqa: E402
 from cdip_questions import QUESTIONS as CDIP_QUESTIONS  # noqa: E402
 
 OUT = Path(__file__).resolve().parent.parent / "Absite" / "Resources" / "Content"
@@ -132,7 +132,7 @@ CDIP_DOMAINS = [
 
 def build_cdip():
     """CDIP content for the web app. Each item's topic is its exam domain."""
-    assert list(CDIP_CARDS) == CDIP_DOMAINS, "CDIP card domains must match the exam outline"
+    assert list(CDIP_TERMS) == CDIP_DOMAINS, "CDIP card domains must match the exam outline"
     questions = []
     for i, q in enumerate(CDIP_QUESTIONS, start=1):
         assert q["topic"] in CDIP_DOMAINS, q["stem"]
@@ -150,12 +150,15 @@ def build_cdip():
             "explanation": q["explanation"],
             "card": with_points(q["card"]),
         })
+    # Key-term cards: the term is the hidden cloze and the two bullets stay visible as clues.
     cards = []
     for n, domain in enumerate(CDIP_DOMAINS, start=1):
-        for i, (text, extra) in enumerate(CDIP_CARDS[domain], start=1):
-            assert CLOZE.search(text), text
-            cards.append(with_points({"id": f"cdip-d{n}-{i:03d}", "topic": domain, "domain": domain,
-                                      "text": text, "extra": extra}))
+        terms = CDIP_TERMS[domain]
+        assert len({t[0] for t in terms}) == len(terms), f"duplicate term in {domain}"
+        for i, (term, what, rule) in enumerate(terms, start=1):
+            assert "{" not in term and what and rule, term
+            cards.append({"id": f"cdip-t{n}-{i:03d}", "kind": "term", "topic": domain, "domain": domain,
+                          "text": "{{" + term + "}}", "extra": what + " " + rule, "points": [what, rule]})
     ids = [x["id"] for x in questions + cards]
     assert len(ids) == len(set(ids)), "duplicate CDIP ids"
     folder = OUT.parents[2] / "web" / "content"
@@ -164,7 +167,7 @@ def build_cdip():
     positions = [q["answer"] for q in questions]
     print(f"CDIP: {len(questions)} questions, {len(cards)} cards")
     for domain in CDIP_DOMAINS:
-        print("  ", domain, sum(q["topic"] == domain for q in questions), len(CDIP_CARDS[domain]))
+        print("  ", domain, sum(q["topic"] == domain for q in questions), len(CDIP_TERMS[domain]))
     print("CDIP answer positions:", {p: positions.count(p) for p in sorted(set(positions))})
 
 

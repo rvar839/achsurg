@@ -1139,5 +1139,2139 @@
     "A death with low severity and risk-of-mortality scores usually means the documentation is incomplete."
    ]
   }
+ },
+ {
+  "id": "cq055",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "Outpatient visit. Final diagnosis: 'probable pneumonia'. What is coded?",
+  "choices": [
+   "The signs and symptoms",
+   "Nothing",
+   "Pneumonia, after a query",
+   "Pneumonia"
+  ],
+  "answer": 0,
+  "explanation": "Outpatient uncertain diagnoses are not coded. Report the signs and symptoms.",
+  "card": {
+   "text": "Outpatient 'probable' diagnoses are {{not coded}}; report the symptoms.",
+   "extra": "Outpatient uncertain diagnoses are not coded. Report the signs and symptoms.",
+   "points": [
+    "Outpatient uncertain diagnoses are not coded.",
+    "Report the signs and symptoms."
+   ]
+  }
+ },
+ {
+  "id": "cq056",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "Which condition is the principal diagnosis?",
+  "choices": [
+   "The first one documented",
+   "The most severe condition",
+   "The costliest to treat",
+   "The one that, after study, occasioned the admission"
+  ],
+  "answer": 3,
+  "explanation": "UHDDS: the condition established after study to be chiefly responsible for the admission.",
+  "card": {
+   "text": "Principal diagnosis: established {{after study}} to be chiefly responsible for the admission.",
+   "extra": "UHDDS: the condition established after study to be chiefly responsible for the admission.",
+   "points": [
+    "UHDDS: the condition established after study to be chiefly responsible for the admission."
+   ]
+  }
+ },
+ {
+  "id": "cq057",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "Sepsis and pneumonia are both present on admission. Which is principal?",
+  "choices": [
+   "Pneumonia",
+   "Whichever was treated longer",
+   "Either",
+   "Sepsis"
+  ],
+  "answer": 3,
+  "explanation": "When sepsis and a localized infection are both present on admission, sepsis is sequenced first.",
+  "card": {
+   "text": "Sepsis and a local infection both POA: {{sepsis}} is sequenced first.",
+   "extra": "When sepsis and a localized infection are both present on admission, sepsis is sequenced first.",
+   "points": [
+    "When sepsis and a localized infection are both present on admission, sepsis is sequenced first."
+   ]
+  }
+ },
+ {
+  "id": "cq058",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "Which code can never be the principal diagnosis?",
+  "choices": [
+   "Pneumonia (J18.9)",
+   "Severe sepsis (R65.20)",
+   "Sepsis, unspecified organism (A41.9)",
+   "Acute kidney failure (N17.9)"
+  ],
+  "answer": 1,
+  "explanation": "R65.2x is always a secondary code. The underlying infection is sequenced before it.",
+  "card": {
+   "text": "Severe sepsis ({{R65.20}}) is never the principal diagnosis.",
+   "extra": "R65.2x is always a secondary code. The underlying infection is sequenced before it.",
+   "points": [
+    "R65.2x is always a secondary code.",
+    "The underlying infection is sequenced before it."
+   ]
+  }
+ },
+ {
+  "id": "cq059",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "Diabetes and CKD are documented but not linked. What does the coder do?",
+  "choices": [
+   "Code them as unrelated",
+   "Code them as related",
+   "Code diabetes only",
+   "Query for the link"
+  ],
+  "answer": 1,
+  "explanation": "The 'with' convention presumes the link unless the provider says they are unrelated. No query needed.",
+  "card": {
+   "text": "Diabetes and CKD are presumed related by the {{'with'}} convention.",
+   "extra": "The 'with' convention presumes the link unless the provider says they are unrelated. No query needed.",
+   "points": [
+    "The 'with' convention presumes the link unless the provider says they are unrelated.",
+    "No query needed."
+   ]
+  }
+ },
+ {
+  "id": "cq060",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "Which POA indicator means the documentation is insufficient?",
+  "choices": [
+   "U",
+   "Y",
+   "N",
+   "W"
+  ],
+  "answer": 0,
+  "explanation": "U means insufficient documentation and should prompt a query. W means clinically undetermined.",
+  "card": {
+   "text": "POA indicator {{U}} means insufficient documentation: query.",
+   "extra": "U means insufficient documentation and should prompt a query. W means clinically undetermined.",
+   "points": [
+    "U means insufficient documentation and should prompt a query.",
+    "W means clinically undetermined."
+   ]
+  }
+ },
+ {
+  "id": "cq061",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "POA indicator 'W' means:",
+  "choices": [
+   "Provider cannot clinically determine",
+   "Not present on admission",
+   "Documentation insufficient",
+   "Present on admission"
+  ],
+  "answer": 0,
+  "explanation": "W is the provider's clinical judgment that timing cannot be determined. It is treated like Y for HAC payment.",
+  "card": {
+   "text": "POA indicator {{W}}: the provider cannot clinically determine timing.",
+   "extra": "W is the provider's clinical judgment that timing cannot be determined. It is treated like Y for HAC payment.",
+   "points": [
+    "W is the provider's clinical judgment that timing cannot be determined.",
+    "It is treated like Y for HAC payment."
+   ]
+  }
+ },
+ {
+  "id": "cq062",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "Who maintains ICD-10-PCS?",
+  "choices": [
+   "AMA",
+   "AHA",
+   "CMS",
+   "NCHS"
+  ],
+  "answer": 2,
+  "explanation": "CMS maintains ICD-10-PCS. NCHS maintains ICD-10-CM. The AMA owns CPT.",
+  "card": {
+   "text": "ICD-10-PCS is maintained by {{CMS}}.",
+   "extra": "CMS maintains ICD-10-PCS. NCHS maintains ICD-10-CM. The AMA owns CPT.",
+   "points": [
+    "CMS maintains ICD-10-PCS.",
+    "NCHS maintains ICD-10-CM.",
+    "The AMA owns CPT."
+   ]
+  }
+ },
+ {
+  "id": "cq063",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "Which is NOT one of the four Cooperating Parties?",
+  "choices": [
+   "AHA",
+   "AMA",
+   "AHIMA",
+   "NCHS"
+  ],
+  "answer": 1,
+  "explanation": "The Cooperating Parties are AHA, AHIMA, CMS and NCHS.",
+  "card": {
+   "text": "Cooperating Parties: AHA, AHIMA, {{CMS}} and NCHS.",
+   "extra": "The Cooperating Parties are AHA, AHIMA, CMS and NCHS.",
+   "points": [
+    "The Cooperating Parties are AHA, AHIMA, CMS and NCHS."
+   ]
+  }
+ },
+ {
+  "id": "cq064",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "Official ICD-10-CM/PCS coding advice is published in:",
+  "choices": [
+   "CPT Assistant",
+   "AHA Coding Clinic",
+   "The OIG Work Plan",
+   "PEPPER"
+  ],
+  "answer": 1,
+  "explanation": "Coding Clinic is the official source. It settles CDI and coding disagreements.",
+  "card": {
+   "text": "Official coding advice: AHA {{Coding Clinic}}.",
+   "extra": "Coding Clinic is the official source. It settles CDI and coding disagreements.",
+   "points": [
+    "Coding Clinic is the official source.",
+    "It settles CDI and coding disagreements."
+   ]
+  }
+ },
+ {
+  "id": "cq065",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "How many CCs does a case need to reach the 'with CC' MS-DRG tier?",
+  "choices": [
+   "Two",
+   "Three",
+   "One",
+   "It depends on length of stay"
+  ],
+  "answer": 2,
+  "explanation": "One CC or MCC is enough. Extra ones matter for APR-DRG severity, not the MS-DRG tier.",
+  "card": {
+   "text": "Only {{one}} CC or MCC is needed to reach the higher MS-DRG tier.",
+   "extra": "One CC or MCC is enough. Extra ones matter for APR-DRG severity, not the MS-DRG tier.",
+   "points": [
+    "One CC or MCC is enough.",
+    "Extra ones matter for APR-DRG severity, not the MS-DRG tier."
+   ]
+  }
+ },
+ {
+  "id": "cq066",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "A CC is ignored because it is too closely related to the principal diagnosis. This is the:",
+  "choices": [
+   "HAC rule",
+   "Transfer policy",
+   "Excludes2 note",
+   "CC exclusion list"
+  ],
+  "answer": 3,
+  "explanation": "The CC exclusion list stops closely related conditions from counting as a CC or MCC.",
+  "card": {
+   "text": "The {{CC exclusion}} list stops related conditions counting as a CC.",
+   "extra": "The CC exclusion list stops closely related conditions from counting as a CC or MCC.",
+   "points": [
+    "The CC exclusion list stops closely related conditions from counting as a CC or MCC."
+   ]
+  }
+ },
+ {
+  "id": "cq067",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "Four discharges have relative weights 1.0, 2.0, 1.5 and 1.5. What is the CMI?",
+  "choices": [
+   "1.00",
+   "6.00",
+   "1.25",
+   "1.50"
+  ],
+  "answer": 3,
+  "explanation": "CMI = total weights / discharges = 6.0 / 4 = 1.50.",
+  "card": {
+   "text": "CMI = sum of relative weights / {{number of discharges}}.",
+   "extra": "CMI = total weights / discharges = 6.0 / 4 = 1.50.",
+   "points": [
+    "CMI = total weights / discharges = 6.0 / 4 = 1.50."
+   ]
+  }
+ },
+ {
+  "id": "cq068",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "The entire gallbladder is removed. Which ICD-10-PCS root operation?",
+  "choices": [
+   "Extraction",
+   "Excision",
+   "Resection",
+   "Destruction"
+  ],
+  "answer": 2,
+  "explanation": "Resection is cutting out all of a body part. Excision is a portion.",
+  "card": {
+   "text": "PCS: all of a body part removed = {{Resection}}; a portion = Excision.",
+   "extra": "Resection is cutting out all of a body part. Excision is a portion.",
+   "points": [
+    "Resection is cutting out all of a body part.",
+    "Excision is a portion."
+   ]
+  }
+ },
+ {
+  "id": "cq069",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "In a Medical and Surgical PCS code, the third character is the:",
+  "choices": [
+   "Body part",
+   "Device",
+   "Root operation",
+   "Approach"
+  ],
+  "answer": 2,
+  "explanation": "Section, body system, root operation, body part, approach, device, qualifier.",
+  "card": {
+   "text": "PCS character 3 is the {{root operation}}.",
+   "extra": "Section, body system, root operation, body part, approach, device, qualifier.",
+   "points": [
+    "Section, body system, root operation, body part, approach, device, qualifier."
+   ]
+  }
+ },
+ {
+  "id": "cq070",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "An 'Excludes1' note means the two conditions:",
+  "choices": [
+   "Need a query",
+   "Are sequenced in order",
+   "Are never coded together",
+   "May both be coded"
+  ],
+  "answer": 2,
+  "explanation": "Excludes1 is 'not coded here'. Excludes2 is 'not included here', and both may be coded.",
+  "card": {
+   "text": "{{Excludes1}}: the two conditions are not coded together.",
+   "extra": "Excludes1 is 'not coded here'. Excludes2 is 'not included here', and both may be coded.",
+   "points": [
+    "Excludes1 is 'not coded here'.",
+    "Excludes2 is 'not included here', and both may be coded."
+   ]
+  }
+ },
+ {
+  "id": "cq071",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "Cough is documented with confirmed pneumonia. Is the cough coded?",
+  "choices": [
+   "Only after a query",
+   "No, it is integral to pneumonia",
+   "Yes, always",
+   "Yes, as principal"
+  ],
+  "answer": 1,
+  "explanation": "Signs and symptoms integral to a confirmed diagnosis are not coded separately.",
+  "card": {
+   "text": "Symptoms {{integral}} to a confirmed diagnosis are not coded.",
+   "extra": "Signs and symptoms integral to a confirmed diagnosis are not coded separately.",
+   "points": [
+    "Signs and symptoms integral to a confirmed diagnosis are not coded separately."
+   ]
+  }
+ },
+ {
+  "id": "cq072",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "Adverse effect of a correctly taken drug. What is sequenced first?",
+  "choices": [
+   "A Z code",
+   "The nature of the adverse effect",
+   "An external cause code",
+   "The drug T-code"
+  ],
+  "answer": 1,
+  "explanation": "Adverse effect: the effect first, then the drug code. Poisoning is the reverse.",
+  "card": {
+   "text": "Adverse effect: code the {{nature of the effect}} first, then the drug.",
+   "extra": "Adverse effect: the effect first, then the drug code. Poisoning is the reverse.",
+   "points": [
+    "Adverse effect: the effect first, then the drug code.",
+    "Poisoning is the reverse."
+   ]
+  }
+ },
+ {
+  "id": "cq073",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "How many severity of illness levels does an APR-DRG have?",
+  "choices": [
+   "Two",
+   "Five",
+   "Four",
+   "Three"
+  ],
+  "answer": 2,
+  "explanation": "Four: minor, moderate, major and extreme. Risk of mortality also has four.",
+  "card": {
+   "text": "APR-DRG severity of illness has {{four}} levels.",
+   "extra": "Four: minor, moderate, major and extreme. Risk of mortality also has four.",
+   "points": [
+    "Four: minor, moderate, major and extreme.",
+    "Risk of mortality also has four."
+   ]
+  }
+ },
+ {
+  "id": "cq074",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "A stage 3 pressure ulcer has POA indicator N. What is the MS-DRG effect?",
+  "choices": [
+   "Counts as an MCC",
+   "Does not count as a CC/MCC",
+   "Counts as a CC",
+   "Becomes the principal diagnosis"
+  ],
+  "answer": 1,
+  "explanation": "It is a hospital-acquired condition. With N or U it cannot count as a CC or MCC.",
+  "card": {
+   "text": "A HAC that is not POA {{does not count}} as a CC/MCC.",
+   "extra": "It is a hospital-acquired condition. With N or U it cannot count as a CC or MCC.",
+   "points": [
+    "It is a hospital-acquired condition.",
+    "With N or U it cannot count as a CC or MCC."
+   ]
+  }
+ },
+ {
+  "id": "cq075",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "A provider has ignored three queries. What is the next step?",
+  "choices": [
+   "Report the provider to the CMO",
+   "Stop querying that provider",
+   "Code what CDI believes is right",
+   "Escalate per policy to the physician advisor"
+  ],
+  "answer": 3,
+  "explanation": "Follow the written escalation policy. The physician advisor is the usual first step.",
+  "card": {
+   "text": "Unanswered queries go up the {{escalation}} policy, starting with the physician advisor.",
+   "extra": "Follow the written escalation policy. The physician advisor is the usual first step.",
+   "points": [
+    "Follow the written escalation policy.",
+    "The physician advisor is the usual first step."
+   ]
+  }
+ },
+ {
+  "id": "cq076",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "CDI policies and procedures should be based on:",
+  "choices": [
+   "Payer requests",
+   "AHIMA practice briefs",
+   "Vendor advice",
+   "Finance targets"
+  ],
+  "answer": 1,
+  "explanation": "Facility policy is built on AHIMA practice briefs and industry standards.",
+  "card": {
+   "text": "CDI policies are based on AHIMA {{practice briefs}}.",
+   "extra": "Facility policy is built on AHIMA practice briefs and industry standards.",
+   "points": [
+    "Facility policy is built on AHIMA practice briefs and industry standards."
+   ]
+  }
+ },
+ {
+  "id": "cq077",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "What comes first when planning provider education?",
+  "choices": [
+   "Booking grand rounds",
+   "A post-test",
+   "Printing tip sheets",
+   "A needs assessment"
+  ],
+  "answer": 3,
+  "explanation": "Find the gap first, using query trends, audits, denials and PEPPER.",
+  "card": {
+   "text": "Education planning starts with a {{needs assessment}}.",
+   "extra": "Find the gap first, using query trends, audits, denials and PEPPER.",
+   "points": [
+    "Find the gap first, using query trends, audits, denials and PEPPER."
+   ]
+  }
+ },
+ {
+  "id": "cq078",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "Adult learners respond best to teaching that is:",
+  "choices": [
+   "Relevant and problem-centered",
+   "Lecture only",
+   "Long and comprehensive",
+   "Focused on coding rules"
+  ],
+  "answer": 0,
+  "explanation": "Adult learning principles: relevant, practical, brief and case-based.",
+  "card": {
+   "text": "Adults learn best when content is {{relevant}} and problem-centered.",
+   "extra": "Adult learning principles: relevant, practical, brief and case-based.",
+   "points": [
+    "Adult learning principles: relevant, practical, brief and case-based."
+   ]
+  }
+ },
+ {
+  "id": "cq079",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "One surgeon keeps repeating the same documentation gap. Best education method?",
+  "choices": [
+   "Hospital-wide email",
+   "Annual lecture",
+   "One-on-one education",
+   "Newsletter"
+  ],
+  "answer": 2,
+  "explanation": "One-on-one teaching with the provider's own cases has the highest impact for an individual pattern.",
+  "card": {
+   "text": "An individual provider's pattern is best fixed with {{one-on-one}} education.",
+   "extra": "One-on-one teaching with the provider's own cases has the highest impact for an individual pattern.",
+   "points": [
+    "One-on-one teaching with the provider's own cases has the highest impact for an individual pattern."
+   ]
+  }
+ },
+ {
+  "id": "cq080",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "A CDI mission statement should focus on:",
+  "choices": [
+   "Accurate and complete documentation",
+   "Maximizing MCC capture",
+   "Reducing coder workload",
+   "Raising CMI"
+  ],
+  "answer": 0,
+  "explanation": "Accuracy is the purpose. Payment and quality scores are results.",
+  "card": {
+   "text": "The CDI mission centres on documentation {{accuracy}}, not revenue.",
+   "extra": "Accuracy is the purpose. Payment and quality scores are results.",
+   "points": [
+    "Accuracy is the purpose.",
+    "Payment and quality scores are results."
+   ]
+  }
+ },
+ {
+  "id": "cq081",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "A transfusion is given but no diagnosis is documented. Which criterion fails?",
+  "choices": [
+   "Reliable",
+   "Legible",
+   "Clear",
+   "Timely"
+  ],
+  "answer": 0,
+  "explanation": "Reliable means the treatment matches a documented diagnosis.",
+  "card": {
+   "text": "Treatment without a matching diagnosis fails the {{reliable}} criterion.",
+   "extra": "Reliable means the treatment matches a documented diagnosis.",
+   "points": [
+    "Reliable means the treatment matches a documented diagnosis."
+   ]
+  }
+ },
+ {
+  "id": "cq082",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "'Chest pain' is documented with no cause. Which criterion fails?",
+  "choices": [
+   "Legible",
+   "Consistent",
+   "Timely",
+   "Precise"
+  ],
+  "answer": 3,
+  "explanation": "Precise means exact and specific.",
+  "card": {
+   "text": "A vague diagnosis fails the {{precise}} criterion.",
+   "extra": "Precise means exact and specific.",
+   "points": [
+    "Precise means exact and specific."
+   ]
+  }
+ },
+ {
+  "id": "cq083",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "Two progress notes contradict each other. Which criterion fails?",
+  "choices": [
+   "Timely",
+   "Consistent",
+   "Legible",
+   "Complete"
+  ],
+  "answer": 1,
+  "explanation": "Consistent means not contradictory within or between notes.",
+  "card": {
+   "text": "Contradictory notes fail the {{consistent}} criterion.",
+   "extra": "Consistent means not contradictory within or between notes.",
+   "points": [
+    "Consistent means not contradictory within or between notes."
+   ]
+  }
+ },
+ {
+  "id": "cq084",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "Who is best placed to give peer feedback to physicians?",
+  "choices": [
+   "The CFO",
+   "The coding supervisor",
+   "The CDI manager",
+   "The physician advisor"
+  ],
+  "answer": 3,
+  "explanation": "Physicians accept feedback best from a respected physician peer.",
+  "card": {
+   "text": "Peer feedback to physicians is delivered by the {{physician advisor}}.",
+   "extra": "Physicians accept feedback best from a respected physician peer.",
+   "points": [
+    "Physicians accept feedback best from a respected physician peer."
+   ]
+  }
+ },
+ {
+  "id": "cq085",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "In PDSA, what follows testing the change?",
+  "choices": [
+   "Act",
+   "Plan",
+   "Study",
+   "Start over"
+  ],
+  "answer": 2,
+  "explanation": "Plan, Do, Study, Act. After doing, study the results against the prediction.",
+  "card": {
+   "text": "PDSA: Plan, Do, {{Study}}, Act.",
+   "extra": "Plan, Do, Study, Act. After doing, study the results against the prediction.",
+   "points": [
+    "Plan, Do, Study, Act.",
+    "After doing, study the results against the prediction."
+   ]
+  }
+ },
+ {
+  "id": "cq086",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "What must be measured before an improvement project starts?",
+  "choices": [
+   "The CMI target",
+   "The baseline",
+   "Staff productivity",
+   "The ROI"
+  ],
+  "answer": 1,
+  "explanation": "Without a baseline you cannot show improvement.",
+  "card": {
+   "text": "Measure the {{baseline}} before any intervention.",
+   "extra": "Without a baseline you cannot show improvement.",
+   "points": [
+    "Without a baseline you cannot show improvement."
+   ]
+  }
+ },
+ {
+  "id": "cq087",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "Under-documented comorbidities make risk-adjusted mortality look:",
+  "choices": [
+   "Unchanged",
+   "Unmeasurable",
+   "Worse",
+   "Better"
+  ],
+  "answer": 2,
+  "explanation": "Fewer documented comorbidities lower expected deaths, so the observed-to-expected ratio rises.",
+  "card": {
+   "text": "Missing comorbidities lower {{expected}} mortality, so outcomes look worse.",
+   "extra": "Fewer documented comorbidities lower expected deaths, so the observed-to-expected ratio rises.",
+   "points": [
+    "Fewer documented comorbidities lower expected deaths, so the observed-to-expected ratio rises."
+   ]
+  }
+ },
+ {
+  "id": "cq088",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "Who sets CDI program goals and reviews its metrics?",
+  "choices": [
+   "The medical staff office",
+   "The coding team",
+   "The steering committee",
+   "The payer"
+  ],
+  "answer": 2,
+  "explanation": "A cross-functional steering committee oversees the program.",
+  "card": {
+   "text": "The CDI {{steering committee}} sets goals and reviews metrics.",
+   "extra": "A cross-functional steering committee oversees the program.",
+   "points": [
+    "A cross-functional steering committee oversees the program."
+   ]
+  }
+ },
+ {
+  "id": "cq089",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "Which message best wins physician buy-in?",
+  "choices": [
+   "The hospital needs revenue",
+   "Coders need help",
+   "Documentation should show how sick your patients are",
+   "Queries are mandatory"
+  ],
+  "answer": 2,
+  "explanation": "Link documentation to the physician's own severity and quality profile, not to revenue.",
+  "card": {
+   "text": "Physician buy-in comes from showing true patient {{severity}}, not revenue.",
+   "extra": "Link documentation to the physician's own severity and quality profile, not to revenue.",
+   "points": [
+    "Link documentation to the physician's own severity and quality profile, not to revenue."
+   ]
+  }
+ },
+ {
+  "id": "cq090",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "Where should the answer to a query be documented?",
+  "choices": [
+   "In the CDI worksheet",
+   "On the query form only",
+   "In the health record",
+   "In an email"
+  ],
+  "answer": 2,
+  "explanation": "The answer must be in the record, in a note or addendum signed by the provider.",
+  "card": {
+   "text": "Query answers are documented in the {{health record}}.",
+   "extra": "The answer must be in the record, in a note or addendum signed by the provider.",
+   "points": [
+    "The answer must be in the record, in a note or addendum signed by the provider."
+   ]
+  }
+ },
+ {
+  "id": "cq091",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "Patient Safety Indicators come from:",
+  "choices": [
+   "AHIMA",
+   "OIG",
+   "The Joint Commission",
+   "AHRQ"
+  ],
+  "answer": 3,
+  "explanation": "AHRQ developed the PSIs. They are calculated from coded data.",
+  "card": {
+   "text": "PSIs were developed by {{AHRQ}}.",
+   "extra": "AHRQ developed the PSIs. They are calculated from coded data.",
+   "points": [
+    "AHRQ developed the PSIs.",
+    "They are calculated from coded data."
+   ]
+  }
+ },
+ {
+  "id": "cq092",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "CDI shares the working DRG's GMLOS mainly with:",
+  "choices": [
+   "Radiology",
+   "Human resources",
+   "Case management",
+   "Pharmacy"
+  ],
+  "answer": 2,
+  "explanation": "Case management uses it for length of stay and discharge planning.",
+  "card": {
+   "text": "The working DRG's GMLOS is shared with {{case management}}.",
+   "extra": "Case management uses it for length of stay and discharge planning.",
+   "points": [
+    "Case management uses it for length of stay and discharge planning."
+   ]
+  }
+ },
+ {
+  "id": "cq093",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "Query data show many 'CHF' clarifications from hospitalists. Best response?",
+  "choices": [
+   "Do nothing",
+   "Targeted education for hospitalists",
+   "Escalate to the CMO",
+   "Query more often"
+  ],
+  "answer": 1,
+  "explanation": "A recurring pattern is fixed with specialty-specific education.",
+  "card": {
+   "text": "A recurring query topic calls for targeted {{education}}.",
+   "extra": "A recurring pattern is fixed with specialty-specific education.",
+   "points": [
+    "A recurring pattern is fixed with specialty-specific education."
+   ]
+  }
+ },
+ {
+  "id": "cq094",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "Which program penalizes excess 30-day readmissions?",
+  "choices": [
+   "Inpatient Quality Reporting",
+   "Hospital Readmissions Reduction Program",
+   "HAC Reduction Program",
+   "Value-Based Purchasing"
+  ],
+  "answer": 1,
+  "explanation": "HRRP is risk-adjusted, so comorbidity capture affects it.",
+  "card": {
+   "text": "Excess 30-day readmissions are penalized by the {{Readmissions Reduction}} Program.",
+   "extra": "HRRP is risk-adjusted, so comorbidity capture affects it.",
+   "points": [
+    "HRRP is risk-adjusted, so comorbidity capture affects it."
+   ]
+  }
+ },
+ {
+  "id": "cq095",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "Hgb 6.9 after a GI bleed; 2 units transfused; no diagnosis documented. Action?",
+  "choices": [
+   "Query with the clinical indicators",
+   "Code anemia from the lab",
+   "Ask the nurse to document it",
+   "Do nothing"
+  ],
+  "answer": 0,
+  "explanation": "Indicators plus treatment without a diagnosis is a query opportunity. Labs alone are not coded.",
+  "card": {
+   "text": "Indicators and treatment with no diagnosis: {{query}} the provider.",
+   "extra": "Indicators plus treatment without a diagnosis is a query opportunity. Labs alone are not coded.",
+   "points": [
+    "Indicators plus treatment without a diagnosis is a query opportunity.",
+    "Labs alone are not coded."
+   ]
+  }
+ },
+ {
+  "id": "cq096",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "'Sepsis' is documented. Vitals, WBC and lactate are normal. Action?",
+  "choices": [
+   "Send a clinical validation query",
+   "Delete the diagnosis",
+   "Change it to bacteremia",
+   "Code sepsis and move on"
+  ],
+  "answer": 0,
+  "explanation": "A diagnosis without clinical support needs a clinical validation query. CDI does not remove it.",
+  "card": {
+   "text": "A diagnosis without support needs a {{clinical validation}} query.",
+   "extra": "A diagnosis without clinical support needs a clinical validation query. CDI does not remove it.",
+   "points": [
+    "A diagnosis without clinical support needs a clinical validation query.",
+    "CDI does not remove it."
+   ]
+  }
+ },
+ {
+  "id": "cq097",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "The consultant documents AKI. The attending documents only CKD. Whom do you query?",
+  "choices": [
+   "The attending",
+   "The consultant",
+   "The nurse",
+   "No one"
+  ],
+  "answer": 0,
+  "explanation": "For conflicting documentation, query the attending.",
+  "card": {
+   "text": "Conflicting documentation: query the {{attending}}.",
+   "extra": "For conflicting documentation, query the attending.",
+   "points": [
+    "For conflicting documentation, query the attending."
+   ]
+  }
+ },
+ {
+  "id": "cq098",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "Which query is leading?",
+  "choices": [
+   "Please clarify the type of heart failure",
+   "Was the ulcer present on admission?",
+   "What condition is being treated with IV antibiotics?",
+   "Please document acute respiratory failure"
+  ],
+  "answer": 3,
+  "explanation": "Telling the provider what to document is leading.",
+  "card": {
+   "text": "'Please document X' is a {{leading}} query.",
+   "extra": "Telling the provider what to document is leading.",
+   "points": [
+    "Telling the provider what to document is leading."
+   ]
+  }
+ },
+ {
+  "id": "cq099",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "A yes/no query may be used to:",
+  "choices": [
+   "Add a new diagnosis",
+   "Replace an open-ended query in all cases",
+   "Suggest a higher DRG",
+   "Confirm POA status"
+  ],
+  "answer": 3,
+  "explanation": "Yes/no is allowed for POA status, a documented diagnosis, cause and effect, or conflicts.",
+  "card": {
+   "text": "Yes/no queries are allowed for {{POA}} status.",
+   "extra": "Yes/no is allowed for POA status, a documented diagnosis, cause and effect, or conflicts.",
+   "points": [
+    "Yes/no is allowed for POA status, a documented diagnosis, cause and effect, or conflicts."
+   ]
+  }
+ },
+ {
+  "id": "cq100",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "A yes/no query may NOT be used to:",
+  "choices": [
+   "Introduce a new diagnosis",
+   "Confirm POA status",
+   "Resolve conflicting documentation",
+   "Confirm a cause-and-effect link"
+  ],
+  "answer": 0,
+  "explanation": "A diagnosis not yet documented needs an open-ended or multiple-choice query.",
+  "card": {
+   "text": "A yes/no query must not introduce a {{new diagnosis}}.",
+   "extra": "A diagnosis not yet documented needs an open-ended or multiple-choice query.",
+   "points": [
+    "A diagnosis not yet documented needs an open-ended or multiple-choice query."
+   ]
+  }
+ },
+ {
+  "id": "cq101",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "A multiple-choice query must include:",
+  "choices": [
+   "Only one option",
+   "At least four diagnoses",
+   "The expected DRG",
+   "'Other' and 'unable to determine'"
+  ],
+  "answer": 3,
+  "explanation": "The provider must be free to answer differently. There is no required number of options.",
+  "card": {
+   "text": "Multiple-choice queries include 'other' and {{'unable to determine'}}.",
+   "extra": "The provider must be free to answer differently. There is no required number of options.",
+   "points": [
+    "The provider must be free to answer differently.",
+    "There is no required number of options."
+   ]
+  }
+ },
+ {
+  "id": "cq102",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "What must every query contain?",
+  "choices": [
+   "The working DRG",
+   "The financial impact",
+   "Clinical indicators",
+   "A deadline"
+  ],
+  "answer": 2,
+  "explanation": "Indicators from the patient's own record are what justify the question.",
+  "card": {
+   "text": "Every query must cite {{clinical indicators}}.",
+   "extra": "Indicators from the patient's own record are what justify the question.",
+   "points": [
+    "Indicators from the patient's own record are what justify the question."
+   ]
+  }
+ },
+ {
+  "id": "cq103",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "What must a query never mention?",
+  "choices": [
+   "The treatment given",
+   "Reimbursement impact",
+   "The provider's own note",
+   "Lab results"
+  ],
+  "answer": 1,
+  "explanation": "No reference to payment, DRG or quality-score impact.",
+  "card": {
+   "text": "A query never mentions {{reimbursement}} or quality-score impact.",
+   "extra": "No reference to payment, DRG or quality-score impact.",
+   "points": [
+    "No reference to payment, DRG or quality-score impact."
+   ]
+  }
+ },
+ {
+  "id": "cq104",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "The provider answers 'unable to determine'. This is:",
+  "choices": [
+   "Grounds for escalation",
+   "A reason to re-query",
+   "A failed query",
+   "A valid response"
+  ],
+  "answer": 3,
+  "explanation": "It is a valid answer. Do not re-query to get a different one.",
+  "card": {
+   "text": "'Unable to determine' is a {{valid}} query response.",
+   "extra": "It is a valid answer. Do not re-query to get a different one.",
+   "points": [
+    "It is a valid answer.",
+    "Do not re-query to get a different one."
+   ]
+  }
+ },
+ {
+  "id": "cq105",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "You ask a clarifying question on rounds. What is required?",
+  "choices": [
+   "Document the verbal query per policy",
+   "A second query in writing",
+   "A follow-up email to the CMO",
+   "Nothing more"
+  ],
+  "answer": 0,
+  "explanation": "Verbal queries meet the same standard and must be documented.",
+  "card": {
+   "text": "Verbal queries must be {{documented}} per policy.",
+   "extra": "Verbal queries meet the same standard and must be documented.",
+   "points": [
+    "Verbal queries meet the same standard and must be documented."
+   ]
+  }
+ },
+ {
+  "id": "cq106",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "The dietitian documents severe malnutrition. The provider documents nothing. Action?",
+  "choices": [
+   "Query the provider",
+   "Code it from the dietitian's note",
+   "Ignore it",
+   "Ask the dietitian to sign as provider"
+  ],
+  "answer": 0,
+  "explanation": "The dietitian's note is a clinical indicator. The diagnosis must come from the provider.",
+  "card": {
+   "text": "A dietitian's assessment is an {{indicator}}; the provider must document the diagnosis.",
+   "extra": "The dietitian's note is a clinical indicator. The diagnosis must come from the provider.",
+   "points": [
+    "The dietitian's note is a clinical indicator.",
+    "The diagnosis must come from the provider."
+   ]
+  }
+ },
+ {
+  "id": "cq107",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "The provider documents morbid obesity. A nurse documents BMI 42. Can the BMI be coded?",
+  "choices": [
+   "Yes",
+   "Only after a query",
+   "Only if a dietitian agrees",
+   "No"
+  ],
+  "answer": 0,
+  "explanation": "BMI may come from other clinicians once the provider documents the related diagnosis.",
+  "card": {
+   "text": "{{BMI}} may be coded from nursing documentation when the provider documents obesity.",
+   "extra": "BMI may come from other clinicians once the provider documents the related diagnosis.",
+   "points": [
+    "BMI may come from other clinicians once the provider documents the related diagnosis."
+   ]
+  }
+ },
+ {
+  "id": "cq108",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "'Urosepsis' is documented. Action?",
+  "choices": [
+   "Code both",
+   "Code UTI",
+   "Query the provider",
+   "Code sepsis"
+  ],
+  "answer": 2,
+  "explanation": "Urosepsis is nonspecific and has no code. Query: sepsis due to UTI, or UTI only?",
+  "card": {
+   "text": "{{Urosepsis}} has no code: query the provider.",
+   "extra": "Urosepsis is nonspecific and has no code. Query: sepsis due to UTI, or UTI only?",
+   "points": [
+    "Urosepsis is nonspecific and has no code.",
+    "Query: sepsis due to UTI, or UTI only?."
+   ]
+  }
+ },
+ {
+  "id": "cq109",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "What is the main advantage of concurrent review?",
+  "choices": [
+   "Coding is faster",
+   "No queries are needed",
+   "The provider can clarify in real time",
+   "Fewer records to read"
+  ],
+  "answer": 2,
+  "explanation": "The patient is still in house and the provider remembers the case.",
+  "card": {
+   "text": "{{Concurrent}} review lets the provider clarify in real time.",
+   "extra": "The patient is still in house and the provider remembers the case.",
+   "points": [
+    "The patient is still in house and the provider remembers the case."
+   ]
+  }
+ },
+ {
+  "id": "cq110",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "A query is answered after discharge. Where is the answer documented?",
+  "choices": [
+   "An addendum",
+   "A new H&P",
+   "The CDI worksheet",
+   "The query form only"
+  ],
+  "answer": 0,
+  "explanation": "An addendum that is dated, timed and signed.",
+  "card": {
+   "text": "Post-discharge query answers go in an {{addendum}}.",
+   "extra": "An addendum that is dated, timed and signed.",
+   "points": [
+    "An addendum that is dated, timed and signed."
+   ]
+  }
+ },
+ {
+  "id": "cq111",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "A pressure ulcer is first documented on day 3. What do you query for?",
+  "choices": [
+   "POA status",
+   "Laterality",
+   "Treatment plan",
+   "Stage"
+  ],
+  "answer": 0,
+  "explanation": "Timing is unclear. Only the provider can settle POA status.",
+  "card": {
+   "text": "Unclear timing of a pressure ulcer: query {{POA}} status.",
+   "extra": "Timing is unclear. Only the provider can settle POA status.",
+   "points": [
+    "Timing is unclear.",
+    "Only the provider can settle POA status."
+   ]
+  }
+ },
+ {
+  "id": "cq112",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "'CHF' is documented. Echo shows EF 30% and IV diuretics are given. Query for:",
+  "choices": [
+   "Length of stay",
+   "The discharge date",
+   "The DRG",
+   "Type and acuity"
+  ],
+  "answer": 3,
+  "explanation": "Heart failure needs type (systolic or diastolic) and acuity.",
+  "card": {
+   "text": "Heart failure needs {{type}} and acuity.",
+   "extra": "Heart failure needs type (systolic or diastolic) and acuity.",
+   "points": [
+    "Heart failure needs type (systolic or diastolic) and acuity."
+   ]
+  }
+ },
+ {
+  "id": "cq113",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "When is the initial CDI review usually done?",
+  "choices": [
+   "Before admission",
+   "After billing",
+   "At discharge",
+   "24 to 48 hours after admission"
+  ],
+  "answer": 3,
+  "explanation": "By then there is enough documentation to assign a working DRG.",
+  "card": {
+   "text": "Initial CDI review: {{24 to 48 hours}} after admission.",
+   "extra": "By then there is enough documentation to assign a working DRG.",
+   "points": [
+    "By then there is enough documentation to assign a working DRG."
+   ]
+  }
+ },
+ {
+  "id": "cq114",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "The provider writes 'troponin leak'. Action?",
+  "choices": [
+   "Code chest pain",
+   "Query for the diagnosis",
+   "Code an MI",
+   "Ignore it"
+  ],
+  "answer": 1,
+  "explanation": "It could be type 2 MI, demand ischemia or myocardial injury. Only the provider can say.",
+  "card": {
+   "text": "'Troponin leak' is nonspecific: {{query}} for the diagnosis.",
+   "extra": "It could be type 2 MI, demand ischemia or myocardial injury. Only the provider can say.",
+   "points": [
+    "It could be type 2 MI, demand ischemia or myocardial injury.",
+    "Only the provider can say."
+   ]
+  }
+ },
+ {
+  "id": "cq115",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "240 queries were issued on 800 reviewed cases. What is the query rate?",
+  "choices": [
+   "24%",
+   "33%",
+   "30%",
+   "80%"
+  ],
+  "answer": 2,
+  "explanation": "Query rate = queries issued / cases reviewed = 240 / 800 = 30%.",
+  "card": {
+   "text": "Query rate = queries issued / {{cases reviewed}}.",
+   "extra": "Query rate = queries issued / cases reviewed = 240 / 800 = 30%.",
+   "points": [
+    "Query rate = queries issued / cases reviewed = 240 / 800 = 30%."
+   ]
+  }
+ },
+ {
+  "id": "cq116",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "216 of 240 queries were answered. What is the response rate?",
+  "choices": [
+   "90%",
+   "95%",
+   "88%",
+   "85%"
+  ],
+  "answer": 0,
+  "explanation": "Response rate = answered / issued = 216 / 240 = 90%.",
+  "card": {
+   "text": "Response rate = queries answered / {{queries issued}}.",
+   "extra": "Response rate = answered / issued = 216 / 240 = 90%.",
+   "points": [
+    "Response rate = answered / issued = 216 / 240 = 90%."
+   ]
+  }
+ },
+ {
+  "id": "cq117",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "Providers agreed with 184 of 216 answered queries. What is the agreement rate?",
+  "choices": [
+   "85%",
+   "80%",
+   "77%",
+   "90%"
+  ],
+  "answer": 0,
+  "explanation": "Agreement rate = agreed / answered = 184 / 216 = 85%.",
+  "card": {
+   "text": "Agreement rate = queries agreed / {{queries answered}}.",
+   "extra": "Agreement rate = agreed / answered = 184 / 216 = 85%.",
+   "points": [
+    "Agreement rate = agreed / answered = 184 / 216 = 85%."
+   ]
+  }
+ },
+ {
+  "id": "cq118",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "The agreement rate is 99%. What is the best action?",
+  "choices": [
+   "Raise the target",
+   "Query less",
+   "Celebrate",
+   "Audit the queries for leading"
+  ],
+  "answer": 3,
+  "explanation": "Agreement near 100% can mean the queries are leading.",
+  "card": {
+   "text": "Agreement near 100%: {{audit}} for leading queries.",
+   "extra": "Agreement near 100% can mean the queries are leading.",
+   "points": [
+    "Agreement near 100% can mean the queries are leading."
+   ]
+  }
+ },
+ {
+  "id": "cq119",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "800 of 1,000 eligible cases were reviewed. What is the review rate?",
+  "choices": [
+   "80%",
+   "8%",
+   "125%",
+   "20%"
+  ],
+  "answer": 0,
+  "explanation": "Review rate = cases reviewed / eligible cases.",
+  "card": {
+   "text": "Review rate = cases reviewed / {{eligible cases}}.",
+   "extra": "Review rate = cases reviewed / eligible cases.",
+   "points": [
+    "Review rate = cases reviewed / eligible cases."
+   ]
+  }
+ },
+ {
+  "id": "cq120",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "What is the denominator of the agreement rate?",
+  "choices": [
+   "Cases reviewed",
+   "Total discharges",
+   "Queries issued",
+   "Queries answered"
+  ],
+  "answer": 3,
+  "explanation": "Only answered queries can be agreed or disagreed.",
+  "card": {
+   "text": "Agreement rate denominator: queries {{answered}}.",
+   "extra": "Only answered queries can be agreed or disagreed.",
+   "points": [
+    "Only answered queries can be agreed or disagreed."
+   ]
+  }
+ },
+ {
+  "id": "cq121",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "PEPPER shows the hospital at the 85th percentile for septicemia. This suggests:",
+  "choices": [
+   "Proof of fraud",
+   "Possible overcoding; audit",
+   "Possible undercoding",
+   "Nothing"
+  ],
+  "answer": 1,
+  "explanation": "At or above the 80th percentile is a high outlier. It is a reason to audit, not proof.",
+  "card": {
+   "text": "PEPPER at or above the {{80th}} percentile: possible overcoding.",
+   "extra": "At or above the 80th percentile is a high outlier. It is a reason to audit, not proof.",
+   "points": [
+    "At or above the 80th percentile is a high outlier.",
+    "It is a reason to audit, not proof."
+   ]
+  }
+ },
+ {
+  "id": "cq122",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "PEPPER shows the 15th percentile for 'medical DRGs with CC/MCC'. This suggests:",
+  "choices": [
+   "Excellent performance",
+   "Possible overcoding",
+   "Possible undercoding",
+   "Proof of error"
+  ],
+  "answer": 2,
+  "explanation": "At or below the 20th percentile is a low outlier.",
+  "card": {
+   "text": "PEPPER at or below the {{20th}} percentile: possible undercoding.",
+   "extra": "At or below the 20th percentile is a low outlier.",
+   "points": [
+    "At or below the 20th percentile is a low outlier."
+   ]
+  }
+ },
+ {
+  "id": "cq123",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "PEPPER compares a hospital with its state, its MAC jurisdiction and:",
+  "choices": [
+   "The nation",
+   "Its own prior year only",
+   "Its health system",
+   "Private payers"
+  ],
+  "answer": 0,
+  "explanation": "Three comparison groups: nation, jurisdiction and state.",
+  "card": {
+   "text": "PEPPER compares with state, MAC jurisdiction and the {{nation}}.",
+   "extra": "Three comparison groups: nation, jurisdiction and state.",
+   "points": [
+    "Three comparison groups: nation, jurisdiction and state."
+   ]
+  }
+ },
+ {
+  "id": "cq124",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "20 observed deaths and 25 expected. What is the O/E ratio?",
+  "choices": [
+   "0.20",
+   "1.25",
+   "0.80",
+   "5.00"
+  ],
+  "answer": 2,
+  "explanation": "O/E = observed / expected = 20 / 25 = 0.80.",
+  "card": {
+   "text": "O/E = {{observed}} / expected.",
+   "extra": "O/E = observed / expected = 20 / 25 = 0.80.",
+   "points": [
+    "O/E = observed / expected = 20 / 25 = 0.80."
+   ]
+  }
+ },
+ {
+  "id": "cq125",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "An O/E mortality ratio below 1.0 means:",
+  "choices": [
+   "Data error",
+   "Fewer deaths than expected",
+   "Low case mix",
+   "More deaths than expected"
+  ],
+  "answer": 1,
+  "explanation": "Below 1.0 is better than predicted.",
+  "card": {
+   "text": "O/E below {{1.0}} is better than expected.",
+   "extra": "Below 1.0 is better than predicted.",
+   "points": [
+    "Below 1.0 is better than predicted."
+   ]
+  }
+ },
+ {
+  "id": "cq126",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "CMI rose after a cardiac surgery line opened. Most likely cause?",
+  "choices": [
+   "Change in service mix",
+   "Shorter stays",
+   "Better queries",
+   "Upcoding"
+  ],
+  "answer": 0,
+  "explanation": "CMI moves with surgical volume and service mix, not only with CDI.",
+  "card": {
+   "text": "CMI also moves with {{service mix}}, not only CDI.",
+   "extra": "CMI moves with surgical volume and service mix, not only with CDI.",
+   "points": [
+    "CMI moves with surgical volume and service mix, not only with CDI."
+   ]
+  }
+ },
+ {
+  "id": "cq127",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "Lengths of stay: 2, 3, 3, 4, 18. What is the median?",
+  "choices": [
+   "6",
+   "18",
+   "4",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "The median is the middle value. The mean here is 6.",
+  "card": {
+   "text": "The {{median}} is the middle value.",
+   "extra": "The median is the middle value. The mean here is 6.",
+   "points": [
+    "The median is the middle value.",
+    "The mean here is 6."
+   ]
+  }
+ },
+ {
+  "id": "cq128",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "Which measure best shows typical length of stay when there are outliers?",
+  "choices": [
+   "Mode",
+   "Range",
+   "Mean",
+   "Median"
+  ],
+  "answer": 3,
+  "explanation": "The median resists outliers.",
+  "card": {
+   "text": "The {{median}} resists outliers.",
+   "extra": "The median resists outliers.",
+   "points": [
+    "The median resists outliers."
+   ]
+  }
+ },
+ {
+  "id": "cq129",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "Which chart best shows a metric over 12 months?",
+  "choices": [
+   "Scatter diagram",
+   "Line or run chart",
+   "Histogram",
+   "Pie chart"
+  ],
+  "answer": 1,
+  "explanation": "Line and run charts show trends over time.",
+  "card": {
+   "text": "Trend over time: {{line or run}} chart.",
+   "extra": "Line and run charts show trends over time.",
+   "points": [
+    "Line and run charts show trends over time."
+   ]
+  }
+ },
+ {
+  "id": "cq130",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "Which chart shows the few diagnoses causing most queries?",
+  "choices": [
+   "Control chart",
+   "Pie chart",
+   "Scatter diagram",
+   "Pareto chart"
+  ],
+  "answer": 3,
+  "explanation": "A Pareto chart ranks causes in descending order with a cumulative line.",
+  "card": {
+   "text": "The vital few causes: {{Pareto}} chart.",
+   "extra": "A Pareto chart ranks causes in descending order with a cumulative line.",
+   "points": [
+    "A Pareto chart ranks causes in descending order with a cumulative line."
+   ]
+  }
+ },
+ {
+  "id": "cq131",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "Relative weight rises from 0.9 to 1.4. Base rate is $6,000. Financial impact?",
+  "choices": [
+   "$600",
+   "$8,400",
+   "$3,000",
+   "$5,400"
+  ],
+  "answer": 2,
+  "explanation": "Impact = change in weight x base rate = 0.5 x $6,000 = $3,000.",
+  "card": {
+   "text": "Financial impact = change in {{relative weight}} x base rate.",
+   "extra": "Impact = change in weight x base rate = 0.5 x $6,000 = $3,000.",
+   "points": [
+    "Impact = change in weight x base rate = 0.5 x $6,000 = $3,000."
+   ]
+  }
+ },
+ {
+  "id": "cq132",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "After education, the query rate falls while outcomes hold steady. This means:",
+  "choices": [
+   "An audit is needed",
+   "The education worked",
+   "CDI is missing cases",
+   "Providers are disengaged"
+  ],
+  "answer": 1,
+  "explanation": "Providers are documenting correctly up front, so fewer queries are needed.",
+  "card": {
+   "text": "A falling query rate with stable outcomes means {{education}} worked.",
+   "extra": "Providers are documenting correctly up front, so fewer queries are needed.",
+   "points": [
+    "Providers are documenting correctly up front, so fewer queries are needed."
+   ]
+  }
+ },
+ {
+  "id": "cq133",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "Comparing your CC/MCC capture rate with peer hospitals is:",
+  "choices": [
+   "Trend analysis",
+   "External benchmarking",
+   "Internal benchmarking",
+   "A query audit"
+  ],
+  "answer": 1,
+  "explanation": "External benchmarking uses peer, state or national data.",
+  "card": {
+   "text": "Comparing with peers is {{external}} benchmarking.",
+   "extra": "External benchmarking uses peer, state or national data.",
+   "points": [
+    "External benchmarking uses peer, state or national data."
+   ]
+  }
+ },
+ {
+  "id": "cq134",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "Why is GMLOS used instead of ALOS as the target for a DRG?",
+  "choices": [
+   "It is always longer",
+   "It is less affected by outliers",
+   "It includes observation days",
+   "Payers require ALOS"
+  ],
+  "answer": 1,
+  "explanation": "The geometric mean dampens extreme stays.",
+  "card": {
+   "text": "{{GMLOS}} dampens the effect of outlier stays.",
+   "extra": "The geometric mean dampens extreme stays.",
+   "points": [
+    "The geometric mean dampens extreme stays."
+   ]
+  }
+ },
+ {
+  "id": "cq135",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "A manager says: 'Query only cases that raise the DRG.' What do you do?",
+  "choices": [
+   "Query nothing",
+   "Decline and report through compliance channels",
+   "Ask finance",
+   "Comply"
+  ],
+  "answer": 1,
+  "explanation": "Queries are for accuracy in every case. Follow the ethical standards and report.",
+  "card": {
+   "text": "Querying only for payment violates AHIMA {{ethical standards}}.",
+   "extra": "Queries are for accuracy in every case. Follow the ethical standards and report.",
+   "points": [
+    "Queries are for accuracy in every case.",
+    "Follow the ethical standards and report."
+   ]
+  }
+ },
+ {
+  "id": "cq136",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "A query answer would lower the DRG. What do you do?",
+  "choices": [
+   "Hold the claim",
+   "Report it accurately",
+   "Withdraw the query",
+   "Re-query"
+  ],
+  "answer": 1,
+  "explanation": "Accuracy runs in both directions.",
+  "card": {
+   "text": "Documentation that lowers the DRG is still reported {{accurately}}.",
+   "extra": "Accuracy runs in both directions.",
+   "points": [
+    "Accuracy runs in both directions."
+   ]
+  }
+ },
+ {
+  "id": "cq137",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "Under the False Claims Act, 'knowingly' includes:",
+  "choices": [
+   "Typing errors",
+   "Only proven intent to defraud",
+   "Reckless disregard",
+   "Honest mistakes"
+  ],
+  "answer": 2,
+  "explanation": "Actual knowledge, deliberate ignorance or reckless disregard. Specific intent is not needed.",
+  "card": {
+   "text": "False Claims Act 'knowingly' includes {{reckless disregard}}.",
+   "extra": "Actual knowledge, deliberate ignorance or reckless disregard. Specific intent is not needed.",
+   "points": [
+    "Actual knowledge, deliberate ignorance or reckless disregard.",
+    "Specific intent is not needed."
+   ]
+  }
+ },
+ {
+  "id": "cq138",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "'Qui tam' refers to:",
+  "choices": [
+   "A payer audit",
+   "An appeal level",
+   "A type of query",
+   "A whistleblower lawsuit"
+  ],
+  "answer": 3,
+  "explanation": "A whistleblower sues on the government's behalf and shares the recovery.",
+  "card": {
+   "text": "{{Qui tam}}: a whistleblower suit under the False Claims Act.",
+   "extra": "A whistleblower sues on the government's behalf and shares the recovery.",
+   "points": [
+    "A whistleblower sues on the government's behalf and shares the recovery."
+   ]
+  }
+ },
+ {
+  "id": "cq139",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "Which contractor is paid a contingency fee?",
+  "choices": [
+   "CERT",
+   "QIO",
+   "RAC",
+   "MAC"
+  ],
+  "answer": 2,
+  "explanation": "Recovery Audit Contractors are paid a share of what they recover.",
+  "card": {
+   "text": "The {{RAC}} is paid a contingency fee.",
+   "extra": "Recovery Audit Contractors are paid a share of what they recover.",
+   "points": [
+    "Recovery Audit Contractors are paid a share of what they recover."
+   ]
+  }
+ },
+ {
+  "id": "cq140",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "Which program measures Medicare's improper payment rate by random sample?",
+  "choices": [
+   "CERT",
+   "RAC",
+   "UPIC",
+   "PEPPER"
+  ],
+  "answer": 0,
+  "explanation": "CERT measures the error rate. It does not target fraud.",
+  "card": {
+   "text": "{{CERT}} measures the improper payment rate.",
+   "extra": "CERT measures the error rate. It does not target fraud.",
+   "points": [
+    "CERT measures the error rate.",
+    "It does not target fraud."
+   ]
+  }
+ },
+ {
+  "id": "cq141",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "Which contractor investigates suspected fraud?",
+  "choices": [
+   "CERT",
+   "MAC",
+   "QIO",
+   "UPIC"
+  ],
+  "answer": 3,
+  "explanation": "Unified Program Integrity Contractors investigate and refer cases.",
+  "card": {
+   "text": "The {{UPIC}} investigates suspected fraud.",
+   "extra": "Unified Program Integrity Contractors investigate and refer cases.",
+   "points": [
+    "Unified Program Integrity Contractors investigate and refer cases."
+   ]
+  }
+ },
+ {
+  "id": "cq142",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "Who decides the first level of a Medicare appeal?",
+  "choices": [
+   "An administrative law judge",
+   "Federal court",
+   "The QIC",
+   "The MAC"
+  ],
+  "answer": 3,
+  "explanation": "Level 1 is redetermination by the MAC. Level 2 is the QIC.",
+  "card": {
+   "text": "Medicare appeal level 1: redetermination by the {{MAC}}.",
+   "extra": "Level 1 is redetermination by the MAC. Level 2 is the QIC.",
+   "points": [
+    "Level 1 is redetermination by the MAC.",
+    "Level 2 is the QIC."
+   ]
+  }
+ },
+ {
+  "id": "cq143",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "Which is NOT one of the seven elements of a compliance program?",
+  "choices": [
+   "Auditing and monitoring",
+   "Productivity quotas",
+   "A compliance officer",
+   "Training and education"
+  ],
+  "answer": 1,
+  "explanation": "The seven: standards, officer, training, communication, auditing, enforcement, corrective action.",
+  "card": {
+   "text": "Compliance programs have {{seven}} elements.",
+   "extra": "The seven: standards, officer, training, communication, auditing, enforcement, corrective action.",
+   "points": [
+    "The seven: standards, officer, training, communication, auditing, enforcement, corrective action."
+   ]
+  }
+ },
+ {
+  "id": "cq144",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "The OIG Work Plan tells you:",
+  "choices": [
+   "What the OIG plans to audit",
+   "Your hospital's error rate",
+   "DRG weights",
+   "New ICD-10 codes"
+  ],
+  "answer": 0,
+  "explanation": "Use it to set internal audit priorities.",
+  "card": {
+   "text": "The OIG {{Work Plan}} lists what the OIG plans to audit.",
+   "extra": "Use it to set internal audit priorities.",
+   "points": [
+    "Use it to set internal audit priorities."
+   ]
+  }
+ },
+ {
+  "id": "cq145",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "Progress notes are identical on days 2 through 5. What is the risk?",
+  "choices": [
+   "A HIPAA breach",
+   "Upcoding by coders",
+   "Late entries",
+   "Copy-paste (cloning)"
+  ],
+  "answer": 3,
+  "explanation": "Cloned notes carry outdated information and undermine medical necessity.",
+  "card": {
+   "text": "Identical daily notes suggest {{copy-paste}} (cloning).",
+   "extra": "Cloned notes carry outdated information and undermine medical necessity.",
+   "points": [
+    "Cloned notes carry outdated information and undermine medical necessity."
+   ]
+  }
+ },
+ {
+  "id": "cq146",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "CAC software suggests a code. Who is accountable for it?",
+  "choices": [
+   "IT",
+   "The coder",
+   "The vendor",
+   "The provider"
+  ],
+  "answer": 1,
+  "explanation": "The software suggests. The coder validates and remains accountable.",
+  "card": {
+   "text": "With CAC, the {{coder}} stays accountable for the code.",
+   "extra": "The software suggests. The coder validates and remains accountable.",
+   "points": [
+    "The software suggests.",
+    "The coder validates and remains accountable."
+   ]
+  }
+ },
+ {
+  "id": "cq147",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "AI-generated documentation prompts to providers must:",
+  "choices": [
+   "Be hidden from audit",
+   "Skip clinical indicators",
+   "Suggest the best-paying diagnosis",
+   "Meet the same compliant query standards"
+  ],
+  "answer": 3,
+  "explanation": "Software-generated queries are held to the same standard as human ones.",
+  "card": {
+   "text": "AI-generated queries must meet the same {{compliant query}} standards.",
+   "extra": "Software-generated queries are held to the same standard as human ones.",
+   "points": [
+    "Software-generated queries are held to the same standard as human ones."
+   ]
+  }
+ },
+ {
+  "id": "cq148",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "A patient died and the DRG rests on a single MCC. What process applies?",
+  "choices": [
+   "Immediate billing",
+   "Peer review",
+   "Second-level review",
+   "Post-bill query"
+  ],
+  "answer": 2,
+  "explanation": "Mortalities and single CC/MCC cases are typical second-level review triggers.",
+  "card": {
+   "text": "A death or a single MCC triggers {{second-level}} review.",
+   "extra": "Mortalities and single CC/MCC cases are typical second-level review triggers.",
+   "points": [
+    "Mortalities and single CC/MCC cases are typical second-level review triggers."
+   ]
+  }
+ },
+ {
+  "id": "cq149",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "An audit finds a leading query that changed a DRG. What do you do?",
+  "choices": [
+   "Discipline the provider",
+   "Delete the query",
+   "Ignore it",
+   "Correct it, educate, and review the claim with compliance"
+  ],
+  "answer": 3,
+  "explanation": "Fix the query practice, educate the author, and rebill if warranted.",
+  "card": {
+   "text": "A leading query is corrected, used for {{education}}, and its claim reviewed.",
+   "extra": "Fix the query practice, educate the author, and rebill if warranted.",
+   "points": [
+    "Fix the query practice, educate the author, and rebill if warranted."
+   ]
+  }
+ },
+ {
+  "id": "cq150",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "Queries must be:",
+  "choices": [
+   "Stored by each CDI specialist",
+   "Deleted once answered",
+   "Kept only if agreed",
+   "Retained and retrievable per policy"
+  ],
+  "answer": 3,
+  "explanation": "Policy defines retention and whether they are part of the legal health record.",
+  "card": {
+   "text": "Queries are {{retained}} and retrievable per written policy.",
+   "extra": "Policy defines retention and whether they are part of the legal health record.",
+   "points": [
+    "Policy defines retention and whether they are part of the legal health record."
+   ]
+  }
+ },
+ {
+  "id": "cq151",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "What is the correct way to fix an entry after discharge?",
+  "choices": [
+   "A dated, signed addendum with the original left visible",
+   "Overwrite it",
+   "Back-date a new note",
+   "Delete and retype it"
+  ],
+  "answer": 0,
+  "explanation": "Never delete, overwrite or back-date.",
+  "card": {
+   "text": "Record corrections are dated and signed, with the {{original}} left visible.",
+   "extra": "Never delete, overwrite or back-date.",
+   "points": [
+    "Never delete, overwrite or back-date."
+   ]
+  }
+ },
+ {
+  "id": "cq152",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "The Two-Midnight Rule supports inpatient status when:",
+  "choices": [
+   "Surgery is planned",
+   "The stay costs over a set amount",
+   "The patient is on Medicare Advantage",
+   "The physician expects care to cross two midnights"
+  ],
+  "answer": 3,
+  "explanation": "The expectation and its clinical reasons must be documented.",
+  "card": {
+   "text": "Inpatient status: care is expected to cross {{two midnights}}.",
+   "extra": "The expectation and its clinical reasons must be documented.",
+   "points": [
+    "The expectation and its clinical reasons must be documented."
+   ]
+  }
+ },
+ {
+  "id": "cq153",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "A payer removes documented sepsis as clinically unsupported. What type of denial?",
+  "choices": [
+   "Coding validation",
+   "Medical necessity",
+   "Clinical validation",
+   "Technical"
+  ],
+  "answer": 2,
+  "explanation": "The code matches the documentation, but the payer disputes the clinical support.",
+  "card": {
+   "text": "Payer disputes clinical support for a diagnosis: {{clinical validation}} denial.",
+   "extra": "The code matches the documentation, but the payer disputes the clinical support.",
+   "points": [
+    "The code matches the documentation, but the payer disputes the clinical support."
+   ]
+  }
+ },
+ {
+  "id": "cq154",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "A bonus is offered to CDI staff for each MCC captured. This is:",
+  "choices": [
+   "Required by CMS",
+   "A conflict of interest",
+   "Best practice",
+   "Acceptable if disclosed"
+  ],
+  "answer": 1,
+  "explanation": "Pay tied to DRG outcomes creates pressure to lead. Raise it with compliance.",
+  "card": {
+   "text": "Pay tied to MCC capture is a {{conflict of interest}}.",
+   "extra": "Pay tied to DRG outcomes creates pressure to lead. Raise it with compliance.",
+   "points": [
+    "Pay tied to DRG outcomes creates pressure to lead.",
+    "Raise it with compliance."
+   ]
+  }
  }
 ]

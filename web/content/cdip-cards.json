@@ -1,1236 +1,1802 @@
 [
  {
-  "id": "cdip-d1-001",
+  "id": "cdip-t1-001",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "The principal diagnosis is the condition {{established after study}} to be chiefly responsible for the admission.",
-  "extra": "UHDDS definition. It is not always the admitting diagnosis or the costliest condition.",
+  "text": "{{Principal diagnosis}}",
+  "extra": "The condition established after study to be chiefly responsible for the admission. Sets the MS-DRG family; decided at the end of the stay, not at the door.",
   "points": [
-   "UHDDS definition.",
-   "It is not always the admitting diagnosis or the costliest condition."
+   "The condition established after study to be chiefly responsible for the admission.",
+   "Sets the MS-DRG family; decided at the end of the stay, not at the door."
   ]
  },
  {
-  "id": "cdip-d1-002",
+  "id": "cdip-t1-002",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "A secondary diagnosis is reportable when it needs clinical evaluation, {{treatment}}, diagnostic procedures, a longer stay, or more {{nursing care or monitoring}}.",
-  "extra": "UHDDS 'other diagnoses': conditions that coexist at admission, develop later, or affect care.",
+  "text": "{{Secondary diagnosis}}",
+  "extra": "Any other condition present at admission or arising later that affects the stay. Reportable only if evaluated, treated, tested, or it lengthened the stay or nursing care.",
   "points": [
-   "UHDDS 'other diagnoses': conditions that coexist at admission, develop later, or affect care."
+   "Any other condition present at admission or arising later that affects the stay.",
+   "Reportable only if evaluated, treated, tested, or it lengthened the stay or nursing care."
   ]
  },
  {
-  "id": "cdip-d1-003",
+  "id": "cdip-t1-003",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "Outpatient: uncertain diagnoses such as 'probable' or 'rule out' are {{not coded}}; report the signs and symptoms.",
-  "extra": "The inpatient rule is the opposite: code the uncertain diagnosis as if established.",
+  "text": "{{MS-DRG}}",
+  "extra": "Medicare's inpatient payment group: one per stay, assigned by a grouper. Up to three tiers: without CC/MCC, with CC, with MCC.",
   "points": [
-   "The inpatient rule is the opposite: code the uncertain diagnosis as if established."
+   "Medicare's inpatient payment group: one per stay, assigned by a grouper.",
+   "Up to three tiers: without CC/MCC, with CC, with MCC."
   ]
  },
  {
-  "id": "cdip-d1-004",
+  "id": "cdip-t1-004",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "The word 'with' in the Alphabetic Index presumes a {{causal relationship}} between two conditions.",
-  "extra": "Applies even without linking documentation, unless the provider states they are unrelated.",
+  "text": "{{MCC}}",
+  "extra": "The highest-severity level of secondary diagnosis. One is enough to reach the top MS-DRG tier.",
   "points": [
-   "Applies even without linking documentation, unless the provider states they are unrelated."
+   "The highest-severity level of secondary diagnosis.",
+   "One is enough to reach the top MS-DRG tier."
   ]
  },
  {
-  "id": "cdip-d1-005",
+  "id": "cdip-t1-005",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "Code assignment is based on the provider's {{diagnostic statement}} that the condition exists, not on a particular set of clinical criteria.",
-  "extra": "If the diagnosis looks clinically unsupported, CDI sends a clinical validation query.",
+  "text": "{{CC}}",
+  "extra": "The middle-severity level of secondary diagnosis. Ignored if it is on the exclusion list for the principal diagnosis.",
   "points": [
-   "If the diagnosis looks clinically unsupported, CDI sends a clinical validation query."
+   "The middle-severity level of secondary diagnosis.",
+   "Ignored if it is on the exclusion list for the principal diagnosis."
   ]
  },
  {
-  "id": "cdip-d1-006",
+  "id": "cdip-t1-006",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "POA indicator {{U}} means the documentation is insufficient; {{W}} means the provider cannot clinically determine it.",
-  "extra": "Y is present on admission. N is not present on admission. A 'U' should prompt a query.",
+  "text": "{{POA indicator}}",
+  "extra": "Flag on each inpatient diagnosis: Y, N, U or W. U means documentation is insufficient, so query the provider.",
   "points": [
-   "Y is present on admission.",
-   "N is not present on admission.",
-   "A 'U' should prompt a query."
+   "Flag on each inpatient diagnosis: Y, N, U or W.",
+   "U means documentation is insufficient, so query the provider."
   ]
  },
  {
-  "id": "cdip-d1-007",
+  "id": "cdip-t1-007",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "MS-DRG assignment is driven by the principal diagnosis, secondary diagnoses ({{CC/MCC}}), procedures, sex and {{discharge status}}.",
-  "extra": "A grouper applies this logic to the coded claim.",
+  "text": "{{Uncertain diagnosis}}",
+  "extra": "Documented as probable, suspected, likely or possible at discharge. Inpatient: code as established. Outpatient: code the symptoms instead.",
   "points": [
-   "A grouper applies this logic to the coded claim."
+   "Documented as probable, suspected, likely or possible at discharge.",
+   "Inpatient: code as established. Outpatient: code the symptoms instead."
   ]
  },
  {
-  "id": "cdip-d1-008",
+  "id": "cdip-t1-008",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "Only {{one}} CC or MCC is needed to move a case to the higher-severity MS-DRG.",
-  "extra": "More CCs do not raise the MS-DRG further, but they do raise APR-DRG severity.",
+  "text": "{{Official Guidelines for Coding and Reporting}}",
+  "extra": "The rule book for applying ICD-10-CM and ICD-10-PCS codes. Following it is required under HIPAA; code-book instructions outrank it.",
   "points": [
-   "More CCs do not raise the MS-DRG further, but they do raise APR-DRG severity."
+   "The rule book for applying ICD-10-CM and ICD-10-PCS codes.",
+   "Following it is required under HIPAA; code-book instructions outrank it."
   ]
  },
  {
-  "id": "cdip-d1-009",
+  "id": "cdip-t1-009",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "A secondary diagnosis does not count as a CC/MCC when it is on the {{CC exclusion}} list for the principal diagnosis.",
-  "extra": "This stops closely related conditions from counting twice.",
+  "text": "{{Cooperating Parties}}",
+  "extra": "AHA, AHIMA, CMS and NCHS. The four bodies that approve the official coding guidelines.",
   "points": [
-   "This stops closely related conditions from counting twice."
+   "AHA, AHIMA, CMS and NCHS.",
+   "The four bodies that approve the official coding guidelines."
   ]
  },
  {
-  "id": "cdip-d1-010",
+  "id": "cdip-t1-010",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "APR-DRGs give each case a {{severity of illness}} and a {{risk of mortality}} subclass from 1 (minor) to 4 (extreme).",
-  "extra": "Driven by the interaction of multiple secondary diagnoses, age and procedures.",
+  "text": "{{AHA Coding Clinic}}",
+  "extra": "Quarterly publication of official ICD-10-CM/PCS coding advice. The tiebreaker when CDI and coding disagree; cite year and quarter.",
   "points": [
-   "Driven by the interaction of multiple secondary diagnoses, age and procedures."
+   "Quarterly publication of official ICD-10-CM/PCS coding advice.",
+   "The tiebreaker when CDI and coding disagree; cite year and quarter."
   ]
  },
  {
-  "id": "cdip-d1-011",
+  "id": "cdip-t1-011",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "ICD-10-PCS codes have {{7}} characters; in the Medical and Surgical section the third identifies the {{root operation}}.",
-  "extra": "Section, body system, root operation, body part, approach, device, qualifier.",
+  "text": "{{UHDDS}}",
+  "extra": "Federal data set that defines principal diagnosis, other diagnoses and principal procedure. Its definitions apply to inpatient stays, not outpatient encounters.",
   "points": [
-   "Section, body system, root operation, body part, approach, device, qualifier."
+   "Federal data set that defines principal diagnosis, other diagnoses and principal procedure.",
+   "Its definitions apply to inpatient stays, not outpatient encounters."
   ]
  },
  {
-  "id": "cdip-d1-012",
+  "id": "cdip-t1-012",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "Severe sepsis needs the systemic infection code first, then {{R65.20}} (or R65.21 with septic shock), plus codes for each organ dysfunction.",
-  "extra": "The provider must link the organ dysfunction to sepsis.",
+  "text": "{{Working DRG}}",
+  "extra": "Provisional DRG assigned by CDI during the stay. Changes as documentation develops; gives the expected length of stay.",
   "points": [
-   "The provider must link the organ dysfunction to sepsis."
+   "Provisional DRG assigned by CDI during the stay.",
+   "Changes as documentation develops; gives the expected length of stay."
   ]
  },
  {
-  "id": "cdip-d1-013",
+  "id": "cdip-t1-013",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "Coding Clinic, the official source of ICD-10-CM/PCS coding advice, is published by the {{American Hospital Association}}.",
-  "extra": "CPT Assistant, from the AMA, is the equivalent for CPT.",
+  "text": "{{DRG reconciliation}}",
+  "extra": "CDI and coding compare the concurrent DRG with the final one and resolve differences. Settled with official sources and the escalation policy, not by rank.",
   "points": [
-   "CPT Assistant, from the AMA, is the equivalent for CPT."
+   "CDI and coding compare the concurrent DRG with the final one and resolve differences.",
+   "Settled with official sources and the escalation policy, not by rank."
   ]
  },
  {
-  "id": "cdip-d1-014",
+  "id": "cdip-t1-014",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "The four Cooperating Parties are the AHA, AHIMA, {{CMS}} and {{NCHS}}.",
-  "extra": "They approve the Official Guidelines for Coding and Reporting.",
+  "text": "{{Relative weight}}",
+  "extra": "Number on each MS-DRG showing its resource intensity; 1.0 is average. Payment is roughly this number times the hospital base rate.",
   "points": [
-   "They approve the Official Guidelines for Coding and Reporting."
+   "Number on each MS-DRG showing its resource intensity; 1.0 is average.",
+   "Payment is roughly this number times the hospital base rate."
   ]
  },
  {
-  "id": "cdip-d1-015",
+  "id": "cdip-t1-015",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "ICD-10-CM is maintained by {{NCHS}}; ICD-10-PCS is maintained by {{CMS}}.",
-  "extra": "NCHS is part of the CDC.",
+  "text": "{{'With' convention}}",
+  "extra": "The Alphabetic Index presumes two conditions are related. Diabetes plus CKD is coded as linked without a query, unless documented as unrelated.",
   "points": [
-   "NCHS is part of the CDC."
+   "The Alphabetic Index presumes two conditions are related.",
+   "Diabetes plus CKD is coded as linked without a query, unless documented as unrelated."
   ]
  },
  {
-  "id": "cdip-d1-016",
+  "id": "cdip-t1-016",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "The {{working DRG}} is assigned concurrently during the stay; the final DRG is assigned by coding after discharge.",
-  "extra": "The working DRG changes as documentation evolves and helps estimate length of stay.",
+  "text": "{{Combination code}}",
+  "extra": "One code that captures two diagnoses, or a diagnosis with its complication. Use it instead of separate codes when it fully describes the condition.",
   "points": [
-   "The working DRG changes as documentation evolves and helps estimate length of stay."
+   "One code that captures two diagnoses, or a diagnosis with its complication.",
+   "Use it instead of separate codes when it fully describes the condition."
   ]
  },
  {
-  "id": "cdip-d1-017",
+  "id": "cdip-t1-017",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "Signs and symptoms that are integral to a confirmed diagnosis are {{not coded}} separately.",
-  "extra": "Symptoms not routinely associated with the diagnosis may be coded.",
+  "text": "{{Etiology/manifestation convention}}",
+  "extra": "'Code first' the underlying cause, then 'use additional code'. The second code of the pair is never sequenced first.",
   "points": [
-   "Symptoms not routinely associated with the diagnosis may be coded."
+   "'Code first' the underlying cause, then 'use additional code'.",
+   "The second code of the pair is never sequenced first."
   ]
  },
  {
-  "id": "cdip-d1-018",
+  "id": "cdip-t1-018",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "An MCC is the {{highest}} severity level of secondary diagnosis; a CC is the middle level.",
-  "extra": "MS-DRG families are often split three ways: with MCC, with CC, without CC/MCC.",
+  "text": "{{Excludes1}}",
+  "extra": "Note meaning 'not coded here'. The two conditions cannot be reported together.",
   "points": [
-   "MS-DRG families are often split three ways: with MCC, with CC, without CC/MCC."
+   "Note meaning 'not coded here'.",
+   "The two conditions cannot be reported together."
   ]
  },
  {
-  "id": "cdip-d1-019",
+  "id": "cdip-t1-019",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "Complication codes require the provider to document a {{cause-and-effect relationship}} between the condition and the care or procedure.",
-  "extra": "Not every condition after surgery is a complication. Query when the link is unclear.",
+  "text": "{{Excludes2}}",
+  "extra": "Note meaning 'not included here'. Both conditions may be reported if the patient has both.",
   "points": [
-   "Not every condition after surgery is a complication.",
-   "Query when the link is unclear."
+   "Note meaning 'not included here'.",
+   "Both conditions may be reported if the patient has both."
   ]
  },
  {
-  "id": "cdip-d1-020",
+  "id": "cdip-t1-020",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "An 'Excludes1' note means the two conditions are {{never coded together}}; 'Excludes2' means both may be coded if present.",
-  "extra": "Excludes1 is 'not coded here'. Excludes2 is 'not included here'.",
+  "text": "{{Integral signs and symptoms}}",
+  "extra": "Findings that are an expected part of a confirmed diagnosis. Not coded separately; cough with pneumonia is the classic example.",
   "points": [
-   "Excludes1 is 'not coded here'.",
-   "Excludes2 is 'not included here'."
+   "Findings that are an expected part of a confirmed diagnosis.",
+   "Not coded separately; cough with pneumonia is the classic example."
   ]
  },
  {
-  "id": "cdip-d1-021",
+  "id": "cdip-t1-021",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "'Code first' and 'use additional code' notes set the {{sequencing}} of etiology and manifestation codes.",
-  "extra": "The underlying condition goes first, then the manifestation.",
+  "text": "{{Complication of care}}",
+  "extra": "A condition caused by medical or surgical care. The provider must document the cause-and-effect link; never assume it.",
   "points": [
-   "The underlying condition goes first, then the manifestation."
+   "A condition caused by medical or surgical care.",
+   "The provider must document the cause-and-effect link; never assume it."
   ]
  },
  {
-  "id": "cdip-d1-022",
+  "id": "cdip-t1-022",
+  "kind": "term",
   "topic": "Clinical Coding Practice",
   "domain": "Clinical Coding Practice",
-  "text": "A code is valid only when carried to the highest number of {{characters}} available.",
-  "extra": "A three-character category that has subdivisions cannot be reported on its own.",
+  "text": "{{Principal procedure}}",
+  "extra": "Performed for definitive treatment, or to treat a complication. If several qualify, choose the one most related to the principal diagnosis.",
   "points": [
-   "A three-character category that has subdivisions cannot be reported on its own."
+   "Performed for definitive treatment, or to treat a complication.",
+   "If several qualify, choose the one most related to the principal diagnosis."
   ]
  },
  {
-  "id": "cdip-d2-001",
+  "id": "cdip-t1-023",
+  "kind": "term",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "text": "{{ICD-10-PCS}}",
+  "extra": "Inpatient procedure code set, maintained by CMS. Seven characters, each position with a fixed meaning.",
+  "points": [
+   "Inpatient procedure code set, maintained by CMS.",
+   "Seven characters, each position with a fixed meaning."
+  ]
+ },
+ {
+  "id": "cdip-t1-024",
+  "kind": "term",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "text": "{{Root operation}}",
+  "extra": "Third character of a Medical and Surgical procedure code. States the objective: Excision is a portion, Resection is all of a body part.",
+  "points": [
+   "Third character of a Medical and Surgical procedure code.",
+   "States the objective: Excision is a portion, Resection is all of a body part."
+  ]
+ },
+ {
+  "id": "cdip-t1-025",
+  "kind": "term",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "text": "{{APR-DRG}}",
+  "extra": "DRG system with four severity subclasses, used by many Medicaid plans. Every secondary diagnosis can matter, not just one CC or MCC.",
+  "points": [
+   "DRG system with four severity subclasses, used by many Medicaid plans.",
+   "Every secondary diagnosis can matter, not just one CC or MCC."
+  ]
+ },
+ {
+  "id": "cdip-t1-026",
+  "kind": "term",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "text": "{{SOI and ROM}}",
+  "extra": "Two APR-DRG scores, each from 1 (minor) to 4 (extreme). One drives payment and resource use; the other drives mortality risk adjustment.",
+  "points": [
+   "Two APR-DRG scores, each from 1 (minor) to 4 (extreme).",
+   "One drives payment and resource use; the other drives mortality risk adjustment."
+  ]
+ },
+ {
+  "id": "cdip-t1-027",
+  "kind": "term",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "text": "{{Hospital-acquired condition (HAC)}}",
+  "extra": "A reasonably preventable event such as a stage 3 pressure ulcer or CAUTI. If not present on admission, it cannot count as a CC or MCC.",
+  "points": [
+   "A reasonably preventable event such as a stage 3 pressure ulcer or CAUTI.",
+   "If not present on admission, it cannot count as a CC or MCC."
+  ]
+ },
+ {
+  "id": "cdip-t1-028",
+  "kind": "term",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "text": "{{CC exclusion list}}",
+  "extra": "Stops a secondary diagnosis counting when it is too close to the principal diagnosis. Example: the chronic and acute forms of the same condition.",
+  "points": [
+   "Stops a secondary diagnosis counting when it is too close to the principal diagnosis.",
+   "Example: the chronic and acute forms of the same condition."
+  ]
+ },
+ {
+  "id": "cdip-t1-029",
+  "kind": "term",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "text": "{{HCC}}",
+  "extra": "Diagnosis groups that predict next year's cost and set a risk score. Conditions must be documented and coded again every calendar year.",
+  "points": [
+   "Diagnosis groups that predict next year's cost and set a risk score.",
+   "Conditions must be documented and coded again every calendar year."
+  ]
+ },
+ {
+  "id": "cdip-t1-030",
+  "kind": "term",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "text": "{{First-listed diagnosis}}",
+  "extra": "Outpatient counterpart of the principal diagnosis. The UHDDS principal-diagnosis definition does not apply to outpatients.",
+  "points": [
+   "Outpatient counterpart of the principal diagnosis.",
+   "The UHDDS principal-diagnosis definition does not apply to outpatients."
+  ]
+ },
+ {
+  "id": "cdip-t2-001",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "New CDI specialists need structured orientation with a {{competency assessment}} and ongoing audits of their reviews.",
-  "extra": "Include record review, query writing, coding guidelines and clinical criteria.",
+  "text": "{{Clinical documentation integrity (CDI)}}",
+  "extra": "Making the health record tell the patient's true and complete story. Purpose is accuracy; payment and quality scores are results, never the goal.",
   "points": [
-   "Include record review, query writing, coding guidelines and clinical criteria."
+   "Making the health record tell the patient's true and complete story.",
+   "Purpose is accuracy; payment and quality scores are results, never the goal."
   ]
  },
  {
-  "id": "cdip-d2-002",
+  "id": "cdip-t2-002",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "Documentation accuracy affects payment, quality scores, {{risk adjustment}}, public reporting, research and public health data.",
-  "extra": "This is the core message of provider education.",
+  "text": "{{Physician advisor}}",
+  "extra": "Respected physician who supports the program and teaches peers. First step when a provider ignores or disputes a query.",
   "points": [
-   "This is the core message of provider education."
+   "Respected physician who supports the program and teaches peers.",
+   "First step when a provider ignores or disputes a query."
   ]
  },
  {
-  "id": "cdip-d2-003",
+  "id": "cdip-t2-003",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "Value-Based Purchasing, the Readmissions Reduction Program and the HAC Reduction Program all rely on {{coded claims data}}.",
-  "extra": "Incomplete documentation makes patients look healthier and outcomes look worse.",
+  "text": "{{Escalation policy}}",
+  "extra": "Written path for unanswered or disputed queries. Provider, then physician advisor, then department chair, then CMO.",
   "points": [
-   "Incomplete documentation makes patients look healthier and outcomes look worse."
+   "Written path for unanswered or disputed queries.",
+   "Provider, then physician advisor, then department chair, then CMO."
   ]
  },
  {
-  "id": "cdip-d2-004",
+  "id": "cdip-t2-004",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "HCCs (Hierarchical Condition Categories) are used for {{risk adjustment}}, most notably in Medicare Advantage.",
-  "extra": "Risk scores reset every year.",
+  "text": "{{AHIMA practice briefs}}",
+  "extra": "Published guidance documents from the HIM professional association. Facility CDI policies should be based on them.",
   "points": [
-   "Risk scores reset every year."
+   "Published guidance documents from the HIM professional association.",
+   "Facility CDI policies should be based on them."
   ]
  },
  {
-  "id": "cdip-d2-005",
+  "id": "cdip-t2-005",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "MEAT criteria that support an HCC diagnosis: Monitor, {{Evaluate}}, Assess/Address, {{Treat}}.",
-  "extra": "At least one element should be documented for each reported condition.",
+  "text": "{{CDI policies and procedures}}",
+  "extra": "The program's written rules. Cover who is reviewed, when to query, time frames, escalation and retention.",
   "points": [
-   "At least one element should be documented for each reported condition."
+   "The program's written rules.",
+   "Cover who is reviewed, when to query, time frames, escalation and retention."
   ]
  },
  {
-  "id": "cdip-d2-006",
+  "id": "cdip-t2-006",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "PSI 90 is a composite of AHRQ {{Patient Safety Indicators}} calculated from coded data.",
-  "extra": "It feeds the HAC Reduction Program.",
+  "text": "{{Seven criteria for high-quality documentation}}",
+  "extra": "Legible, reliable, precise, complete, consistent, clear, timely. Scenarios ask which one a flawed note fails.",
   "points": [
-   "It feeds the HAC Reduction Program."
+   "Legible, reliable, precise, complete, consistent, clear, timely.",
+   "Scenarios ask which one a flawed note fails."
   ]
  },
  {
-  "id": "cdip-d2-007",
+  "id": "cdip-t2-007",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "Regular joint meetings between CDI and {{coding}} staff reduce DRG mismatches and align guideline interpretation.",
-  "extra": "Share Coding Clinic updates and review mismatch cases together.",
+  "text": "{{Reliable}}",
+  "extra": "Documentation criterion: the treatment matches the documented diagnosis. A transfusion with no diagnosis documented fails it.",
   "points": [
-   "Share Coding Clinic updates and review mismatch cases together."
+   "Documentation criterion: the treatment matches the documented diagnosis.",
+   "A transfusion with no diagnosis documented fails it."
   ]
  },
  {
-  "id": "cdip-d2-008",
+  "id": "cdip-t2-008",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "For case management, accurate documentation supports {{medical necessity}}, level of care and discharge planning.",
-  "extra": "It also supports the expected length of stay for the working DRG.",
+  "text": "{{Precise}}",
+  "extra": "Documentation criterion: exact and specific. 'Chest pain' with no cause, or 'CHF' with no type, fails it.",
   "points": [
-   "It also supports the expected length of stay for the working DRG."
+   "Documentation criterion: exact and specific.",
+   "'Chest pain' with no cause, or 'CHF' with no type, fails it."
   ]
  },
  {
-  "id": "cdip-d2-009",
+  "id": "cdip-t2-009",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "Under the {{Two-Midnight Rule}}, inpatient admission is generally appropriate when the physician expects care to span at least two midnights.",
-  "extra": "The expectation and its clinical basis must be documented.",
+  "text": "{{Multidisciplinary collaboration}}",
+  "extra": "CDI working with coding, providers, case management, quality and compliance. CDI and coding should train together and reconcile DRGs together.",
   "points": [
-   "The expectation and its clinical basis must be documented."
+   "CDI working with coding, providers, case management, quality and compliance.",
+   "CDI and coding should train together and reconcile DRGs together."
   ]
  },
  {
-  "id": "cdip-d2-010",
+  "id": "cdip-t2-010",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "A CDI mission statement should centre on documentation {{integrity}}, not revenue.",
-  "extra": "The mission guides policies, metrics and how the program is explained to providers.",
+  "text": "{{Provider education}}",
+  "extra": "Ongoing teaching on what specific wording the record needs. The fix for a recurring query pattern; best when specialty-specific.",
   "points": [
-   "The mission guides policies, metrics and how the program is explained to providers."
+   "Ongoing teaching on what specific wording the record needs.",
+   "The fix for a recurring query pattern; best when specialty-specific."
   ]
  },
  {
-  "id": "cdip-d2-011",
+  "id": "cdip-t2-011",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "The IPPS final rule, with the year's MS-DRG changes, is published by {{CMS}} around August and takes effect October 1.",
-  "extra": "CDI leaders should review it each year and update education.",
+  "text": "{{Andragogy}}",
+  "extra": "Adult learning principles. Adults want relevant, problem-centered, brief, case-based teaching.",
   "points": [
-   "CDI leaders should review it each year and update education."
+   "Adult learning principles.",
+   "Adults want relevant, problem-centered, brief, case-based teaching."
   ]
  },
  {
-  "id": "cdip-d2-012",
+  "id": "cdip-t2-012",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "Outpatient CDI focuses on {{HCC}} capture, medical necessity and accurate E/M and CPT reporting.",
-  "extra": "Reviews are often prospective, before the visit.",
+  "text": "{{Needs assessment}}",
+  "extra": "Finding the gap before choosing what to teach. Uses query trends, audits, denials and PEPPER data.",
   "points": [
-   "Reviews are often prospective, before the visit."
+   "Finding the gap before choosing what to teach.",
+   "Uses query trends, audits, denials and PEPPER data."
   ]
  },
  {
-  "id": "cdip-d2-013",
+  "id": "cdip-t2-013",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "Expanding CDI review from Medicare only to {{all payers}} gives consistent documentation and better data.",
-  "extra": "Many payers use APR-DRGs, where severity and risk of mortality matter.",
+  "text": "{{One-on-one education}}",
+  "extra": "Teaching a single provider in the moment. Highest-impact method for one provider's repeated gap.",
   "points": [
-   "Many payers use APR-DRGs, where severity and risk of mortality matter."
+   "Teaching a single provider in the moment.",
+   "Highest-impact method for one provider's repeated gap."
   ]
  },
  {
-  "id": "cdip-d2-014",
+  "id": "cdip-t2-014",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "Query templates should be approved by a {{multidisciplinary}} group and checked against the compliant query practice brief.",
-  "extra": "Templates must still be tailored with the patient's own clinical indicators.",
+  "text": "{{Tip sheet}}",
+  "extra": "Short specialty reference for common diagnoses. A point-of-care reminder that reinforces formal teaching.",
   "points": [
-   "Templates must still be tailored with the patient's own clinical indicators."
+   "Short specialty reference for common diagnoses.",
+   "A point-of-care reminder that reinforces formal teaching."
   ]
  },
  {
-  "id": "cdip-d2-015",
+  "id": "cdip-t2-015",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "Providers who may be queried include physicians and other {{licensed practitioners}} legally accountable for the diagnosis, such as NPs and PAs.",
-  "extra": "Policy should also address residents.",
+  "text": "{{Documentation improvement project}}",
+  "extra": "Focused effort on one documentation gap. Needs a baseline, an intervention and a re-measurement.",
   "points": [
-   "Policy should also address residents."
+   "Focused effort on one documentation gap.",
+   "Needs a baseline, an intervention and a re-measurement."
   ]
  },
  {
-  "id": "cdip-d2-016",
+  "id": "cdip-t2-016",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "Provider education should be {{specialty specific}}: surgeons, hospitalists and cardiologists have different documentation gaps.",
-  "extra": "Use real cases from that service.",
+  "text": "{{PDSA cycle}}",
+  "extra": "Plan, Do, Study, Act. Test a change on a small scale, check the result, then adopt or adjust.",
   "points": [
-   "Use real cases from that service."
+   "Plan, Do, Study, Act.",
+   "Test a change on a small scale, check the result, then adopt or adjust."
   ]
  },
  {
-  "id": "cdip-d2-017",
+  "id": "cdip-t2-017",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "Tip sheets and pocket cards work as {{point-of-care}} reminders after formal education.",
-  "extra": "Keep them short and limited to the service's most common gaps.",
+  "text": "{{Root cause analysis}}",
+  "extra": "Finding why a problem happens before fixing it. Comes before choosing the intervention.",
   "points": [
-   "Keep them short and limited to the service's most common gaps."
+   "Finding why a problem happens before fixing it.",
+   "Comes before choosing the intervention."
   ]
  },
  {
-  "id": "cdip-d2-018",
+  "id": "cdip-t2-018",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "A provider who repeatedly ignores queries is handled through the {{chain of command}} set out in policy.",
-  "extra": "Trends are shared with the physician advisor and medical staff leadership.",
+  "text": "{{CDI steering committee}}",
+  "extra": "Cross-functional oversight group for the program. Sets goals, reviews metrics and removes barriers.",
   "points": [
-   "Trends are shared with the physician advisor and medical staff leadership."
+   "Cross-functional oversight group for the program.",
+   "Sets goals, reviews metrics and removes barriers."
   ]
  },
  {
-  "id": "cdip-d2-019",
+  "id": "cdip-t2-019",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "The physician advisor acts as a {{liaison}} between the CDI team and the medical staff.",
-  "extra": "Also supports clinical validation, appeals and education.",
+  "text": "{{Executive sponsor}}",
+  "extra": "Senior leader who champions the program. Won by showing effects on quality, compliance and finance together.",
   "points": [
-   "Also supports clinical validation, appeals and education."
+   "Senior leader who champions the program.",
+   "Won by showing effects on quality, compliance and finance together."
   ]
  },
  {
-  "id": "cdip-d2-020",
+  "id": "cdip-t2-020",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "When a provider disagrees with a query, the response is {{respected}}; CDI does not keep re-querying for a different answer.",
-  "extra": "Escalate only real clinical validation or compliance concerns.",
+  "text": "{{Mission statement}}",
+  "extra": "Written declaration of why the program exists. Should centre on accurate documentation, not revenue.",
   "points": [
-   "Escalate only real clinical validation or compliance concerns."
+   "Written declaration of why the program exists.",
+   "Should centre on accurate documentation, not revenue."
   ]
  },
  {
-  "id": "cdip-d2-021",
+  "id": "cdip-t2-021",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "Education for new residents and medical staff should be part of {{onboarding}}.",
-  "extra": "Early habits are easier to build than to correct.",
+  "text": "{{Change management}}",
+  "extra": "Planned approach to getting people to adopt a new way of working. Explain why, involve those affected, show quick wins.",
   "points": [
-   "Early habits are easier to build than to correct."
+   "Planned approach to getting people to adopt a new way of working.",
+   "Explain why, involve those affected, show quick wins."
   ]
  },
  {
-  "id": "cdip-d2-022",
+  "id": "cdip-t2-022",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "Effective CDI leaders share results with executives through a {{dashboard}} that covers quality as well as financial measures.",
-  "extra": "For example severity capture, O/E mortality, response rates and denials.",
+  "text": "{{Medical necessity}}",
+  "extra": "A service must be reasonable and necessary to diagnose or treat. Documentation must show why this patient needed this service in this setting.",
   "points": [
-   "For example severity capture, O/E mortality, response rates and denials."
+   "A service must be reasonable and necessary to diagnose or treat.",
+   "Documentation must show why this patient needed this service in this setting."
   ]
  },
  {
-  "id": "cdip-d2-023",
+  "id": "cdip-t2-023",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "Accurate coded data supports {{public health}} surveillance and research, not only billing.",
-  "extra": "ICD codes feed registries, epidemiology and resource planning.",
+  "text": "{{Risk adjustment}}",
+  "extra": "Adjusting outcomes or payment for how sick patients are. Missing comorbidities make outcomes look worse than expected.",
   "points": [
-   "ICD codes feed registries, epidemiology and resource planning."
+   "Adjusting outcomes or payment for how sick patients are.",
+   "Missing comorbidities make outcomes look worse than expected."
   ]
  },
  {
-  "id": "cdip-d2-024",
+  "id": "cdip-t2-024",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "After an education session, its effect is checked by {{re-measuring}} the targeted documentation.",
-  "extra": "No change in the data means the education needs a different approach.",
+  "text": "{{Value-Based Purchasing}}",
+  "extra": "Medicare program adjusting hospital payment on quality and efficiency measures. Relies on coded data, so documentation affects the score.",
   "points": [
-   "No change in the data means the education needs a different approach."
+   "Medicare program adjusting hospital payment on quality and efficiency measures.",
+   "Relies on coded data, so documentation affects the score."
   ]
  },
  {
-  "id": "cdip-d2-025",
+  "id": "cdip-t2-025",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "Coding and CDI professionals need {{continuing education}} each year to keep pace with code and guideline changes.",
-  "extra": "CDIP holders report CEUs every two-year cycle.",
+  "text": "{{Readmissions Reduction Program}}",
+  "extra": "Medicare penalty for excess 30-day returns to hospital. Risk-adjusted, so comorbidity capture matters.",
   "points": [
-   "CDIP holders report CEUs every two-year cycle."
+   "Medicare penalty for excess 30-day returns to hospital.",
+   "Risk-adjusted, so comorbidity capture matters."
   ]
  },
  {
-  "id": "cdip-d2-026",
+  "id": "cdip-t2-026",
+  "kind": "term",
   "topic": "Education and Leadership Development",
   "domain": "Education and Leadership Development",
-  "text": "A clinical documentation gap that affects many providers is best fixed with a {{system-level}} change, such as a template or order set, plus education.",
-  "extra": "Queries fix one record; process changes fix the pattern.",
+  "text": "{{Patient Safety Indicators (PSI)}}",
+  "extra": "AHRQ measures that flag possibly preventable complications from coded data. CDI checks POA status and exclusions, and never hides a true event.",
   "points": [
-   "Queries fix one record; process changes fix the pattern."
+   "AHRQ measures that flag possibly preventable complications from coded data.",
+   "CDI checks POA status and exclusions, and never hides a true event."
   ]
  },
  {
-  "id": "cdip-d3-001",
+  "id": "cdip-t2-027",
+  "kind": "term",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "text": "{{Case management}}",
+  "extra": "Team managing level of care, length of stay and discharge planning. CDI shares the working DRG and its GMLOS with them.",
+  "points": [
+   "Team managing level of care, length of stay and discharge planning.",
+   "CDI shares the working DRG and its GMLOS with them."
+  ]
+ },
+ {
+  "id": "cdip-t2-028",
+  "kind": "term",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "text": "{{Inter-rater reliability}}",
+  "extra": "Checking that different CDI reviewers reach the same conclusion on the same record. A core part of staff competency and audit.",
+  "points": [
+   "Checking that different CDI reviewers reach the same conclusion on the same record.",
+   "A core part of staff competency and audit."
+  ]
+ },
+ {
+  "id": "cdip-t2-029",
+  "kind": "term",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "text": "{{ACDIS}}",
+  "extra": "Association of CDI specialists; offers the CCDS credential. Co-author, with AHIMA, of the compliant query practice brief.",
+  "points": [
+   "Association of CDI specialists; offers the CCDS credential.",
+   "Co-author, with AHIMA, of the compliant query practice brief."
+  ]
+ },
+ {
+  "id": "cdip-t2-030",
+  "kind": "term",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "text": "{{Outpatient CDI}}",
+  "extra": "Documentation review for clinic, emergency and physician-practice encounters. Focus is HCC capture and medical necessity, not DRGs.",
+  "points": [
+   "Documentation review for clinic, emergency and physician-practice encounters.",
+   "Focus is HCC capture and medical necessity, not DRGs."
+  ]
+ },
+ {
+  "id": "cdip-t3-001",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "A query is indicated when documentation is conflicting, {{incomplete}}, imprecise, illegible, ambiguous or {{inconsistent}}.",
-  "extra": "Also when indicators lack a diagnosis, or a diagnosis lacks clinical support.",
+  "text": "{{Query}}",
+  "extra": "A question to a provider to clarify documentation in the record. It asks; it never tells the provider what to write.",
   "points": [
-   "Also when indicators lack a diagnosis, or a diagnosis lacks clinical support."
+   "A question to a provider to clarify documentation in the record.",
+   "It asks; it never tells the provider what to write."
   ]
  },
  {
-  "id": "cdip-d3-002",
+  "id": "cdip-t3-002",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "Every query must present the relevant {{clinical indicators}} from the health record.",
-  "extra": "Indicators show why the question is being asked and let the provider answer from the facts.",
+  "text": "{{Guidelines for Achieving a Compliant Query Practice}}",
+  "extra": "Joint AHIMA/ACDIS document that sets the standard for querying. Applies to everyone who queries, in every setting, for every payer.",
   "points": [
-   "Indicators show why the question is being asked and let the provider answer from the facts."
+   "Joint AHIMA/ACDIS document that sets the standard for querying.",
+   "Applies to everyone who queries, in every setting, for every payer."
   ]
  },
  {
-  "id": "cdip-d3-003",
+  "id": "cdip-t3-003",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "The three compliant query formats are {{open-ended}}, {{multiple choice}} and {{yes/no}}.",
-  "extra": "Yes/no has restricted uses.",
+  "text": "{{Clinical indicators}}",
+  "extra": "Patient-specific evidence: signs, symptoms, labs, imaging, treatments. Every query must cite them; without them it is non-compliant.",
   "points": [
-   "Yes/no has restricted uses."
+   "Patient-specific evidence: signs, symptoms, labs, imaging, treatments.",
+   "Every query must cite them; without them it is non-compliant."
   ]
  },
  {
-  "id": "cdip-d3-004",
+  "id": "cdip-t3-004",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "Yes/no queries are acceptable for {{POA status}}, cause and effect between documented conditions, resolving conflicts, and specifying a documented diagnosis.",
-  "extra": "Never to introduce a new diagnosis.",
+  "text": "{{Leading query}}",
+  "extra": "A question that steers the provider toward a particular answer. Signs: one option only, 'please document X', or any mention of payment.",
   "points": [
-   "Never to introduce a new diagnosis."
+   "A question that steers the provider toward a particular answer.",
+   "Signs: one option only, 'please document X', or any mention of payment."
   ]
  },
  {
-  "id": "cdip-d3-005",
+  "id": "cdip-t3-005",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "Verbal queries must meet the same standards as written queries and be {{documented}} at the time.",
-  "extra": "Record the indicators and options that were presented.",
+  "text": "{{Open-ended query}}",
+  "extra": "Lets the provider answer in their own words. Lowest risk of leading.",
   "points": [
-   "Record the indicators and options that were presented."
+   "Lets the provider answer in their own words.",
+   "Lowest risk of leading."
   ]
  },
  {
-  "id": "cdip-d3-006",
+  "id": "cdip-t3-006",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "Concurrent review happens while the patient is {{still in the hospital}}; retrospective review happens after discharge and before billing.",
-  "extra": "Post-bill review happens after the claim has been submitted.",
+  "text": "{{Multiple-choice query}}",
+  "extra": "Offers a list of clinically supported options. Must include 'other' and 'unable to determine'; may include a new diagnosis.",
   "points": [
-   "Post-bill review happens after the claim has been submitted."
+   "Offers a list of clinically supported options.",
+   "Must include 'other' and 'unable to determine'; may include a new diagnosis."
   ]
  },
  {
-  "id": "cdip-d3-007",
+  "id": "cdip-t3-007",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "AHIMA's characteristics of high-quality documentation: legible, reliable, {{precise}}, complete, {{consistent}}, clear and timely.",
-  "extra": "Seven characteristics. A gap in any of them can justify a query.",
+  "text": "{{Yes/No query}}",
+  "extra": "Narrow format answered in one word. Allowed for POA status or a documented diagnosis; never to add a new diagnosis.",
   "points": [
-   "Seven characteristics.",
-   "A gap in any of them can justify a query."
+   "Narrow format answered in one word.",
+   "Allowed for POA status or a documented diagnosis; never to add a new diagnosis."
   ]
  },
  {
-  "id": "cdip-d3-008",
+  "id": "cdip-t3-008",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "SIRS criteria include heart rate over {{90}} and respiratory rate over {{20}}.",
-  "extra": "Also temperature above 38 C or below 36 C, and WBC above 12,000, below 4,000, or more than 10% bands.",
+  "text": "{{Verbal query}}",
+  "extra": "A clarification asked in person or by phone. Same non-leading standard; must be documented per policy.",
   "points": [
-   "Also temperature above 38 C or below 36 C, and WBC above 12,000, below 4,000, or more than 10% bands."
+   "A clarification asked in person or by phone.",
+   "Same non-leading standard; must be documented per policy."
   ]
  },
  {
-  "id": "cdip-d3-009",
+  "id": "cdip-t3-009",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "Sepsis-3 defines sepsis as organ dysfunction from infection, shown by a SOFA score increase of {{2}} or more.",
-  "extra": "Sepsis-2 uses two or more SIRS criteria plus a suspected infection. Know which definition your facility uses.",
+  "text": "{{Query template}}",
+  "extra": "Pre-approved standard wording for a common clarification. Still has to be filled in with this patient's own indicators.",
   "points": [
-   "Sepsis-2 uses two or more SIRS criteria plus a suspected infection.",
-   "Know which definition your facility uses."
+   "Pre-approved standard wording for a common clarification.",
+   "Still has to be filled in with this patient's own indicators."
   ]
  },
  {
-  "id": "cdip-d3-010",
+  "id": "cdip-t3-010",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "Acute hypoxic respiratory failure: pO2 under {{60}} mmHg on room air, with signs of respiratory distress.",
-  "extra": "An oxygen saturation under about 91% on room air and a P/F ratio under 300 are also used as indicators.",
+  "text": "{{Clinical validation}}",
+  "extra": "Checking that a documented diagnosis is supported by the clinical evidence. If support is weak, query; do not just drop the code.",
   "points": [
-   "An oxygen saturation under about 91% on room air and a P/F ratio under 300 are also used as indicators."
+   "Checking that a documented diagnosis is supported by the clinical evidence.",
+   "If support is weak, query; do not just drop the code."
   ]
  },
  {
-  "id": "cdip-d3-011",
+  "id": "cdip-t3-011",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "Acute hypercapnic respiratory failure: pCO2 over {{50}} mmHg with a pH under {{7.35}}.",
-  "extra": "In chronic CO2 retainers, look for a rise of 10 mmHg or more above baseline.",
+  "text": "{{Concurrent review}}",
+  "extra": "Reviewing the record while the patient is still in the hospital. Preferred: the provider can clarify in real time.",
   "points": [
-   "In chronic CO2 retainers, look for a rise of 10 mmHg or more above baseline."
+   "Reviewing the record while the patient is still in the hospital.",
+   "Preferred: the provider can clarify in real time."
   ]
  },
  {
-  "id": "cdip-d3-012",
+  "id": "cdip-t3-012",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "Heart failure documentation needs {{acuity}} (acute, chronic, acute on chronic) and {{type}} (systolic, diastolic, combined).",
-  "extra": "Acute forms are MCCs and chronic forms are CCs. HFrEF maps to systolic and HFpEF to diastolic.",
+  "text": "{{Retrospective query}}",
+  "extra": "Sent after discharge but before the bill drops. Answered by addendum; same compliance rules apply.",
   "points": [
-   "Acute forms are MCCs and chronic forms are CCs.",
-   "HFrEF maps to systolic and HFpEF to diastolic."
+   "Sent after discharge but before the bill drops.",
+   "Answered by addendum; same compliance rules apply."
   ]
  },
  {
-  "id": "cdip-d3-013",
+  "id": "cdip-t3-013",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "Severe protein-calorie malnutrition is an {{MCC}}; moderate and mild malnutrition are {{CCs}}.",
-  "extra": "Look for dietitian assessments using ASPEN or GLIM criteria.",
+  "text": "{{Post-bill query}}",
+  "extra": "Sent after the claim was submitted, usually after an audit or denial. Follow rebilling policy; never used only to raise payment.",
   "points": [
-   "Look for dietitian assessments using ASPEN or GLIM criteria."
+   "Sent after the claim was submitted, usually after an audit or denial.",
+   "Follow rebilling policy; never used only to raise payment."
   ]
  },
  {
-  "id": "cdip-d3-014",
+  "id": "cdip-t3-014",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "Pressure ulcers at stage {{3}} and stage {{4}} are MCCs.",
-  "extra": "Clarify the site, the stage and whether it was present on admission.",
+  "text": "{{Initial review}}",
+  "extra": "First CDI look at a record, usually 24 to 48 hours after admission. Sets the working DRG and identifies query opportunities.",
   "points": [
-   "Clarify the site, the stage and whether it was present on admission."
+   "First CDI look at a record, usually 24 to 48 hours after admission.",
+   "Sets the working DRG and identifies query opportunities."
   ]
  },
  {
-  "id": "cdip-d3-015",
+  "id": "cdip-t3-015",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "A treatment or medication with no documented {{indication}} is a query opportunity.",
-  "extra": "Examples: insulin infusion, IV potassium, transfusion, antibiotics.",
+  "text": "{{Follow-up review}}",
+  "extra": "Repeat look at the record every day or two until discharge. Checks for new findings and whether query answers reached the record.",
   "points": [
-   "Examples: insulin infusion, IV potassium, transfusion, antibiotics."
+   "Repeat look at the record every day or two until discharge.",
+   "Checks for new findings and whether query answers reached the record."
   ]
  },
  {
-  "id": "cdip-d3-016",
+  "id": "cdip-t3-016",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "Initial concurrent review is typically done within {{24 to 48}} hours of admission.",
-  "extra": "Follow-up reviews usually occur every 24 to 72 hours, depending on policy.",
+  "text": "{{Case prioritization}}",
+  "extra": "Deciding which records to review first. Symptom principal diagnoses, no or single CC/MCC, long stays, deaths.",
   "points": [
-   "Follow-up reviews usually occur every 24 to 72 hours, depending on policy."
+   "Deciding which records to review first.",
+   "Symptom principal diagnoses, no or single CC/MCC, long stays, deaths."
   ]
  },
  {
-  "id": "cdip-d3-017",
+  "id": "cdip-t3-017",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "Queries go to the provider who is {{responsible}} for the documentation in question.",
-  "extra": "For conflicts between providers, that is the attending.",
+  "text": "{{Conflicting documentation}}",
+  "extra": "Two providers document different things about the same condition. Query the attending for clarification.",
   "points": [
-   "For conflicts between providers, that is the attending."
+   "Two providers document different things about the same condition.",
+   "Query the attending for clarification."
   ]
  },
  {
-  "id": "cdip-d3-018",
+  "id": "cdip-t3-018",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "A late-entry addendum must be {{dated, timed and signed}} and identified as an addendum.",
-  "extra": "It should be made as soon as possible after the original entry.",
+  "text": "{{Attending physician}}",
+  "extra": "Provider with final responsibility for the patient's care. Their answer resolves disagreements between providers.",
   "points": [
-   "It should be made as soon as possible after the original entry."
+   "Provider with final responsibility for the patient's care.",
+   "Their answer resolves disagreements between providers."
   ]
  },
  {
-  "id": "cdip-d3-019",
+  "id": "cdip-t3-019",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "Ventilator-associated pneumonia is coded only when the provider documents the {{link}} between the pneumonia and the ventilator.",
-  "extra": "Pneumonia in a ventilated patient is not automatically VAP.",
+  "text": "{{Specificity}}",
+  "extra": "Acuity, type, stage, cause and laterality of a diagnosis. The most common query target: 'CHF', 'anemia', 'CKD', 'pneumonia'.",
   "points": [
-   "Pneumonia in a ventilated patient is not automatically VAP."
+   "Acuity, type, stage, cause and laterality of a diagnosis.",
+   "The most common query target: 'CHF', 'anemia', 'CKD', 'pneumonia'."
   ]
  },
  {
-  "id": "cdip-d3-020",
+  "id": "cdip-t3-020",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "Anemia should be specified by type and cause, for example {{acute blood loss anemia}} versus anemia of chronic disease.",
-  "extra": "Acute blood loss anemia is a CC. Expected blood loss alone is not a diagnosis.",
+  "text": "{{Cause-and-effect linkage}}",
+  "extra": "Provider wording such as 'due to' or 'secondary to'. Coders cannot assume it unless the classification presumes it.",
   "points": [
-   "Acute blood loss anemia is a CC.",
-   "Expected blood loss alone is not a diagnosis."
+   "Provider wording such as 'due to' or 'secondary to'.",
+   "Coders cannot assume it unless the classification presumes it."
   ]
  },
  {
-  "id": "cdip-d3-021",
+  "id": "cdip-t3-021",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "Aspiration and gram-negative pneumonias group to a {{higher-weighted}} DRG than simple pneumonia.",
-  "extra": "The organism or cause must be documented by the provider, not taken from a culture alone.",
+  "text": "{{'Unable to determine'}}",
+  "extra": "A response option that lets the provider decline to choose a diagnosis. It is a valid answer; do not re-query to get a different one.",
   "points": [
-   "The organism or cause must be documented by the provider, not taken from a culture alone."
+   "A response option that lets the provider decline to choose a diagnosis.",
+   "It is a valid answer; do not re-query to get a different one."
   ]
  },
  {
-  "id": "cdip-d3-022",
+  "id": "cdip-t3-022",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "'Altered mental status' is a symptom; {{encephalopathy}} is a diagnosis that the provider must document with its cause.",
-  "extra": "For example metabolic, toxic or hepatic.",
+  "text": "{{Addendum}}",
+  "extra": "New information added to the record after the original entry. How a post-discharge query answer is documented: dated, timed, signed.",
   "points": [
-   "For example metabolic, toxic or hepatic."
+   "New information added to the record after the original entry.",
+   "How a post-discharge query answer is documented: dated, timed, signed."
   ]
  },
  {
-  "id": "cdip-d3-023",
+  "id": "cdip-t3-023",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "The H&P, progress notes, consults, {{operative reports}} and discharge summary are all provider documents that can support code assignment.",
-  "extra": "Nursing and ancillary notes supply clinical indicators for queries.",
+  "text": "{{History and physical (H&P)}}",
+  "extra": "Admission document: reason for admission, comorbidities, plan. Key source for principal diagnosis and POA status.",
   "points": [
-   "Nursing and ancillary notes supply clinical indicators for queries."
+   "Admission document: reason for admission, comorbidities, plan.",
+   "Key source for principal diagnosis and POA status."
   ]
  },
  {
-  "id": "cdip-d3-024",
+  "id": "cdip-t3-024",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "The {{medication administration record}} is a rich source of clinical indicators for treated but undocumented conditions.",
-  "extra": "Compare what is being treated with what is diagnosed.",
+  "text": "{{Discharge summary}}",
+  "extra": "Final diagnostic statement for the stay. Must agree with the rest of the record; uncertain diagnoses are judged here.",
   "points": [
-   "Compare what is being treated with what is diagnosed."
+   "Final diagnostic statement for the stay.",
+   "Must agree with the rest of the record; uncertain diagnoses are judged here."
   ]
  },
  {
-  "id": "cdip-d3-025",
+  "id": "cdip-t3-025",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "A conflict between the discharge summary and the progress notes is resolved by a {{query}} to the attending.",
-  "extra": "Do not simply pick the more specific or better-paying statement.",
+  "text": "{{Urosepsis}}",
+  "extra": "A nonspecific term with no ICD-10-CM code. Always query: sepsis due to UTI, or UTI only?",
   "points": [
-   "Do not simply pick the more specific or better-paying statement."
+   "A nonspecific term with no ICD-10-CM code.",
+   "Always query: sepsis due to UTI, or UTI only?"
   ]
  },
  {
-  "id": "cdip-d3-026",
+  "id": "cdip-t3-026",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "Query options should include only choices that are {{clinically supported}} by the indicators in the record.",
-  "extra": "Listing unsupported options can itself be leading.",
+  "text": "{{Sepsis-3}}",
+  "extra": "Definition: infection plus organ dysfunction (SOFA rise of 2 or more). Payers often use it to deny cases based on SIRS criteria alone.",
   "points": [
-   "Listing unsupported options can itself be leading."
+   "Definition: infection plus organ dysfunction (SOFA rise of 2 or more).",
+   "Payers often use it to deny cases based on SIRS criteria alone."
   ]
  },
  {
-  "id": "cdip-d3-027",
+  "id": "cdip-t3-027",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "Acute tubular necrosis is an {{MCC}}; acute kidney injury that is not further specified is a CC.",
-  "extra": "Indicators of ATN include muddy brown casts and slow recovery despite fluids.",
+  "text": "{{KDIGO criteria}}",
+  "extra": "Creatinine up 0.3 in 48 hours or to 1.5 times baseline in 7 days. Used to validate acute kidney injury; needs a known baseline.",
   "points": [
-   "Indicators of ATN include muddy brown casts and slow recovery despite fluids."
+   "Creatinine up 0.3 in 48 hours or to 1.5 times baseline in 7 days.",
+   "Used to validate acute kidney injury; needs a known baseline."
   ]
  },
  {
-  "id": "cdip-d3-028",
+  "id": "cdip-t3-028",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "Type 2 myocardial infarction is caused by {{supply-demand mismatch}}, not acute plaque rupture.",
-  "extra": "The provider must document it and the underlying cause. Demand ischemia without infarction is coded differently.",
+  "text": "{{Malnutrition}}",
+  "extra": "Diagnosed from intake, weight loss, fat and muscle loss (ASPEN or GLIM). Dietitian note is only an indicator; the provider must document it and its severity.",
   "points": [
-   "The provider must document it and the underlying cause.",
-   "Demand ischemia without infarction is coded differently."
+   "Diagnosed from intake, weight loss, fat and muscle loss (ASPEN or GLIM).",
+   "Dietitian note is only an indicator; the provider must document it and its severity."
   ]
  },
  {
-  "id": "cdip-d3-029",
+  "id": "cdip-t3-029",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "Documentation of 'history of' a condition that is still being {{treated}} should be clarified.",
-  "extra": "'History of' implies the condition is resolved.",
+  "text": "{{Acute respiratory failure}}",
+  "extra": "pO2 under 60, or pCO2 over 50 with pH under 7.35, plus distress. Oxygen need alone is weak support; a frequent clinical validation target.",
   "points": [
-   "'History of' implies the condition is resolved."
+   "pO2 under 60, or pCO2 over 50 with pH under 7.35, plus distress.",
+   "Oxygen need alone is weak support; a frequent clinical validation target."
   ]
  },
  {
-  "id": "cdip-d3-030",
+  "id": "cdip-t3-030",
+  "kind": "term",
   "topic": "Record Review & Document Clarification",
   "domain": "Record Review & Document Clarification",
-  "text": "For obesity, the provider documents the diagnosis; the {{BMI}} may be taken from other clinicians' documentation.",
-  "extra": "A BMI code is never reported without an associated diagnosis.",
+  "text": "{{Acute blood loss anemia}}",
+  "extra": "Hemoglobin drop with bleeding or surgery, monitored or transfused. A transfusion with no diagnosis is a classic query opportunity.",
   "points": [
-   "A BMI code is never reported without an associated diagnosis."
+   "Hemoglobin drop with bleeding or surgery, monitored or transfused.",
+   "A transfusion with no diagnosis is a classic query opportunity."
   ]
  },
  {
-  "id": "cdip-d3-031",
-  "topic": "Record Review & Document Clarification",
-  "domain": "Record Review & Document Clarification",
-  "text": "Query for the {{organism}} when cultures are positive and the provider has documented only a general infection.",
-  "extra": "Lab results alone cannot be coded.",
-  "points": [
-   "Lab results alone cannot be coded."
-  ]
- },
- {
-  "id": "cdip-d3-032",
-  "topic": "Record Review & Document Clarification",
-  "domain": "Record Review & Document Clarification",
-  "text": "Retrospective queries are appropriate when information becomes available {{after discharge}} or documentation is still unclear at final coding.",
-  "extra": "Examples: pathology results or a discharge summary that conflicts with the notes.",
-  "points": [
-   "Examples: pathology results or a discharge summary that conflicts with the notes."
-  ]
- },
- {
-  "id": "cdip-d3-033",
-  "topic": "Record Review & Document Clarification",
-  "domain": "Record Review & Document Clarification",
-  "text": "Respiratory failure after surgery must be distinguished from expected {{postoperative ventilation}}.",
-  "extra": "Query for the clinical picture. Do not assume a complication.",
-  "points": [
-   "Query for the clinical picture.",
-   "Do not assume a complication."
-  ]
- },
- {
-  "id": "cdip-d3-034",
-  "topic": "Record Review & Document Clarification",
-  "domain": "Record Review & Document Clarification",
-  "text": "Functional quadriplegia is the inability to move due to severe {{debility or frailty}}, not spinal cord injury.",
-  "extra": "It must be specifically documented by the provider.",
-  "points": [
-   "It must be specifically documented by the provider."
-  ]
- },
- {
-  "id": "cdip-d3-035",
-  "topic": "Record Review & Document Clarification",
-  "domain": "Record Review & Document Clarification",
-  "text": "Depth and severity of a coma can be shown by the {{Glasgow Coma Scale}}, which non-provider clinicians may document.",
-  "extra": "The associated diagnosis still comes from the provider.",
-  "points": [
-   "The associated diagnosis still comes from the provider."
-  ]
- },
- {
-  "id": "cdip-d3-036",
-  "topic": "Record Review & Document Clarification",
-  "domain": "Record Review & Document Clarification",
-  "text": "A query should be clear and concise, and written so that it can {{stand alone}} when read later by an auditor.",
-  "extra": "Include the indicators, their source and date, and the question.",
-  "points": [
-   "Include the indicators, their source and date, and the question."
-  ]
- },
- {
-  "id": "cdip-d4-001",
+  "id": "cdip-t4-001",
+  "kind": "term",
   "topic": "CDI Metrics & Statistics",
   "domain": "CDI Metrics & Statistics",
-  "text": "Physician agreement rate is commonly agreed responses divided by {{queries answered}}.",
-  "extra": "Define every formula in policy, because definitions vary between organizations.",
+  "text": "{{Query rate}}",
+  "extra": "Queries issued divided by cases reviewed. Too high suggests over-querying; too low suggests missed opportunities.",
   "points": [
-   "Define every formula in policy, because definitions vary between organizations."
+   "Queries issued divided by cases reviewed.",
+   "Too high suggests over-querying; too low suggests missed opportunities."
   ]
  },
  {
-  "id": "cdip-d4-002",
+  "id": "cdip-t4-002",
+  "kind": "term",
   "topic": "CDI Metrics & Statistics",
   "domain": "CDI Metrics & Statistics",
-  "text": "Review (coverage) rate = records reviewed divided by {{eligible discharges}}.",
-  "extra": "Shows how much of the target population CDI reaches.",
+  "text": "{{Response rate}}",
+  "extra": "Queries answered divided by queries issued. Measures provider engagement; 90% or higher is the usual goal.",
   "points": [
-   "Shows how much of the target population CDI reaches."
+   "Queries answered divided by queries issued.",
+   "Measures provider engagement; 90% or higher is the usual goal."
   ]
  },
  {
-  "id": "cdip-d4-003",
+  "id": "cdip-t4-003",
+  "kind": "term",
   "topic": "CDI Metrics & Statistics",
   "domain": "CDI Metrics & Statistics",
-  "text": "CC/MCC capture rate is the share of discharges that include at least one {{CC or MCC}}.",
-  "extra": "Compare by service line and against peers.",
+  "text": "{{Agreement rate}}",
+  "extra": "Queries agreed divided by queries answered. Near 100% is a warning sign for leading queries; audit.",
   "points": [
-   "Compare by service line and against peers."
+   "Queries agreed divided by queries answered.",
+   "Near 100% is a warning sign for leading queries; audit."
   ]
  },
  {
-  "id": "cdip-d4-004",
+  "id": "cdip-t4-004",
+  "kind": "term",
   "topic": "CDI Metrics & Statistics",
   "domain": "CDI Metrics & Statistics",
-  "text": "Internal benchmarking compares results with the program's {{own past performance}}; external benchmarking compares with peer hospitals.",
-  "extra": "Use both. External data needs similar hospitals to be meaningful.",
+  "text": "{{Review rate}}",
+  "extra": "Cases reviewed divided by eligible cases. Shows how much of the target population CDI actually reaches.",
   "points": [
-   "Use both.",
-   "External data needs similar hospitals to be meaningful."
+   "Cases reviewed divided by eligible cases.",
+   "Shows how much of the target population CDI actually reaches."
   ]
  },
  {
-  "id": "cdip-d4-005",
+  "id": "cdip-t4-005",
+  "kind": "term",
   "topic": "CDI Metrics & Statistics",
   "domain": "CDI Metrics & Statistics",
-  "text": "{{PEPPER}} reports compare a hospital's billing patterns with state and national peers to flag DRGs at risk of improper payment.",
-  "extra": "Program for Evaluating Payment Patterns Electronic Report.",
+  "text": "{{Case Mix Index (CMI)}}",
+  "extra": "Sum of MS-DRG relative weights divided by number of discharges. Also moves with surgical volume and service lines, not only CDI.",
   "points": [
-   "Program for Evaluating Payment Patterns Electronic Report."
+   "Sum of MS-DRG relative weights divided by number of discharges.",
+   "Also moves with surgical volume and service lines, not only CDI."
   ]
  },
  {
-  "id": "cdip-d4-006",
+  "id": "cdip-t4-006",
+  "kind": "term",
   "topic": "CDI Metrics & Statistics",
   "domain": "CDI Metrics & Statistics",
-  "text": "DRG mismatch rate tracks how often the CDI {{working DRG}} differs from the final coded DRG.",
-  "extra": "A persistent mismatch points to an education need for CDI, coding or both.",
+  "text": "{{CC/MCC capture rate}}",
+  "extra": "Share of discharges grouped to a DRG with a complication or comorbidity. Far above peers invites audit; far below suggests under-documentation.",
   "points": [
-   "A persistent mismatch points to an education need for CDI, coding or both."
+   "Share of discharges grouped to a DRG with a complication or comorbidity.",
+   "Far above peers invites audit; far below suggests under-documentation."
   ]
  },
  {
-  "id": "cdip-d4-007",
+  "id": "cdip-t4-007",
+  "kind": "term",
   "topic": "CDI Metrics & Statistics",
   "domain": "CDI Metrics & Statistics",
-  "text": "Key performance indicators should be tracked by individual {{CDI specialist}} and by provider or service line.",
-  "extra": "This shows where education will help most.",
+  "text": "{{PEPPER}}",
+  "extra": "Free CMS report comparing a hospital's Medicare billing in audit-prone areas. Compares with state, MAC jurisdiction and nation; used to plan audits.",
   "points": [
-   "This shows where education will help most."
+   "Free CMS report comparing a hospital's Medicare billing in audit-prone areas.",
+   "Compares with state, MAC jurisdiction and nation; used to plan audits."
   ]
  },
  {
-  "id": "cdip-d4-008",
+  "id": "cdip-t4-008",
+  "kind": "term",
   "topic": "CDI Metrics & Statistics",
   "domain": "CDI Metrics & Statistics",
-  "text": "Query turnaround time is the time from query issue to {{provider response}}.",
-  "extra": "Long turnaround delays final coding and billing.",
+  "text": "{{High outlier}}",
+  "extra": "At or above the 80th percentile in a PEPPER target area. Suggests possible overcoding; a reason to audit, not proof of error.",
   "points": [
-   "Long turnaround delays final coding and billing."
+   "At or above the 80th percentile in a PEPPER target area.",
+   "Suggests possible overcoding; a reason to audit, not proof of error."
   ]
  },
  {
-  "id": "cdip-d4-009",
+  "id": "cdip-t4-009",
+  "kind": "term",
   "topic": "CDI Metrics & Statistics",
   "domain": "CDI Metrics & Statistics",
-  "text": "Capture of severity of illness and {{risk of mortality}} is a key metric for quality-focused CDI.",
-  "extra": "Used with APR-DRGs and risk-adjusted mortality models.",
+  "text": "{{Low outlier}}",
+  "extra": "At or below the 20th percentile in a PEPPER target area. Suggests possible undercoding.",
   "points": [
-   "Used with APR-DRGs and risk-adjusted mortality models."
+   "At or below the 20th percentile in a PEPPER target area.",
+   "Suggests possible undercoding."
   ]
  },
  {
-  "id": "cdip-d4-010",
+  "id": "cdip-t4-010",
+  "kind": "term",
   "topic": "CDI Metrics & Statistics",
   "domain": "CDI Metrics & Statistics",
-  "text": "A dashboard should show trends over {{time}}, not single-month snapshots.",
-  "extra": "One month can swing with volume and case mix.",
+  "text": "{{Benchmarking}}",
+  "extra": "Comparing your results against a reference point. Internal uses your own history; external uses peers, state or national data.",
   "points": [
-   "One month can swing with volume and case mix."
+   "Comparing your results against a reference point.",
+   "Internal uses your own history; external uses peers, state or national data."
   ]
  },
  {
-  "id": "cdip-d4-011",
+  "id": "cdip-t4-011",
+  "kind": "term",
   "topic": "CDI Metrics & Statistics",
   "domain": "CDI Metrics & Statistics",
-  "text": "CDI productivity is usually measured as new reviews and {{follow-up reviews}} per day.",
-  "extra": "Expectations vary with record complexity, technology and scope.",
+  "text": "{{Key performance indicator (KPI)}}",
+  "extra": "A metric tied directly to a program goal. Core set: review, query, response and agreement rates, plus turnaround.",
   "points": [
-   "Expectations vary with record complexity, technology and scope."
+   "A metric tied directly to a program goal.",
+   "Core set: review, query, response and agreement rates, plus turnaround."
   ]
  },
  {
-  "id": "cdip-d4-012",
+  "id": "cdip-t4-012",
+  "kind": "term",
   "topic": "CDI Metrics & Statistics",
   "domain": "CDI Metrics & Statistics",
-  "text": "MedPAR data is a source of {{external}} benchmark data built from Medicare inpatient claims.",
-  "extra": "Medicare Provider Analysis and Review file.",
+  "text": "{{Dashboard}}",
+  "extra": "One-view display of the program's main metrics over time. Tailored to its audience: leadership, CDI manager or physicians.",
   "points": [
-   "Medicare Provider Analysis and Review file."
+   "One-view display of the program's main metrics over time.",
+   "Tailored to its audience: leadership, CDI manager or physicians."
   ]
  },
  {
-  "id": "cdip-d4-013",
+  "id": "cdip-t4-013",
+  "kind": "term",
   "topic": "CDI Metrics & Statistics",
   "domain": "CDI Metrics & Statistics",
-  "text": "Medical CMI and surgical CMI should be reported {{separately}}.",
-  "extra": "Surgical volume swings can hide real documentation changes.",
+  "text": "{{Query turnaround time}}",
+  "extra": "Time from sending a query to getting the answer. Set in policy; 24 to 48 hours is a common concurrent target.",
   "points": [
-   "Surgical volume swings can hide real documentation changes."
+   "Time from sending a query to getting the answer.",
+   "Set in policy; 24 to 48 hours is a common concurrent target."
   ]
  },
  {
-  "id": "cdip-d4-014",
+  "id": "cdip-t4-014",
+  "kind": "term",
   "topic": "CDI Metrics & Statistics",
   "domain": "CDI Metrics & Statistics",
-  "text": "Denial rates and successful {{appeal}} rates for clinical validation denials are CDI quality metrics.",
-  "extra": "They show whether documented diagnoses hold up under payer review.",
+  "text": "{{CDI productivity}}",
+  "extra": "New and follow-up reviews per CDI professional per day. A staffing tool, not a quality measure.",
   "points": [
-   "They show whether documented diagnoses hold up under payer review."
+   "New and follow-up reviews per CDI professional per day.",
+   "A staffing tool, not a quality measure."
   ]
  },
  {
-  "id": "cdip-d5-001",
-  "topic": "Compliance",
-  "domain": "Compliance",
-  "text": "The {{OIG}} publishes a Work Plan and compliance program guidance for hospitals.",
-  "extra": "Office of Inspector General, Department of Health and Human Services.",
+  "id": "cdip-t4-015",
+  "kind": "term",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "text": "{{Financial impact}}",
+  "extra": "Change in relative weight times the hospital base rate. Count decreases too; never the only measure or tied to pay.",
   "points": [
-   "Office of Inspector General, Department of Health and Human Services."
+   "Change in relative weight times the hospital base rate.",
+   "Count decreases too; never the only measure or tied to pay."
   ]
  },
  {
-  "id": "cdip-d5-002",
-  "topic": "Compliance",
-  "domain": "Compliance",
-  "text": "Assigning a higher-paying code or DRG than the documentation supports is called {{upcoding}}.",
-  "extra": "Also known as DRG creep. It can lead to False Claims Act liability.",
+  "id": "cdip-t4-016",
+  "kind": "term",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "text": "{{O/E ratio}}",
+  "extra": "Observed outcomes divided by expected outcomes. Below 1.0 is better than predicted; documentation only changes 'expected'.",
   "points": [
-   "Also known as DRG creep.",
-   "It can lead to False Claims Act liability."
+   "Observed outcomes divided by expected outcomes.",
+   "Below 1.0 is better than predicted; documentation only changes 'expected'."
   ]
  },
  {
-  "id": "cdip-d5-003",
-  "topic": "Compliance",
-  "domain": "Compliance",
-  "text": "Clinical validation is a {{clinical}} review of whether a documented diagnosis is supported; DRG validation checks coding accuracy.",
-  "extra": "Clinical validation is done by staff with clinical training.",
+  "id": "cdip-t4-017",
+  "kind": "term",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "text": "{{GMLOS}}",
+  "extra": "Typical stay for a DRG with extreme cases dampened. Published per MS-DRG; the target shared with case management.",
   "points": [
-   "Clinical validation is done by staff with clinical training."
+   "Typical stay for a DRG with extreme cases dampened.",
+   "Published per MS-DRG; the target shared with case management."
   ]
  },
  {
-  "id": "cdip-d5-004",
-  "topic": "Compliance",
-  "domain": "Compliance",
-  "text": "AHIMA's {{Standards of Ethical Coding}} and Code of Ethics guide CDI practice.",
-  "extra": "ACDIS also publishes a Code of Ethics for CDI professionals.",
+  "id": "cdip-t4-018",
+  "kind": "term",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "text": "{{ALOS}}",
+  "extra": "Total inpatient days divided by discharges. Simple average, pulled upward by long-stay outliers.",
   "points": [
-   "ACDIS also publishes a Code of Ethics for CDI professionals."
+   "Total inpatient days divided by discharges.",
+   "Simple average, pulled upward by long-stay outliers."
   ]
  },
  {
-  "id": "cdip-d5-005",
-  "topic": "Compliance",
-  "domain": "Compliance",
-  "text": "HIPAA's {{minimum necessary}} standard applies to CDI access to protected health information.",
-  "extra": "Review only the records needed for the job.",
+  "id": "cdip-t4-019",
+  "kind": "term",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "text": "{{Physician scorecard}}",
+  "extra": "Provider-level response, agreement and turnaround data. Compared with specialty peers; delivered through the physician advisor.",
   "points": [
-   "Review only the records needed for the job."
+   "Provider-level response, agreement and turnaround data.",
+   "Compared with specialty peers; delivered through the physician advisor."
   ]
  },
  {
-  "id": "cdip-d5-006",
-  "topic": "Compliance",
-  "domain": "Compliance",
-  "text": "OIG's elements of an effective compliance program include written policies, a compliance officer, training, {{auditing and monitoring}}, open communication, enforcement and corrective action.",
-  "extra": "Seven core elements.",
+  "id": "cdip-t4-020",
+  "kind": "term",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "text": "{{Query audit}}",
+  "extra": "Sampled review of queries against policy and the practice brief. Checks for indicators, non-leading wording and a documented answer.",
   "points": [
-   "Seven core elements."
+   "Sampled review of queries against policy and the practice brief.",
+   "Checks for indicators, non-leading wording and a documented answer."
   ]
  },
  {
-  "id": "cdip-d5-007",
-  "topic": "Compliance",
-  "domain": "Compliance",
-  "text": "{{QIOs}} review quality-of-care concerns and short inpatient stays for Medicare.",
-  "extra": "Quality Improvement Organizations. MACs process and pay the claims.",
+  "id": "cdip-t4-021",
+  "kind": "term",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "text": "{{DRG match rate}}",
+  "extra": "Cases where the working DRG equals the final DRG, over cases reconciled. Mismatches drive joint CDI and coding education.",
   "points": [
-   "Quality Improvement Organizations.",
-   "MACs process and pay the claims."
+   "Cases where the working DRG equals the final DRG, over cases reconciled.",
+   "Mismatches drive joint CDI and coding education."
   ]
  },
  {
-  "id": "cdip-d5-008",
-  "topic": "Compliance",
-  "domain": "Compliance",
-  "text": "Post-bill queries generally arise from {{audits}} or denials, and any rebilling must follow payer time limits.",
-  "extra": "Policy should say when post-bill queries are allowed.",
+  "id": "cdip-t4-022",
+  "kind": "term",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "text": "{{Denial rate}}",
+  "extra": "Claims denied divided by claims billed. Tracked by type, payer and diagnosis to target education.",
   "points": [
-   "Policy should say when post-bill queries are allowed."
+   "Claims denied divided by claims billed.",
+   "Tracked by type, payer and diagnosis to target education."
   ]
  },
  {
-  "id": "cdip-d5-009",
-  "topic": "Compliance",
-  "domain": "Compliance",
-  "text": "How long a provider has to answer a query must be set in {{written policy}}.",
-  "extra": "Policy should also cover how long after discharge a query may be issued.",
+  "id": "cdip-t4-023",
+  "kind": "term",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "text": "{{Overturn rate}}",
+  "extra": "Appeals won divided by appeals filed. Shows how defensible the documentation was.",
   "points": [
-   "Policy should also cover how long after discharge a query may be issued."
+   "Appeals won divided by appeals filed.",
+   "Shows how defensible the documentation was."
   ]
  },
  {
-  "id": "cdip-d5-010",
-  "topic": "Compliance",
-  "domain": "Compliance",
-  "text": "{{CERT}} measures the improper payment rate in Medicare fee-for-service.",
-  "extra": "Comprehensive Error Rate Testing.",
+  "id": "cdip-t4-024",
+  "kind": "term",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "text": "{{Baseline}}",
+  "extra": "Performance measured before an intervention. Without it you cannot claim improvement.",
   "points": [
-   "Comprehensive Error Rate Testing."
+   "Performance measured before an intervention.",
+   "Without it you cannot claim improvement."
   ]
  },
  {
-  "id": "cdip-d5-011",
-  "topic": "Compliance",
-  "domain": "Compliance",
-  "text": "CDI professionals must refuse to take part in, or conceal, {{unethical}} documentation or coding practices.",
-  "extra": "Report concerns through the compliance hotline or chain of command.",
+  "id": "cdip-t4-025",
+  "kind": "term",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "text": "{{Trend analysis}}",
+  "extra": "Following one metric across many periods. Separates real change from month-to-month noise.",
   "points": [
-   "Report concerns through the compliance hotline or chain of command."
+   "Following one metric across many periods.",
+   "Separates real change from month-to-month noise."
   ]
  },
  {
-  "id": "cdip-d5-012",
-  "topic": "Compliance",
-  "domain": "Compliance",
-  "text": "A problem list that is not updated can cause {{resolved}} conditions to be reported as current.",
-  "extra": "A known EHR risk alongside copy-and-paste.",
+  "id": "cdip-t4-026",
+  "kind": "term",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "text": "{{Median}}",
+  "extra": "Middle value when the data are sorted. Resists outliers; best for skewed data like length of stay.",
   "points": [
-   "A known EHR risk alongside copy-and-paste."
+   "Middle value when the data are sorted.",
+   "Resists outliers; best for skewed data like length of stay."
   ]
  },
  {
-  "id": "cdip-d5-013",
-  "topic": "Compliance",
-  "domain": "Compliance",
-  "text": "Knowingly submitting a claim with an unsupported diagnosis can violate the {{False Claims Act}}.",
-  "extra": "'Knowingly' includes reckless disregard and deliberate ignorance.",
+  "id": "cdip-t4-027",
+  "kind": "term",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "text": "{{Mean}}",
+  "extra": "Sum of values divided by their count. Pulled toward extreme values.",
   "points": [
-   "'Knowingly' includes reckless disregard and deliberate ignorance."
+   "Sum of values divided by their count.",
+   "Pulled toward extreme values."
   ]
  },
  {
-  "id": "cdip-d5-014",
-  "topic": "Compliance",
-  "domain": "Compliance",
-  "text": "Queries should never be used to question a provider's {{clinical judgment}}; they clarify documentation.",
-  "extra": "Clinical validation asks for support, not a change of mind.",
+  "id": "cdip-t4-028",
+  "kind": "term",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "text": "{{Control chart}}",
+  "extra": "Run chart with upper and lower limits. A point outside the limits signals special-cause variation.",
   "points": [
-   "Clinical validation asks for support, not a change of mind."
+   "Run chart with upper and lower limits.",
+   "A point outside the limits signals special-cause variation."
   ]
  },
  {
-  "id": "cdip-d5-015",
-  "topic": "Compliance",
-  "domain": "Compliance",
-  "text": "An organization's query policy should apply to {{all payers}}, not only Medicare.",
-  "extra": "Consistent practice is easier to defend.",
+  "id": "cdip-t4-029",
+  "kind": "term",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "text": "{{Pareto chart}}",
+  "extra": "Bars in descending order with a cumulative line. Shows the few causes behind most of the problem.",
   "points": [
-   "Consistent practice is easier to defend."
+   "Bars in descending order with a cumulative line.",
+   "Shows the few causes behind most of the problem."
   ]
  },
  {
-  "id": "cdip-d5-016",
-  "topic": "Compliance",
-  "domain": "Compliance",
-  "text": "Regular {{audits}} of query content, by peers or a manager, are part of a compliant CDI program.",
-  "extra": "Check for leading language, missing indicators and unsupported options.",
+  "id": "cdip-t4-030",
+  "kind": "term",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "text": "{{MedPAR}}",
+  "extra": "National file of Medicare inpatient claims. A source for external benchmarking.",
   "points": [
-   "Check for leading language, missing indicators and unsupported options."
+   "National file of Medicare inpatient claims.",
+   "A source for external benchmarking."
   ]
  },
  {
-  "id": "cdip-d5-017",
+  "id": "cdip-t5-001",
+  "kind": "term",
   "topic": "Compliance",
   "domain": "Compliance",
-  "text": "A Medicare Administrative Contractor ({{MAC}}) processes and pays Medicare claims for a region.",
-  "extra": "MACs also issue local coverage determinations.",
+  "text": "{{AHIMA Ethical Standards for CDI Professionals}}",
+  "extra": "Code of conduct for anyone doing documentation integrity work. Query compliantly, refuse to misrepresent the record, report unethical practice.",
   "points": [
-   "MACs also issue local coverage determinations."
+   "Code of conduct for anyone doing documentation integrity work.",
+   "Query compliantly, refuse to misrepresent the record, report unethical practice."
   ]
  },
  {
-  "id": "cdip-d5-018",
+  "id": "cdip-t5-002",
+  "kind": "term",
   "topic": "Compliance",
   "domain": "Compliance",
-  "text": "A corporate integrity agreement is imposed by the {{OIG}} as part of a settlement for fraud or abuse.",
-  "extra": "It typically lasts five years and requires outside audits.",
+  "text": "{{AHIMA Standards of Ethical Coding}}",
+  "extra": "Code of conduct for anyone who assigns or influences codes. Report what the documentation supports, even when it lowers payment.",
   "points": [
-   "It typically lasts five years and requires outside audits."
+   "Code of conduct for anyone who assigns or influences codes.",
+   "Report what the documentation supports, even when it lowers payment."
   ]
  },
  {
-  "id": "cdip-d5-019",
+  "id": "cdip-t5-003",
+  "kind": "term",
   "topic": "Compliance",
   "domain": "Compliance",
-  "text": "Fraud involves {{intent}} to deceive; abuse is a practice inconsistent with accepted standards that leads to improper payment.",
-  "extra": "Both can require repayment.",
+  "text": "{{Non-compliant query}}",
+  "extra": "Leading, missing indicators, or mentions payment or quality scores. Must be corrected, used for education, and any claim impact reviewed.",
   "points": [
-   "Both can require repayment."
+   "Leading, missing indicators, or mentions payment or quality scores.",
+   "Must be corrected, used for education, and any claim impact reviewed."
   ]
  },
  {
-  "id": "cdip-d5-020",
+  "id": "cdip-t5-004",
+  "kind": "term",
   "topic": "Compliance",
   "domain": "Compliance",
-  "text": "Documentation added after a denial or audit request must be a clearly identified {{late entry}}, never a change to the original note.",
-  "extra": "Altering records after the fact can be treated as falsification.",
+  "text": "{{Clinical validation query}}",
+  "extra": "Asks a provider to confirm or reconsider a diagnosis that lacks support. Unresolved cases go to the physician advisor.",
   "points": [
-   "Altering records after the fact can be treated as falsification."
+   "Asks a provider to confirm or reconsider a diagnosis that lacks support.",
+   "Unresolved cases go to the physician advisor."
   ]
  },
  {
-  "id": "cdip-d5-021",
+  "id": "cdip-t5-005",
+  "kind": "term",
   "topic": "Compliance",
   "domain": "Compliance",
-  "text": "Scribes may enter documentation, but the {{provider}} must review and authenticate it.",
-  "extra": "The provider remains responsible for the content.",
+  "text": "{{Second-level review}}",
+  "extra": "Extra review by a senior reviewer or physician advisor before billing. Triggers: deaths, PSI/HAC, DRG mismatch, single CC/MCC, denial-prone diagnoses.",
   "points": [
-   "The provider remains responsible for the content."
+   "Extra review by a senior reviewer or physician advisor before billing.",
+   "Triggers: deaths, PSI/HAC, DRG mismatch, single CC/MCC, denial-prone diagnoses."
   ]
  },
  {
-  "id": "cdip-d5-022",
+  "id": "cdip-t5-006",
+  "kind": "term",
   "topic": "Compliance",
   "domain": "Compliance",
-  "text": "Clinical validation denials from payers are answered with an {{appeal}} that cites the clinical indicators in the record.",
-  "extra": "The physician advisor often helps write these.",
+  "text": "{{False Claims Act}}",
+  "extra": "Federal law, dating from 1863, against knowingly billing the government for what is not supported. 'Knowingly' includes reckless disregard; penalty is triple damages plus fines.",
   "points": [
-   "The physician advisor often helps write these."
+   "Federal law, dating from 1863, against knowingly billing the government for what is not supported.",
+   "'Knowingly' includes reckless disregard; penalty is triple damages plus fines."
   ]
  },
  {
-  "id": "cdip-d5-023",
+  "id": "cdip-t5-007",
+  "kind": "term",
   "topic": "Compliance",
   "domain": "Compliance",
-  "text": "Compliance concerns can be reported anonymously through a {{hotline}} without retaliation.",
-  "extra": "Non-retaliation is a required part of a compliance program.",
+  "text": "{{Qui tam}}",
+  "extra": "Provision letting a whistleblower sue on the government's behalf. The whistleblower shares the recovery and is protected from retaliation.",
   "points": [
-   "Non-retaliation is a required part of a compliance program."
+   "Provision letting a whistleblower sue on the government's behalf.",
+   "The whistleblower shares the recovery and is protected from retaliation."
   ]
  },
  {
-  "id": "cdip-d5-024",
+  "id": "cdip-t5-008",
+  "kind": "term",
   "topic": "Compliance",
   "domain": "Compliance",
-  "text": "Computer-assisted coding output must be {{validated}} by a qualified person before codes are final.",
-  "extra": "NLP suggestions are prompts, not documentation.",
+  "text": "{{Upcoding}}",
+  "extra": "Reporting more severity or higher payment than the documentation supports. The central compliance risk for CDI; also called DRG creep.",
   "points": [
-   "NLP suggestions are prompts, not documentation."
+   "Reporting more severity or higher payment than the documentation supports.",
+   "The central compliance risk for CDI; also called DRG creep."
+  ]
+ },
+ {
+  "id": "cdip-t5-009",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{Office of Inspector General (OIG)}}",
+  "extra": "HHS watchdog for fraud, waste and abuse. Can fine and exclude providers from Medicare.",
+  "points": [
+   "HHS watchdog for fraud, waste and abuse.",
+   "Can fine and exclude providers from Medicare."
+  ]
+ },
+ {
+  "id": "cdip-t5-010",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{OIG Work Plan}}",
+  "extra": "Published list of what the federal watchdog intends to audit. Use it to set internal audit priorities.",
+  "points": [
+   "Published list of what the federal watchdog intends to audit.",
+   "Use it to set internal audit priorities."
+  ]
+ },
+ {
+  "id": "cdip-t5-011",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{Seven elements of a compliance program}}",
+  "extra": "Standards, officer, training, communication, auditing, enforcement, corrective action. From OIG guidance on what an effective program must contain.",
+  "points": [
+   "Standards, officer, training, communication, auditing, enforcement, corrective action.",
+   "From OIG guidance on what an effective program must contain."
+  ]
+ },
+ {
+  "id": "cdip-t5-012",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{Recovery Audit Contractor (RAC)}}",
+  "extra": "Reviews claims after payment for over- and underpayments. Paid a contingency fee; performs DRG and clinical validation.",
+  "points": [
+   "Reviews claims after payment for over- and underpayments.",
+   "Paid a contingency fee; performs DRG and clinical validation."
+  ]
+ },
+ {
+  "id": "cdip-t5-013",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{Medicare Administrative Contractor (MAC)}}",
+  "extra": "Regional body that processes Part A and Part B claims. Decides the first level of appeal (redetermination).",
+  "points": [
+   "Regional body that processes Part A and Part B claims.",
+   "Decides the first level of appeal (redetermination)."
+  ]
+ },
+ {
+  "id": "cdip-t5-014",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{Quality Improvement Organization (QIO)}}",
+  "extra": "CMS contractor focused on care standards and beneficiary rights. Reviews short stays and higher-weighted DRGs.",
+  "points": [
+   "CMS contractor focused on care standards and beneficiary rights.",
+   "Reviews short stays and higher-weighted DRGs."
+  ]
+ },
+ {
+  "id": "cdip-t5-015",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{CERT}}",
+  "extra": "Random-sample program measuring Medicare's improper payment rate. Measures error rates; it does not target fraud.",
+  "points": [
+   "Random-sample program measuring Medicare's improper payment rate.",
+   "Measures error rates; it does not target fraud."
+  ]
+ },
+ {
+  "id": "cdip-t5-016",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{UPIC}}",
+  "extra": "Contractor that investigates suspected Medicare and Medicaid fraud. Refers cases to OIG and law enforcement.",
+  "points": [
+   "Contractor that investigates suspected Medicare and Medicaid fraud.",
+   "Refers cases to OIG and law enforcement."
+  ]
+ },
+ {
+  "id": "cdip-t5-017",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{Query retention}}",
+  "extra": "Policy on how queries are stored. Kept and retrievable whether or not part of the legal health record.",
+  "points": [
+   "Policy on how queries are stored.",
+   "Kept and retrievable whether or not part of the legal health record."
+  ]
+ },
+ {
+  "id": "cdip-t5-018",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{Copy-paste (cloning)}}",
+  "extra": "Text carried forward from an earlier note or another patient. Risks outdated information and unsupported billing; needs policy and audit.",
+  "points": [
+   "Text carried forward from an earlier note or another patient.",
+   "Risks outdated information and unsupported billing; needs policy and audit."
+  ]
+ },
+ {
+  "id": "cdip-t5-019",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{Natural language processing (NLP)}}",
+  "extra": "Software that reads free text to find clinical concepts. Output is a suggestion; a qualified person must validate it.",
+  "points": [
+   "Software that reads free text to find clinical concepts.",
+   "Output is a suggestion; a qualified person must validate it."
+  ]
+ },
+ {
+  "id": "cdip-t5-020",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{Computer-assisted coding (CAC)}}",
+  "extra": "Software that proposes codes from documentation. The coder stays accountable for the final codes.",
+  "points": [
+   "Software that proposes codes from documentation.",
+   "The coder stays accountable for the final codes."
+  ]
+ },
+ {
+  "id": "cdip-t5-021",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{Two-Midnight Rule}}",
+  "extra": "Medicare's benchmark for when an inpatient admission is appropriate. Rests on the physician's documented expectation of how long hospital care will last.",
+  "points": [
+   "Medicare's benchmark for when an inpatient admission is appropriate.",
+   "Rests on the physician's documented expectation of how long hospital care will last."
+  ]
+ },
+ {
+  "id": "cdip-t5-022",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{Clinical validation denial}}",
+  "extra": "Payer removes a documented diagnosis as clinically unsupported. Defended with clinical indicators and facility criteria.",
+  "points": [
+   "Payer removes a documented diagnosis as clinically unsupported.",
+   "Defended with clinical indicators and facility criteria."
+  ]
+ },
+ {
+  "id": "cdip-t5-023",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{IPPS Final Rule}}",
+  "extra": "Annual CMS rule with new MS-DRG weights and CC/MCC changes. Published in summer; effective October 1.",
+  "points": [
+   "Annual CMS rule with new MS-DRG weights and CC/MCC changes.",
+   "Published in summer; effective October 1."
+  ]
+ },
+ {
+  "id": "cdip-t5-024",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{Late entry}}",
+  "extra": "Documentation of something omitted at the time of care. Labelled as such with the current date and time; never back-dated.",
+  "points": [
+   "Documentation of something omitted at the time of care.",
+   "Labelled as such with the current date and time; never back-dated."
+  ]
+ },
+ {
+  "id": "cdip-t5-025",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{Legal health record}}",
+  "extra": "The official business record of care that the facility releases on request. The facility defines whether queries are part of it.",
+  "points": [
+   "The official business record of care that the facility releases on request.",
+   "The facility defines whether queries are part of it."
+  ]
+ },
+ {
+  "id": "cdip-t5-026",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{Minimum necessary}}",
+  "extra": "HIPAA standard for how much patient information may be accessed. CDI uses only what the review requires.",
+  "points": [
+   "HIPAA standard for how much patient information may be accessed.",
+   "CDI uses only what the review requires."
+  ]
+ },
+ {
+  "id": "cdip-t5-027",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{Fraud}}",
+  "extra": "Intentional deception to obtain payment. Requires knowing intent, unlike abuse.",
+  "points": [
+   "Intentional deception to obtain payment.",
+   "Requires knowing intent, unlike abuse."
+  ]
+ },
+ {
+  "id": "cdip-t5-028",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{Abuse}}",
+  "extra": "Practices inconsistent with sound medical or business practice. No intent required.",
+  "points": [
+   "Practices inconsistent with sound medical or business practice.",
+   "No intent required."
+  ]
+ },
+ {
+  "id": "cdip-t5-029",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{Anti-Kickback Statute}}",
+  "extra": "Prohibits paying or receiving anything of value to induce referrals. Criminal law; intent is required.",
+  "points": [
+   "Prohibits paying or receiving anything of value to induce referrals.",
+   "Criminal law; intent is required."
+  ]
+ },
+ {
+  "id": "cdip-t5-030",
+  "kind": "term",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "text": "{{Corporate Integrity Agreement}}",
+  "extra": "Compliance obligations imposed by OIG in a fraud settlement. Typically lasts five years, with independent audits.",
+  "points": [
+   "Compliance obligations imposed by OIG in a fraud settlement.",
+   "Typically lasts five years, with independent audits."
   ]
  }
 ]
