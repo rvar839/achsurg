@@ -1,0 +1,932 @@
+# Domain 3: Record Review & Document Clarification
+
+Q Which document is the best early source for present-on-admission evidence?
+A The ED record and H&P
+X The discharge summary
+X The billing statement
+X The coding summary
+W The {{ED record and H&P}} show what was present at admission. || The discharge summary is written at the end and may not give timing.
+
+Q Which document carries the final diagnostic statement for the stay?
+A The discharge summary
+X The H&P
+X The first progress note
+X The nursing admission note
+W The {{discharge summary}} holds the final diagnostic statement. || It must agree with the rest of the record.
+
+Q What is the best clue to an undocumented diagnosis?
+A A treatment with no diagnosis
+X A normal laboratory value
+X A signed admission order set
+X The patient's age and sex
+W {{Treatment without a diagnosis}} is the classic sign of a documentation gap. || Review orders and the medication record for these.
+
+Q Can a diagnosis be coded from a radiology report alone on an inpatient record?
+A No; the treating provider must document it
+X Yes
+X Yes, if the radiologist is a physician
+X Only for fractures
+W Inpatient diagnoses from imaging must be documented by the {{treating provider}}. || The report is a clinical indicator for a query.
+
+Q Can a diagnosis be coded from a pathology report alone on an inpatient record?
+A No; query the attending to document it
+X Yes, pathologists are physicians
+X Yes, if malignant
+X Only after 30 days
+W The {{attending}} must document the pathology finding for it to be coded. || A retrospective query is the usual route.
+
+Q A consultant documents a diagnosis that the attending never mentions and does not contradict. Codable?
+A Yes
+X No
+X Only after a query
+X Only if a specialist
+W Any treating provider's documentation may be coded when there is {{no conflict}} with the attending. || A query is needed only if the notes conflict.
+
+Q A resident documents a diagnosis. Under most policies, what makes it usable?
+A Attending review and co-signature
+X Nothing more; it stands on its own
+X A registered nurse's signature
+X Approval by the coding team
+W Resident documentation generally needs the {{attending's}} authentication, per policy. || The attending remains responsible for the record.
+
+Q An H&P must be completed within how long after admission?
+A 24 hours
+X 72 hours
+X 7 days
+X 30 days
+W The H&P is due within {{24 hours}} of admission and before surgery. || 30 days is the limit for completing the whole record after discharge.
+
+Q During the initial review, what does the CDI specialist assign?
+A A working DRG
+X The final DRG
+X The bill
+X The discharge date
+W The initial review produces a {{working DRG}} and a list of query opportunities. || The final DRG belongs to coding after discharge.
+
+Q How often are follow-up reviews usually done?
+A Every one to two days, per policy
+X Once only, at discharge
+X Once a week until discharge
+X Only when coding requests one
+W Follow-up reviews occur every {{one to two days}} until discharge. || Documentation and the working DRG change as the stay evolves.
+
+Q An MCC is already documented. Should CDI keep reviewing the case?
+A Yes; severity, quality and validation still matter
+X No; the DRG is already at its highest tier
+X Only if the stay exceeds the GMLOS
+X Only when the payer is Medicare
+W Review continues after an MCC because {{SOI/ROM}}, quality indicators and validation still matter. || Stopping at the first MCC is a revenue-only mindset.
+
+Q At each follow-up review, what must be checked about open queries?
+A Whether the answer is in the record
+X Whether the provider was reminded
+X Whether the coder agreed with it
+X Whether the DRG has changed
+W Confirm the response is {{in the health record}}, not only on the query form. || An answer that never reaches the record cannot be coded.
+
+Q Which case should be prioritized for review?
+A Admitted with a symptom as the working principal diagnosis
+X A two-day stay already at an MCC DRG with consistent notes
+X A newborn with no problems
+X A discharged, final-billed case
+W {{Symptom}} principal diagnoses are high-priority review targets. || They often hide an undocumented definitive diagnosis.
+
+Q A stay runs well beyond the GMLOS for a DRG without CC/MCC. What does this suggest?
+A A comorbidity may be undocumented
+X The DRG is too high
+X The patient should be transferred
+X Nothing
+W A long stay in a low-severity DRG suggests {{missing documentation}}. || Something kept the patient in hospital.
+
+Q Why are mortality cases reviewed closely?
+A To document true severity and mortality risk
+X To change the documented cause of death
+X To remove complications from the claim
+X To delay billing until review is done
+W Deaths are reviewed so {{risk of mortality}} reflects how sick the patient was. || The aim is accuracy, not altering events.
+
+Q Software ranks cases by likely documentation opportunity. This is:
+A Technology-assisted triage
+X Computer-assisted coding
+X Automated billing
+X Clinical validation
+W NLP-based {{prioritization}} points reviewers to likely gaps. || A person still reviews the record and writes the query.
+
+Q Potassium 2.8 is treated with IV potassium. No diagnosis is written. Action?
+A Query for the condition being treated
+X Code hypokalemia from the lab
+X Code nothing and move on
+X Ask pharmacy to document it
+W A treated abnormal value with no diagnosis needs a {{query}}. || Coders cannot assign a diagnosis from a lab value.
+
+Q BiPAP is started for respiratory distress; pO2 54. Only 'COPD exacerbation' is documented. Action?
+A Query, citing the clinical indicators
+X Add acute respiratory failure to the record
+X Ask respiratory therapy to document it
+X Take no action; COPD explains it
+W Indicators of {{acute respiratory failure}} without the diagnosis need a query. || CDI never adds the diagnosis itself.
+
+Q A patient on vasopressors is documented only as 'hypotensive'. Action?
+A Query for the underlying diagnosis
+X Code shock
+X Code hypotension and close the case
+X Ask the nurse
+W Vasopressor support with only 'hypotension' documented warrants a query about {{shock}}. || Hypotension is a symptom.
+
+Q Creatinine 3.4 (baseline 1.1); documented as 'renal insufficiency'. Action?
+A Query for specificity
+X Code CKD
+X Code ATN
+X Accept as written
+W '{{Renal insufficiency}}' is vague; query for AKI, ATN or CKD stage. || The term does not describe acuity or cause.
+
+Q The provider writes 'altered mental status'. Workup shows a metabolic cause that resolves with treatment. Action?
+A Query for the underlying diagnosis
+X Code encephalopathy from the workup
+X Code dementia as the likely cause
+X Take no action on a symptom
+W 'Altered mental status' is a symptom; query for the {{underlying diagnosis}}. || The provider may document encephalopathy, delirium or another cause.
+
+Q 'Anemia' is documented after surgery; hemoglobin fell from 12 to 7 and two units were given. Action?
+A Query for the type of anemia
+X Code acute blood loss anemia
+X Code a surgical complication
+X Nothing
+W Query for the {{type}} of anemia; only the provider can document acute blood loss anemia. || Blood loss anemia is not automatically a complication.
+
+Q The surgeon documents 'postoperative ileus'. Why might a query be needed?
+A To clarify if it is a complication
+X To raise the DRG for the stay
+X To change the procedure code
+X A query is never needed for this
+W The provider must state whether a postoperative condition is a {{complication}}. || 'Postoperative' is about timing, not cause.
+
+Q 'Pneumonia' is documented in a patient with dysphagia and a failed swallow study. Action?
+A Query for the type or cause of pneumonia
+X Code aspiration pneumonia
+X Code simple pneumonia and stop
+X Ask speech therapy to document it
+W Risk factors for aspiration support a query on pneumonia {{type}}. || The coder cannot infer aspiration from the swallow study.
+
+Q Sputum grows Pseudomonas; the provider documents only 'pneumonia'. Action?
+A Query to clarify the causative organism
+X Code Pseudomonas pneumonia from the culture
+X Ask the laboratory to confirm the result
+X Ignore the culture as a lab finding
+W The provider must link the {{organism}} to the pneumonia. || A culture may reflect colonization.
+
+Q Nursing documents a stage 3 sacral pressure ulcer. The provider never mentions an ulcer. Action?
+A Query the provider for the diagnosis
+X Code the stage 3 ulcer from nursing
+X Code a pressure ulcer, stage unspecified
+X Take no action without an order
+W The stage may come from nursing, but the {{ulcer diagnosis}} must come from the provider. || Without the provider's diagnosis, nothing can be coded.
+
+Q The provider documents 'sacral wound'. Nursing describes a pressure injury. Action?
+A Query the provider for the type of wound
+X Code a pressure ulcer from nursing notes
+X Code an open wound of the sacrum
+X Take no action; a wound is documented
+W 'Wound' is nonspecific; query for the {{type}}. || Pressure ulcer, traumatic wound and surgical wound code very differently.
+
+Q BMI 15.8 is recorded; the dietitian notes muscle wasting. No provider diagnosis. Action?
+A Query for a diagnosis
+X Code the BMI alone
+X Code severe malnutrition
+X Nothing
+W BMI cannot be coded without a provider's {{related diagnosis}}. || Query, citing the dietitian's findings.
+
+Q The provider documents 'malnutrition' with no severity. Dietitian notes meet severe criteria. Action?
+A Query for the severity
+X Code severe malnutrition
+X Code mild malnutrition
+X Nothing
+W Query for {{severity}}; it changes the code and its weight. || Severity cannot be taken from the dietitian's note.
+
+Q Troponin is elevated with ST changes; the provider documents 'demand ischemia'. Is a query needed?
+A Only if the documentation is unclear
+X Always; the term must be validated
+X Never; the provider has documented it
+X Only when the payer is Medicare
+W Query only when documentation is {{unclear or unsupported}}. || Do not query simply because another diagnosis would weigh more.
+
+Q 'Acute kidney injury' is documented. Creatinine moved from 1.0 to 1.1. Action?
+A Clinical validation query
+X Code and move on
+X Remove the diagnosis
+X Change it to CKD
+W A diagnosis that does not meet clinical criteria needs a {{clinical validation}} query. || CDI does not remove it.
+
+Q 'Encephalopathy' is documented; the patient is alert and oriented throughout. Action?
+A Clinical validation query
+X Code it without question
+X Delete it
+X Change it to delirium
+W Documented but unsupported diagnoses go to {{clinical validation}}. || This diagnosis is a frequent denial target.
+
+Q Who decides whether a documented diagnosis is clinically valid?
+A The provider, after a query
+X The coder
+X The CDI specialist
+X The payer
+W Clinical validity rests on the {{provider's}} judgment, tested by a query. || CDI asks; it does not decide.
+
+Q What is the difference between clinical validation and DRG validation?
+A Clinical support versus coding accuracy
+X They are two names for the same review
+X One applies only to outpatient claims
+X One is performed only by payers
+W {{Clinical validation}} asks whether the patient has the condition; DRG validation asks whether the codes are right. || They need different skills.
+
+Q A clinical validation query should be worded as:
+A Open-ended or multiple choice
+X A yes/no that the diagnosis is wrong
+X A statement of the correct diagnosis
+X A request to delete the diagnosis
+W Clinical validation queries are usually {{open-ended or multiple choice}}. || Telling the provider the diagnosis is wrong is leading.
+
+Q The provider reaffirms a diagnosis after a validation query but adds no support. Next?
+A Follow the escalation policy
+X Remove the code
+X Re-query daily
+X Ignore it
+W Unresolved validation concerns follow the {{escalation}} policy, usually to the physician advisor. || Neither CDI nor coding deletes the diagnosis unilaterally.
+
+Q What is the main benefit of facility-wide clinical definitions?
+A Consistency and stronger appeals
+X A higher Medicare base rate
+X Fewer physicians needed per unit
+X Exemption from external audits
+W Standard {{clinical definitions}} give consistent diagnoses and stronger appeals. || They are adopted by the medical staff, not imposed by CDI.
+
+Q Under Sepsis-3, sepsis requires infection plus:
+A Organ dysfunction
+X Two SIRS criteria
+X Positive blood cultures
+X Fever
+W Sepsis-3 defines sepsis as infection with {{organ dysfunction}}. || SIRS criteria alone belong to the older Sepsis-2 definition.
+
+Q Which finding is a SIRS criterion?
+A Heart rate above 90
+X Creatinine above 2.0
+X Platelets below 100
+X Bilirubin above 2.0
+W SIRS criteria are temperature, {{heart rate}}, respiratory rate and white count. || Creatinine, platelets and bilirubin are organ dysfunction measures.
+
+Q KDIGO defines AKI as a creatinine rise of at least 0.3 mg/dL within:
+A 48 hours
+X 7 days
+X 12 hours
+X 30 days
+W KDIGO: creatinine up 0.3 within {{48 hours}}, or to 1.5 times baseline within 7 days. || A known baseline is essential.
+
+Q Which finding best supports acute hypoxic respiratory failure?
+A pO2 below 60 mmHg on room air with distress
+X SpO2 96% on room air
+X Respiratory rate 16
+X A normal ABG
+W Acute hypoxic respiratory failure: pO2 under {{60}} or SpO2 under about 90% on room air, with distress. || Supplemental oxygen alone is weak support.
+
+Q Which finding supports acute hypercapnic respiratory failure?
+A pCO2 above 50 with pH below 7.35
+X pCO2 40 with pH 7.40
+X pO2 90
+X Bicarbonate 24
+W Hypercapnic failure: pCO2 over {{50}} with pH under 7.35. || A chronic retainer with normal pH is chronic, not acute.
+
+Q Under ASPEN criteria, how many characteristics are needed to diagnose malnutrition?
+A Two or more
+X One
+X All six
+X Four
+W ASPEN/Academy criteria need {{two or more}} of six characteristics. || Albumin is not one of them.
+
+Q Is low albumin accepted as a marker of malnutrition?
+A No
+X Yes, alone it is diagnostic
+X Yes, if below 3.0
+X Only in children
+W {{Albumin}} and prealbumin reflect inflammation and are not accepted malnutrition markers. || Queries that cite only albumin are weak.
+
+Q What distinguishes ATN from prerenal AKI clinically?
+A It does not correct with fluids
+X It always needs dialysis
+X It only occurs after surgery
+X Creatinine is normal
+W ATN is intrinsic injury that does not {{resolve promptly}} with volume. || Prerenal azotemia usually corrects within a day or two.
+
+Q Which heart failure wording is equivalent to 'acute' for coding?
+A Decompensated
+X Compensated
+X Stable
+X History of
+W 'Decompensated' and 'exacerbation' are coded as {{acute}}. || 'Compensated' is not acute.
+
+Q HFrEF corresponds to which heart failure type?
+A Systolic
+X Diastolic
+X Right-sided only
+X High-output
+W HFrEF is {{systolic}} heart failure; HFpEF is diastolic. || Coding Clinic allows these terms to be coded.
+
+Q What distinguishes a type 2 MI from demand ischemia?
+A Type 2 MI involves actual myocardial necrosis
+X Demand ischemia is the more severe of the two
+X They share one code and one meaning
+X Type 2 MI requires a stent or bypass
+W Type 2 MI is {{infarction}} from supply-demand mismatch; demand ischemia has no infarction. || The provider must state which applies.
+
+Q A patient is immobile from severe contractures with no spinal injury. Which term might be clarified?
+A Functional quadriplegia
+X Traumatic quadriplegia
+X Hemiplegia
+X Paraplegia
+W {{Functional quadriplegia}} is complete immobility from severe disability without cord injury. || It requires provider documentation and clinical support.
+
+Q CT shows cerebral edema with midline shift; the provider documents only 'stroke'. Action?
+A Query about the clinical significance
+X Code cerebral edema from the CT report
+X Code brain compression from the shift
+X Take no action; stroke is documented
+W Significant imaging findings not addressed by the provider need a {{query}}. || Cerebral edema and brain compression carry high severity.
+
+Q Who may document the NIH Stroke Scale score for coding?
+A Other clinicians, such as nurses
+X Only the attending neurologist
+X Only the coder, from the record
+X No one; the score is never coded
+W {{NIHSS}} may come from other clinicians once the provider documents the stroke. || The same exception covers coma scale, BMI and ulcer stage.
+
+Q A query should be sent to:
+A The provider who documented the item
+X Any provider available that day
+X The nurse manager on the unit
+X The coding supervisor
+W Query the provider who {{documented}} or is responsible for the item. || For conflicts between providers, query the attending.
+
+Q A surgeon's operative note is unclear about depth of debridement. Whom do you query?
+A The surgeon
+X The attending hospitalist
+X The anesthesiologist
+X The wound nurse
+W Operative questions go to the {{surgeon}} who performed the procedure. || Another provider cannot clarify what the surgeon did.
+
+Q What defines a query, per the AHIMA/ACDIS brief?
+A A communication tool to clarify documentation
+X A correction to an assigned code
+X A notice sent with the bill
+X An order for the provider to follow
+W A query is a {{communication tool}} for clarifying documentation. || It is not an instruction to the provider.
+
+Q The compliant query brief applies to:
+A Everyone who queries, in all settings
+X CDI nurses only
+X Inpatient Medicare cases only
+X Coders only
+W The brief applies to {{all}} professionals, settings and payers. || The same rules bind coders, CDI and auditors.
+
+Q Which is a valid reason to query?
+A Conflicting documentation between two notes
+X The working DRG seems too low
+X The provider is new to the hospital
+X A monthly query target must be met
+W Query when documentation is {{conflicting}}, incomplete, ambiguous or unsupported. || Financial outcome is never a reason.
+
+Q When is a query NOT needed?
+A The answer is already clearly documented
+X Clinical indicators exist with no diagnosis
+X Present on admission status is unclear
+X Two providers document different things
+W No query is needed when the information is {{already documented}} clearly. || Over-querying wastes provider time and trust.
+
+Q Diabetes and neuropathy are documented without linkage. Query needed?
+A No; the classification presumes the link
+X Yes, in every case before coding
+X Yes, using a yes/no format
+X Yes, addressed to the attending
+W The {{'with'}} convention links diabetes and neuropathy without a query. || Query only if another cause is suggested.
+
+Q Can information from a prior encounter be cited in a query?
+A Yes, when clinically pertinent now
+X No; prior records may never be cited
+X Yes, to add any past diagnosis
+X Only from encounters in the same month
+W Prior-encounter information may be {{referenced}} when clinically relevant now. || The diagnosis must still be supported and documented in the current stay.
+
+Q Can a diagnosis be coded for this stay from a prior admission's record alone?
+A No
+X Yes
+X Yes, if chronic
+X Yes, if within a year
+W Codes come from the {{current encounter's}} documentation. || Prior records can prompt a query, not a code.
+
+Q How should clinical indicators be presented in a query?
+A Accurately, with their source and date
+X Selectively, to support one answer
+X Summarized without values
+X Omitted for brevity
+W Indicators are cited {{accurately}}, with source and date. || Cherry-picking makes the query misleading.
+
+Q Which query title is leading?
+A 'Sepsis clarification'
+X 'Clinical clarification'
+X 'Documentation clarification'
+X 'Query for provider'
+W A title naming an undocumented diagnosis is {{leading}}. || Titles should be neutral.
+
+Q A multiple-choice query offers only 'sepsis' and 'other'. Indicators support several conditions. Problem?
+A It steers the provider toward one diagnosis
+X It contains too few clinical indicators
+X Multiple choice is the wrong format
+X There is no problem with it
+W Options should reflect all {{clinically reasonable}} possibilities. || A lone diagnosis plus 'other' can be leading when alternatives exist.
+
+Q Is there a required minimum number of options in a multiple-choice query?
+A No
+X Yes, two
+X Yes, three
+X Yes, four
+W The brief sets {{no minimum}} number of options. || What matters is that each is clinically supported.
+
+Q May a multiple-choice query list a diagnosis not yet documented?
+A Yes, if clinical indicators support it
+X No; new diagnoses are never allowed
+X Only with approval from compliance
+X Only when the payer is Medicare
+W A multiple-choice query may include a {{new diagnosis}} when indicators support it. || That is the key difference from yes/no queries.
+
+Q Which yes/no query is compliant?
+A 'Was the documented pressure ulcer present on admission?'
+X 'Does the patient have malnutrition?'
+X 'Is this sepsis?'
+X 'Do you agree this is an MCC?'
+W Yes/no is acceptable for {{POA status}} of a documented condition. || It may not introduce a new diagnosis.
+
+Q A yes/no query asks: 'Is the documented anemia due to the documented GI bleed?' Compliant?
+A Yes; both conditions are documented
+X No; yes/no queries are never allowed
+X No; it introduces a new diagnosis
+X Only if it is asked verbally
+W Yes/no may be used to establish a {{cause-and-effect}} relationship between documented conditions. || Both conditions are already in the record.
+
+Q What is the main risk of open-ended queries?
+A Vague or incomplete answers
+X They are leading
+X They are prohibited
+X They cannot be audited
+W Open-ended queries are least leading but may get {{vague}} answers. || Multiple choice can help when options are clear.
+
+Q What must a query template still contain when used?
+A This patient's clinical indicators
+X A suggested diagnosis to confirm
+X The expected change in payment
+X Nothing beyond the standard text
+W Templates must be populated with {{case-specific}} indicators. || A generic template without them is non-compliant.
+
+Q A provider responds with a diagnosis not among the offered options. This is:
+A Acceptable; their judgment governs
+X A failed query to be reissued
+X An invalid response to be ignored
+X Grounds for immediate escalation
+W The provider's {{independent judgment}} governs the answer. || 'Other' exists for exactly this purpose.
+
+Q A provider's answer does not address the question asked. Next step?
+A Clarify once, then follow policy
+X Re-send daily
+X Code the expected answer
+X Close the query as agreed
+W An unresponsive answer may be {{clarified}}, then escalated per policy. || Repeated re-querying pressures the provider.
+
+Q Can a provider be required to agree with a query?
+A No
+X Yes
+X Yes, for Medicare
+X Yes, if escalated
+W Providers are never required to {{agree}}; they are asked to respond. || Agreement targets create leading behavior.
+
+Q The query answer is written only on a query form that is not part of the record. Can it be coded?
+A Not until it is documented in the record
+X Yes, as soon as the form is signed
+X Yes, if the CDI specialist signs it
+X Yes, once 30 days have passed
+W The answer must be in the {{health record}} per policy. || Ask the provider to add a note or addendum.
+
+Q A diagnosis appears once, in a query response on day 5, and nowhere else. Risk?
+A Denial for weak support
+X No risk; it is documented
+X An automatic loss of the MCC
+X A HIPAA privacy violation
+W A {{single mention}} with no supporting care is a denial risk. || Ask that it be carried into later notes and the discharge summary.
+
+Q What is a retrospective query?
+A A query sent before billing
+X A query during the stay
+X A query after the claim is paid
+X A query asked in person
+W A {{retrospective}} query is sent after discharge, before the bill drops. || After billing it is a post-bill query.
+
+Q How long after discharge can a query reasonably be sent?
+A While the provider can still recall it
+X At any time, with no limit
+X Never once the patient has left
+X Only within 24 hours of discharge
+W Policy sets a {{time limit}} so the provider can still recall the encounter. || Very late addenda carry little weight.
+
+Q When is a post-bill query appropriate?
+A After an audit or denial, per policy
+X Whenever the case mix index is low
+X To raise payment on older claims
+X Never; they are not permitted
+W Post-bill queries follow {{policy}}, usually after audits or denials. || They are not a tool for revenue recovery alone.
+
+Q A post-bill clarification lowers the DRG. What must happen?
+A The claim is corrected and rebilled
+X Nothing; leave it
+X Only increases are rebilled
+X Delete the query
+W Corrections are {{rebilled}} in both directions. || Keeping a known overpayment creates False Claims Act exposure.
+
+Q What should the CDI specialist record about every query?
+A Date, provider, topic and outcome
+X Only the queries that were agreed
+X Only the financial impact of each
+X Nothing once the query is closed
+W Tracking {{every query}} supports metrics, audits and education. || Recording only agreed queries hides problems.
+
+Q The attending says 'CKD stage 3'; nephrology says 'CKD stage 4'. Action?
+A Query the attending
+X Code stage 4, the specialist's
+X Code stage 3, the first documented
+X Code unspecified
+W For {{conflicting}} documentation, query the attending. || The coder does not pick the specialist's or the higher-weighted version.
+
+Q The H&P says 'no history of diabetes'; a progress note lists 'DM2'. Action?
+A Query to resolve it
+X Code diabetes
+X Ignore the progress note
+X Code prediabetes
+W Inconsistent documentation is a reason to {{query}}. || Choosing one note over the other is guessing.
+
+Q 'Possible PE' is written on day 1 and never mentioned again. Action?
+A Query for the status of the diagnosis
+X Code PE as an uncertain diagnosis
+X Code chest pain as the diagnosis
+X Take no action; it was never confirmed
+W An uncertain diagnosis must be so documented at {{discharge}} to be coded; otherwise query. || Early 'possible' diagnoses often get ruled out silently.
+
+Q A catheter-associated UTI is documented on day 6 with the catheter placed in the ED. What is essential to clarify?
+A Whether the UTI was present on admission
+X The brand of catheter used
+X The nurse who placed the catheter
+X The patient's fluid intake
+W {{POA status}} determines whether a HAC affects payment and quality reporting. || Only the provider can establish it.
+
+Q DVT is diagnosed on day 2; the patient had leg swelling at admission. POA?
+A Yes, if the provider documents it so
+X No; it was diagnosed after admission
+X Unknown; report indicator U
+X Exempt from POA reporting
+W A condition diagnosed later but {{clearly present}} at admission is POA. || If the record is unclear, query.
+
+Q 'Sepsis due to UTI' versus 'Sepsis. UTI.' What is the difference for coding?
+A The first documents the causal link
+X None
+X The second is more specific
+X The first is leading
+W '{{Due to}}' documents the relationship; separate statements do not. || Without linkage, query unless the classification presumes it.
+
+Q Which word in a provider's note links an infection to a device?
+A 'Due to'
+X 'And'
+X 'History of'
+X 'Status post'
+W A device-related infection needs explicit linkage such as '{{due to}}'. || Presence of a catheter alone does not make an infection catheter-associated.
+
+Q 'Diabetes, uncontrolled' is documented. What is needed?
+A Hyperglycemia or hypoglycemia
+X The patient's current weight
+X The brand of insulin prescribed
+X Nothing; the term is codable
+W 'Uncontrolled' needs clarification as {{hyperglycemia or hypoglycemia}}. || ICD-10-CM has no code for 'uncontrolled'.
+
+Q 'Chronic respiratory failure' is documented in a patient on home oxygen. Reportable?
+A Yes; it is managed with oxygen during the stay
+X No; chronic conditions are not reported
+X Only if the patient is intubated
+X Only after a query confirms it
+W A chronic condition that is {{treated or monitored}} is reportable. || Home oxygen continued in hospital is treatment.
+
+Q The provider documents 'morbid obesity'; no BMI is recorded anywhere. Action?
+A Code the obesity; BMI cannot be assigned
+X Estimate the BMI from the notes
+X Ask nursing to supply a number
+X Drop the obesity diagnosis
+W The obesity is coded from the provider; a BMI code needs a {{documented value}}. || Never calculate or estimate one.
+
+Q 'Acute blood loss anemia' is documented after surgery with expected blood loss. Is it a complication?
+A Only if the provider says so
+X Yes, always
+X Yes, if transfused
+X Yes, if hemoglobin is under 8
+W Acute blood loss anemia is a {{complication}} only if the provider says so. || Expected surgical blood loss is not a complication.
+
+Q An operative note says 'debridement of necrotic tissue with scalpel'. What is missing for coding?
+A Whether excisional, and the depth
+X The size of the scalpel used
+X The type of anesthesia given
+X The operating room number
+W Debridement needs '{{excisional}}' and depth documented. || 'Sharp' or 'scalpel' alone does not mean excisional.
+
+Q A dural tear is repaired during spine surgery. What must the surgeon clarify?
+A Whether it was a complication
+X The suture material used
+X The exact length of the tear
+X Nothing; it is coded as written
+W Whether an intraoperative event is a {{complication}} is the surgeon's determination. || It affects coding and patient safety indicators.
+
+Q 'Lysis of adhesions' is noted in a bowel resection. When is it coded separately?
+A When extensive and clinically significant
+X Always, whenever it is mentioned
+X Never; it is always integral
+X Only in laparoscopic procedures
+W Lysis of adhesions is coded when it is {{clinically significant}} and adds work. || Routine lysis to reach the operative site is integral.
+
+Q Intubation is for airway protection during surgery only. Is acute respiratory failure supported?
+A No
+X Yes
+X Yes, if over 2 hours
+X Yes, if in ICU
+W Ventilation for {{airway protection}} or anesthesia alone does not establish respiratory failure. || This is a common clinical validation target.
+
+Q A patient remains on the ventilator 48 hours after routine surgery; 'respiratory failure' is documented. Action?
+A Validate it; query if unsupported
+X Code it without further review
+X Remove it from the record
+X Code a surgical complication automatically
+W Postoperative respiratory failure needs {{clinical support}} beyond expected ventilation. || It is also a patient safety indicator, so accuracy matters.
+
+Q Lactate is 4.2 in a septic patient. Is lactic acidosis coded automatically?
+A No; the provider must document it
+X Yes, whenever lactate exceeds 4.0
+X Yes, in any septic patient
+X Only if the pH is also low
+W Lab values need a {{provider diagnosis}} to be coded. || Query if it was treated or monitored.
+
+Q 'Hyponatremia' is documented; sodium 133, no treatment or monitoring. Reportable?
+A Only if it met reporting criteria
+X Yes; any documented diagnosis is reported
+X Yes, and it counts as an MCC
+X Never; mild values are not coded
+W A documented condition must still be {{evaluated, treated or monitored}} to be reported. || Documentation alone does not make it reportable.
+
+Q Platelets, white cells and hemoglobin are all low after chemotherapy; provider writes 'low counts'. Action?
+A Query for the diagnosis and cause
+X Code pancytopenia from the labs
+X Code anemia only
+X Take no action on a vague term
+W Vague terms such as 'low counts' need a {{query}} for the diagnosis. || Pancytopenia due to chemotherapy must be stated by the provider.
+
+Q A patient with alcohol dependence develops tremor and agitation on day 2; lorazepam protocol started. Undocumented. Action?
+A Query for the condition being treated
+X Code alcohol withdrawal from the protocol
+X Code anxiety as the diagnosis
+X Take no action without a diagnosis
+W Treatment protocols without a diagnosis call for a {{query}}. || Alcohol withdrawal changes severity and must be provider-documented.
+
+Q Wound care describes exposed bone in a heel ulcer. Provider documents 'heel pressure ulcer'. What can be coded?
+A The ulcer with the stage from wound care documentation
+X Only a pressure ulcer of unspecified stage
+X Nothing; staging needs the provider
+X Osteomyelitis of the heel
+W Stage may be taken from {{non-provider}} clinicians once the provider documents the ulcer. || Exposed bone is stage 4.
+
+Q A patient has a Glasgow Coma Scale of 6 recorded by EMS. Can it be coded?
+A Yes, with a provider's related diagnosis
+X No; EMS staff are not providers
+X Only if repeated in the ED
+X Only when documented by neurology
+W {{Coma scale}} scores may come from EMS or nursing. || The associated condition must be documented by the provider.
+
+Q Social work documents homelessness. Can it be coded?
+A Yes; other clinicians may document it
+X No; only a provider may document it
+X Only after a query to the provider
+X Only for outpatient encounters
+W {{Social determinants of health}} may be coded from non-provider documentation. || They are information, not diagnoses requiring a provider.
+
+Q Verbal query on rounds: 'This is acute systolic heart failure, right?' Problem?
+A It is leading
+X Verbal queries are prohibited
+X Nothing
+X It needs a witness
+W Verbal queries must be {{non-leading}}, like written ones. || 'Right?' invites agreement with a named diagnosis.
+
+Q What is the correct way to raise the same issue verbally?
+A Present indicators, then ask openly
+X State the diagnosis you expect
+X Mention the effect on the DRG
+X Ask the bedside nurse to ask instead
+W Present {{indicators}}, then ask an open question. || The standard is the same as for a written query.
+
+Q An electronic query system auto-suggests one diagnosis from NLP. Before sending, CDI must:
+A Review it for compliance first
+X Send it exactly as generated
+X Add the DRG impact for clarity
+X Remove the clinical indicators
+W Technology-generated queries are held to the {{same standard}}; a person must validate them. || An auto-suggested single diagnosis can be leading.
+
+Q Which is the best example of a compliant open-ended query?
+A 'WBC 19, temp 39.2, lactate 3.8, antibiotics started. Please document the condition being treated.'
+X 'Please document sepsis.'
+X 'Is this sepsis? Yes/No'
+X 'Sepsis would be an MCC.'
+W A compliant query gives {{indicators}} and asks an open question. || It names no diagnosis and no payment effect.
+
+Q A query lists indicators and asks: 'Please clarify the acuity and type of heart failure.' Is this leading?
+A No; heart failure is already documented
+X Yes; it names a diagnosis
+X Yes; it offers no options
+X Yes; open-ended queries always are
+W Asking for specificity of a {{documented}} diagnosis is not leading. || Leading means introducing or steering to an unsupported answer.
+
+Q Which element is NOT required in a written query?
+A The expected DRG change
+X Clinical indicators
+X A clear question
+X The author's name and contact
+W A query never includes the {{DRG or payment}} effect. || It does need indicators, a clear question and the author.
+
+Q A coder finds a documentation gap after discharge. What applies?
+A The same compliant query rules as for CDI
+X Coders are not allowed to query
+X Looser rules apply after discharge
+X The gap must be coded as it stands
+W {{The same rules}} apply regardless of who writes the query. || Coder-initiated retrospective queries are common.
+
+Q How many queries can be sent on one case?
+A As many as are clinically warranted
+X One query per case
+X Two queries at most
+X None after the third hospital day
+W There is no fixed limit; each query must be {{warranted}} by the record. || Combining related questions reduces burden.
+
+Q A provider documents the query answer as 'see query'. Acceptable?
+A No; the diagnosis must be stated
+X Yes
+X Yes, if the query is attached
+X Yes, for retrospective queries
+W The record must state the {{diagnosis}}, not refer to the query. || A reader of the record must find the answer there.
+
+Q During review you find a note copied from another patient. What do you do?
+A Report it and seek clarification
+X Ignore it and continue the review
+X Delete the note from the record
+X Code from it as documented
+W Suspected copy-paste errors are {{reported}} and clarified. || They are an integrity and safety issue.
+
+Q What is the purpose of the CDI worksheet or software entry for a case?
+A To record findings and query status
+X To replace the health record
+X To store the final bill
+X To document the patient's diagnoses
+W The worksheet records {{review findings}} and query status. || It is a working tool, not part of the diagnosis documentation.
+
+Q A long-stay patient develops a new complication on day 12. What should CDI do?
+A Update the review and working DRG
+X Nothing; the initial review stands
+X Wait for coding
+X Close the case
+W Reviews continue and the {{working DRG}} is updated as conditions change. || The first review is only a starting point.
+
+Q Indicators support two possible diagnoses equally. Best query format?
+A Multiple choice listing both
+X A yes/no query naming one of them
+X A statement of the more likely one
+X No query; code the symptoms
+W {{Multiple choice}} fits when several options are clinically reasonable. || Naming one in a yes/no would be leading.
+
+Q What should happen when a query is no longer needed because the provider documented the answer?
+A Withdraw or close it and record why
+X Leave it open until discharge
+X Escalate it to the physician advisor
+X Count it as an agreed query
+W Queries overtaken by documentation are {{closed}} with a reason. || Counting them as agreed inflates metrics.
+
+Q A patient is on a heparin drip for 'possible PE'; CT is negative; the drip stops. Final coding of PE?
+A Not coded once it is ruled out
+X Coded as pulmonary embolism
+X Coded as history of pulmonary embolism
+X Coded as deep vein thrombosis
+W A diagnosis ruled out during the stay is {{not coded}}. || Only what stands at discharge counts.
+
+Q Why review the medication administration record?
+A Treatments point to undocumented diagnoses
+X To check the cost of each drug
+X To audit nursing administration times
+X To verify allergies only
+W The {{MAR}} shows what was treated, a clue to missing diagnoses. || Each treatment should match a documented condition.
+
+Q Insulin drip, anion gap 22, glucose 480; provider documents 'hyperglycemia'. Action?
+A Query, citing the indicators, for the diagnosis
+X Code diabetic ketoacidosis from the labs
+X Code diabetes with hyperglycemia only
+X Take no action; a diagnosis exists
+W Indicators of a more specific condition than documented warrant a {{query}}. || The provider decides whether it is DKA.
+
+Q A patient with cirrhosis is confused with ammonia 140 and gets lactulose. Provider documents 'confusion'. Action?
+A Query for the underlying diagnosis
+X Code hepatic encephalopathy
+X Code dementia
+X Nothing
+W A symptom plus targeted treatment warrants a {{query}} for the diagnosis. || Lactulose alone does not let a coder assign hepatic encephalopathy.
+
+Q Wound culture and IV antibiotics are ordered for a red, draining surgical incision. No diagnosis. Action?
+A Query for the condition treated
+X Code surgical site infection
+X Code cellulitis
+X Nothing
+W Evaluation and treatment without a diagnosis need a {{query}}. || A surgical site infection is also a quality measure, so accuracy matters.
+
+Q The dietitian recommends tube feeding for 'inadequate oral intake'. Provider silent. Is malnutrition codable?
+A No; there is no provider diagnosis
+X Yes, from the dietitian's recommendation
+X Yes, as mild malnutrition
+X Yes, when a low BMI is recorded
+W Without a {{provider's diagnosis}}, malnutrition cannot be coded. || Query if criteria appear to be met.
+
+Q What should CDI look for in a consult note?
+A Added specificity, or conflicts
+X The consultant's billing level
+X Scheduling and follow-up details
+X Nothing relevant to CDI
+W Consults often add {{specificity}} or reveal conflicts. || Conflicts go to the attending by query.
+
+Q A provider documents 'sepsis, resolved' on day 3 in a patient treated since admission. Reportable?
+A Yes; it was present and treated during the stay
+X No; resolved conditions are not reported
+X Only as a personal history code
+X Only if blood cultures were positive
+W Conditions {{treated during the stay}} are reportable even if resolved by discharge. || 'Resolved' is not 'ruled out'.
+
+Q Which statement about uncertain diagnoses in progress notes is true?
+A Only the status at discharge is coded
+X Any mention during the stay is coded
+X They are never coded for inpatients
+X They are coded only for outpatients
+W The uncertain-diagnosis rule applies to the diagnosis at {{discharge}}. || A day-2 'possible' that later disappears needs a query.
+
+Q What makes a CDI review 'retrospective'?
+A It is done after discharge
+X It is done by a coder
+X It is done by phone
+X It covers old admissions only
+W {{Retrospective}} review happens after discharge. || The provider is harder to reach and recall is weaker.
+
+Q A patient is extubated on day 2 but reintubated on day 4 for hypoxia. What documentation is needed?
+A The reason for reintubation
+X The ventilator settings used
+X The procedure note alone
+X Nothing beyond the order
+W Each significant intervention should have a documented {{reason}}. || Reintubation suggests a diagnosis such as acute respiratory failure.
+
+Q Which response option protects against leading in a multiple-choice query?
+A 'Other (please specify)'
+X The highest-weighted diagnosis first
+X A bolded preferred answer
+X A single option
+W '{{Other}}' and 'unable to determine' let the provider answer freely. || Emphasizing one option is leading.
+
+Q CDI notices the principal diagnosis on the working DRG is a symptom on day 3. Best action?
+A Review, and query if indicators exist
+X Wait for the discharge summary
+X Change it to the most likely disease
+X Close the case as reviewed
+W A persistent symptom diagnosis should prompt review and a {{query}} if supported. || CDI never selects the disease itself.
+
+Q A query is sent, but the patient is discharged before it is answered. What now?
+A It continues as a retrospective query per policy
+X It is cancelled
+X It is counted as agreed
+X The claim is billed with the expected answer
+W Unanswered concurrent queries continue {{retrospectively}} per policy. || Billing an assumed answer would be false.
+
+Q A query remains unanswered at the billing deadline after escalation. How is the record coded?
+A As documented
+X With the expected diagnosis
+X Not at all
+X With a symptom code only
+W Without an answer, code what is {{documented}}. || Claims are not held indefinitely for a query.
+
+Q A CDI specialist has no clinical indicators but suspects a diagnosis. Query?
+A No
+X Yes, open-ended
+X Yes, yes/no
+X Yes, verbally
+W A query needs {{clinical indicators}} from the record. || A hunch is not a basis for a query.
+
+Q Which statement about query frequency is correct?
+A Query only when it is warranted
+X Query every case that is reviewed
+X Query Medicare cases only
+X Query only when an MCC is possible
+W Queries are sent when {{warranted}}, not by quota or payer. || Unnecessary queries erode provider cooperation.

@@ -1,0 +1,757 @@
+# Domain 1: Clinical Coding Practice
+
+Q Admitted for chest pain. Workup shows GERD as the cause. Principal diagnosis?
+A GERD
+X Chest pain
+X Both, chest pain first
+X Whichever the ED documented
+W A symptom is not principal when a {{definitive diagnosis}} explains it. || Chest pain is integral to the GERD and is not coded at all.
+
+Q Two interrelated conditions each meet the principal diagnosis definition. Which is sequenced first?
+A Either, unless circumstances or the classification direct otherwise
+X The more severe one, since severity sets sequencing
+X The one documented first in the history and physical
+X The one whose MS-DRG has the higher relative weight
+W When interrelated conditions equally meet the definition, {{either}} may be sequenced first. || Choosing by relative weight alone is not a coding rule.
+
+Q Discharge diagnosis: 'acute pancreatitis versus acute cholecystitis'. How is this coded?
+A Both as if confirmed, sequenced by circumstances of admission
+X Only the first one listed, as the more likely cause
+X Neither; report abdominal pain as the principal diagnosis
+X Neither until a query confirms which one it was
+W Comparative or contrasting diagnoses are coded {{as if confirmed}}. || This is an inpatient rule; the symptom is not used instead.
+
+Q Admitted for elective hernia repair. Surgery is cancelled because of a new arrhythmia. Principal diagnosis?
+A The hernia
+X The arrhythmia
+X Cancelled procedure Z code
+X Observation code
+W If the treatment plan is not carried out, the principal diagnosis is still the {{condition that occasioned the admission}}. || The Z53 cancellation code and the arrhythmia are secondary.
+
+Q A patient is admitted because of a postoperative wound infection. Principal diagnosis?
+A The complication code
+X The original surgical diagnosis
+X Aftercare Z code
+X Fever
+W When the admission is for a complication of surgery, the {{complication}} code is principal. || The original condition is no longer the reason for this admission.
+
+Q Placed in observation for asthma, then admitted as inpatient for the same asthma. Principal diagnosis?
+A The condition that led to the inpatient admission
+X An observation Z code
+X The first symptom in the ED
+X Whatever was documented at discharge only
+W From medical observation, the principal diagnosis is the condition that {{led to the admission}}. || Observation itself is not a diagnosis.
+
+Q Outpatient surgery, then admitted for a complication of that surgery. Principal diagnosis?
+A The complication
+X The reason for the surgery
+X The procedure
+X An aftercare code
+W After outpatient surgery, admission for a complication makes the {{complication}} principal. || The reason for surgery is principal only when there is no complication.
+
+Q Outpatient surgery, then admitted for routine extended recovery with no complication. Principal diagnosis?
+A The reason for the outpatient surgery
+X A complication code, since the patient was admitted
+X Postoperative pain, as the reason for staying
+X An observation code, as no new problem arose
+W With no complication, the {{reason for the surgery}} is the principal diagnosis. || Do not invent a complication to justify the admission.
+
+Q In the principal diagnosis definition, 'after study' means:
+A Determined once the workup is complete
+X The admitting diagnosis
+X The first diagnosis in the H&P
+X The diagnosis with the most tests
+W Principal diagnosis is determined {{after study}}, once the workup is complete. || The admitting diagnosis is often only a symptom or a first impression.
+
+Q The UHDDS principal diagnosis definition applies to:
+A Inpatient settings
+X Physician office visits
+X Hospital outpatient clinics
+X All settings equally
+W UHDDS definitions apply to {{inpatient}} settings. || Outpatient encounters use the first-listed diagnosis under Section IV.
+
+Q Admitted for pneumonia. Sepsis develops on day 3. Principal diagnosis?
+A Pneumonia
+X Sepsis
+X Either
+X Severe sepsis
+W Sepsis that develops {{after admission}} is a secondary diagnosis. || Sepsis is principal only when it was present on admission.
+
+Q A lung cancer patient is admitted solely for chemotherapy. Principal diagnosis?
+A Encounter for chemotherapy (Z51.11)
+X Lung cancer
+X History of cancer
+X Nausea
+W An admission solely for chemotherapy has {{Z51.11}} as principal, with the malignancy secondary. || The cancer is principal only when treatment is directed at the cancer itself.
+
+Q Admitted to treat anemia caused by chemotherapy. Only the anemia is treated. What is sequenced first?
+A The anemia
+X The malignancy
+X The chemotherapy Z code
+X The drug T-code
+W Anemia due to chemotherapy is an adverse effect, so the {{anemia}} is sequenced first. || Anemia due to the neoplasm itself is the opposite: malignancy first.
+
+Q Admitted to treat anemia caused by the malignancy itself. Only the anemia is treated. What is first?
+A The malignancy
+X The anemia
+X A symptom code
+X The transfusion
+W For anemia in neoplastic disease, the {{malignancy}} is sequenced first. || This reverses when the anemia is due to chemotherapy.
+
+Q Treatment is directed only at a brain metastasis; the lung primary is still present. Principal diagnosis?
+A The secondary (metastatic) neoplasm
+X The primary neoplasm, since it is still present
+X Either one, since both are active malignancies
+X History of lung cancer, with the metastasis second
+W When treatment is directed at the metastasis only, the {{secondary site}} is principal. || The primary is still coded, as an additional diagnosis.
+
+Q A patient with HIV disease is admitted for Pneumocystis pneumonia. Principal diagnosis?
+A HIV disease (B20)
+X Pneumocystis pneumonia
+X Asymptomatic HIV (Z21)
+X Either
+W For an HIV-related condition, {{B20}} is principal, followed by the related condition. || Z21 is never used once the patient has had an HIV-related illness.
+
+Q A patient with HIV disease is admitted for a traumatic hip fracture. Principal diagnosis?
+A The hip fracture
+X B20
+X Z21
+X Either
+W For a condition unrelated to HIV, the {{unrelated condition}} is principal and B20 is secondary. || B20 is first only for HIV-related conditions.
+
+Q Inpatient discharge diagnosis: 'possible HIV infection'. How is it coded?
+A Not as B20; only confirmed HIV is coded
+X B20, coded as if established like other diagnoses
+X Z21, asymptomatic HIV status, until confirmed
+X Nothing can be coded and a query is not allowed
+W HIV is coded only when {{confirmed}}; this is an exception to the inpatient uncertain-diagnosis rule. || The provider's statement that the patient has HIV is enough; a lab result is not required.
+
+Q Discharge diagnosis: 'suspected COVID-19', test negative. Is U07.1 assigned?
+A No; U07.1 is for confirmed cases only
+X Yes, as an uncertain inpatient diagnosis
+X Yes, with POA indicator U
+X Only if symptoms are severe
+W COVID-19 (U07.1) is coded only when {{confirmed}}. || Like HIV, it is an exception to coding 'suspected' inpatient diagnoses.
+
+Q Admitted only to treat dehydration caused by a known malignancy. What is sequenced first?
+A Dehydration
+X The malignancy
+X Chemotherapy encounter
+X Either
+W When only the dehydration is treated, {{dehydration}} is sequenced first, then the malignancy. || This differs from anemia due to the malignancy, where the malignancy is first.
+
+Q Which of these is NOT a reason a secondary diagnosis becomes reportable?
+A It appears in the problem list
+X It received treatment
+X It required diagnostic procedures
+X It increased nursing care
+W A secondary diagnosis needs evaluation, treatment, diagnostic procedures, longer stay or {{more nursing care}}. || Being listed is not enough; it must have affected this stay.
+
+Q COPD is documented and the patient's home inhalers are continued in hospital. Reportable?
+A Yes; it received therapeutic treatment
+X No; it is chronic
+X Only with a pulmonology consult
+X Only if it extended the stay
+W Continuing treatment for a chronic condition meets the {{therapeutic treatment}} criterion. || Chronic systemic conditions that are managed are generally reported.
+
+Q A condition from a prior admission has resolved and has no bearing on this stay. How is it reported?
+A It is not reported
+X As a secondary diagnosis
+X As a history Z code always
+X As principal
+W Conditions with {{no bearing}} on the current stay are not reported. || History codes are used only when the history is relevant to care.
+
+Q 'MI ruled out' appears in the discharge summary. How is MI coded?
+A It is not coded
+X As if established
+X As a history code
+X As an uncertain diagnosis
+W 'Ruled out' means the condition {{does not exist}} and is not coded. || 'Rule out' (still being considered) is different from 'ruled out'.
+
+Q Inpatient discharge summary: 'likely UTI', treated with antibiotics. How is it coded?
+A UTI, as if established
+X Dysuria only
+X Not coded
+X Sepsis
+W Inpatient diagnoses documented as likely or probable at discharge are coded {{as if established}}. || Coding only symptoms is the outpatient rule.
+
+Q The provider documents 'borderline hypertension'. No specific index entry exists. How is it coded?
+A As confirmed
+X Not coded
+X As a symptom
+X As an uncertain diagnosis
+W A borderline diagnosis is coded as {{confirmed}} unless the classification has a specific borderline entry. || Borderline is not treated as an uncertain diagnosis.
+
+Q A condition is documented as both acute and chronic, with separate index entries. How is it coded?
+A Both codes, acute first
+X Chronic only
+X Acute only
+X Both codes, chronic first
+W When acute and chronic forms both have codes, report both with the {{acute}} first. || Dropping the chronic code loses information.
+
+Q Hemiplegia due to an old stroke. How is this sequenced?
+A The residual condition first, then the sequela code
+X The sequela code first, then the residual condition
+X The acute stroke code first, then the hemiplegia
+X Only the hemiplegia; the old stroke is not coded
+W For a sequela, the {{residual condition}} is first and the sequela code second. || The acute stroke code is not used for an old stroke.
+
+Q 'Impending MI' is documented; no infarction occurs and there is no index entry for impending. Code:
+A The existing underlying condition
+X MI, coded as if it had been established
+X Chest pain only, since nothing was confirmed
+X Nothing at all, since the event did not occur
+W For an impending condition that did not occur, with no index entry, code the {{existing underlying condition}}. || It is not coded as if it happened.
+
+Q Chest x-ray reports a pulmonary nodule. The provider does not address it. What is coded?
+A Nothing from the report
+X Pulmonary nodule
+X Lung cancer, uncertain
+X An abnormal finding code automatically
+W Abnormal findings are not coded unless the {{provider}} indicates their clinical significance. || If it was worked up or treated without a diagnosis, query.
+
+Q A condition develops in the ED before the inpatient admission order is written. POA indicator?
+A Y
+X N
+X U
+X W
+W POA means present when the {{inpatient admission order}} is written, including conditions arising in the ED. || ED, observation and outpatient surgery time all count as before admission.
+
+Q A chronic condition is first diagnosed on hospital day 4. POA indicator?
+A Y
+X N
+X U
+X Exempt
+W A chronic condition diagnosed during the stay was {{present on admission}}: report Y. || The day of diagnosis is not the day of onset.
+
+Q A combination code describes two conditions; one was not present on admission. POA indicator?
+A N
+X Y
+X W
+X U
+W For a combination code, if {{any part}} was not present on admission, report N. || Y requires every part of the code to be POA.
+
+Q A stage 2 sacral pressure ulcer present on admission progresses to stage 3. How is it coded?
+A Two codes: the admission stage and the highest stage
+X The highest stage only, reported as present on admission
+X The admission stage only, since it was present first
+X One unstageable code, because the stage changed
+W An ulcer POA that progresses gets {{two codes}}: the stage on admission and the highest stage reached. || The higher stage is reported as not present on admission.
+
+Q For HAC payment purposes, POA indicator 'U' is treated like:
+A N
+X Y
+X W
+X Exempt
+W For HAC payment, {{U}} is treated like N. || That is why U should be resolved by query before billing.
+
+Q POA reporting on Medicare inpatient claims comes from which law?
+A Deficit Reduction Act of 2005
+X HIPAA
+X Affordable Care Act
+X Social Security Amendments of 1983
+W POA reporting was required by the {{Deficit Reduction Act of 2005}}. || The 1983 amendments created the inpatient prospective payment system.
+
+Q Discharge: 'probable pneumonia', based on fever and cough present at admission. POA indicator?
+A Y
+X N
+X U
+X W
+W An uncertain final diagnosis based on findings present at admission is reported as {{Y}}. || The uncertainty of the diagnosis does not make its timing unknown.
+
+Q POA indicators are required for:
+A Principal and secondary diagnoses
+X The principal diagnosis only
+X Secondary diagnoses only
+X Procedures
+W POA indicators are reported for {{principal and secondary}} diagnoses. || A small list of codes is exempt.
+
+Q 'NEC' in ICD-10-CM means:
+A The documentation is specific but no specific code exists
+X The documentation is not specific enough to code
+X The code is invalid and may not be reported
+X The provider must be queried before coding
+W {{NEC}}: specific documentation, no specific code. || A query will not help; NOS is the documentation problem.
+
+Q 'NOS' in ICD-10-CM is the equivalent of:
+A Unspecified
+X Not elsewhere classifiable
+X Excluded
+X Uncertain
+W {{NOS}} means unspecified: the documentation lacks detail. || A query may be able to fix this, unlike NEC.
+
+Q In the Alphabetic Index, words in parentheses are:
+A Nonessential modifiers
+X Required terms
+X Manifestation codes
+X Excluded conditions
+W Parentheses enclose {{nonessential modifiers}}, which do not change the code. || Brackets in the Index mark manifestation codes.
+
+Q In the Alphabetic Index, a code in brackets is a:
+A Manifestation code, sequenced second
+X An optional code, used at the coder's discretion
+X The principal diagnosis, sequenced first
+X A synonym for the term listed before it
+W Index brackets identify the {{manifestation}} code, which follows the etiology code. || In the Tabular List, brackets enclose synonyms.
+
+Q In code titles, the word 'and' means:
+A And/or
+X Both conditions must be present
+X Either but never both
+X Due to
+W In ICD-10-CM, 'and' means {{and/or}}. || 'With' is the term that implies association.
+
+Q A 'code also' note means:
+A Two codes may be needed; sequence depends on circumstances
+X The other code must always be sequenced first
+X The other code must always be sequenced second
+X Only one of the two codes may be reported
+W 'Code also' gives {{no sequencing direction}}; order depends on the circumstances. || 'Code first' and 'use additional code' do set the order.
+
+Q An 'Excludes2' note means:
+A Both may be coded if both are present
+X The two can never be coded together
+X The second is integral to the first
+X A query is needed
+W {{Excludes2}} means 'not included here'; both may be reported. || Excludes1 is the note that prohibits coding both.
+
+Q A code needs a 7th character but has only 5 characters. What fills the gap?
+A Placeholder X
+X Zero
+X Nothing; report 6 characters
+X The letter A
+W The placeholder {{X}} keeps the 7th character in position. || A code without its required 7th character is invalid.
+
+Q What is the correct lookup order for a diagnosis code?
+A Index first, then the Tabular List
+X Tabular List only
+X Alphabetic Index only
+X Encoder suggestion without review
+W Always locate the term in the Index and {{verify in the Tabular List}}. || The Tabular List holds the instructional notes and 7th characters.
+
+Q Both knees are affected and no bilateral code exists. How is laterality reported?
+A Separate codes for right and left
+X One code with an unspecified side
+X The right side only, as the default
+X The same code reported twice
+W With no bilateral code, assign {{separate codes}} for right and left. || Unspecified side is a last resort.
+
+Q A guideline conflicts with an instructional note in the Tabular List. Which is followed?
+A The Tabular List note
+X The guideline
+X Coding Clinic
+X Facility policy
+W The classification's own {{conventions and instructions}} take precedence over the guidelines. || Guidelines in turn outrank Coding Clinic advice.
+
+Q Who maintains ICD-10-CM?
+A NCHS
+X CMS
+X AMA
+X WHO
+W ICD-10-CM is maintained by {{NCHS}}, part of the CDC. || CMS maintains ICD-10-PCS.
+
+Q Who owns and maintains CPT?
+A AMA
+X AHA
+X CMS
+X AHIMA
+W CPT is maintained by the {{AMA}}. || CPT Assistant, not Coding Clinic, gives CPT advice.
+
+Q Which law makes following the official coding guidelines mandatory?
+A HIPAA
+X Stark Law
+X Anti-Kickback Statute
+X EMTALA
+W {{HIPAA}} adopted the code sets and requires adherence to their official guidelines. || The other laws address fraud, referrals and emergency care.
+
+Q Blood cultures are positive and the provider documents only 'bacteremia'. Is this sepsis?
+A No; bacteremia is a lab finding, not sepsis
+X Yes; a positive blood culture defines sepsis
+X Yes, once any organ dysfunction is present
+X Yes, but only if the patient is also febrile
+W {{Bacteremia}} (R78.81) is not sepsis. || If the picture suggests sepsis, query; do not assume it.
+
+Q What makes sepsis 'severe sepsis' for coding?
+A Acute organ dysfunction
+X Positive blood cultures
+X ICU admission
+X Two SIRS criteria
+W Severe sepsis is sepsis with {{acute organ dysfunction}}, coded with R65.20. || The provider must link the organ dysfunction to the sepsis.
+
+Q Which code reports septic shock?
+A R65.21
+X R65.20
+X A41.9
+X R57.0
+W Septic shock is reported with {{R65.21}}, after the infection code. || R65.20 is severe sepsis without shock; R57.0 is cardiogenic shock.
+
+Q 'Diabetes mellitus' is documented with no type. Default type?
+A Type 2
+X Type 1
+X Secondary
+X Unspecified, query required
+W When the type is not documented, the default is {{type 2}}. || No query is needed just to establish type.
+
+Q A type 2 diabetic is on long-term insulin. What is added?
+A Long-term insulin use (Z79.4)
+X A type 1 code
+X Nothing
+X An adverse effect code
+W Type 2 diabetes treated with insulin adds {{Z79.4}}. || Insulin use does not change the type to type 1.
+
+Q Hypertension and heart failure are both documented, not linked. How are they coded?
+A Hypertensive heart disease (I11.0) plus the heart failure code
+X Essential hypertension (I10) and heart failure separately
+X Heart failure only, as the more severe condition
+X Neither until a query confirms the relationship
+W Hypertension with heart failure is presumed related and coded to {{I11}}, plus I50.-. || The link is assumed unless the provider says they are unrelated.
+
+Q Hypertension and CKD stage 3 are documented, not linked. Which category?
+A I12, hypertensive chronic kidney disease
+X I10, essential hypertension
+X I11
+X I15
+W Hypertension with CKD is presumed related and coded to {{I12}}, plus the CKD stage. || I13 is used when heart failure is also present.
+
+Q An NSTEMI is followed by a new MI three weeks later. Which category reports the new one?
+A I22, subsequent MI
+X I21 again
+X I25.2, old MI
+X I24
+W A new MI within {{4 weeks}} of a prior acute MI is a subsequent MI (I22). || After 4 weeks the first MI becomes an old MI.
+
+Q The provider documents 'type 2 MI due to rapid atrial fibrillation'. What is coded?
+A I21.A1 plus the underlying cause
+X NSTEMI
+X Demand ischemia only
+X Atrial fibrillation only
+W Type 2 MI is {{I21.A1}}, with the underlying cause also coded. || It is not coded as an NSTEMI.
+
+Q A patient takes double the prescribed dose by mistake and becomes ill. This is:
+A Poisoning
+X Adverse effect
+X Underdosing
+X Toxic effect
+W A wrong dose taken in error is {{poisoning}}; the T-code is sequenced first. || Adverse effect applies only when the drug was correctly prescribed and taken.
+
+Q A patient stops taking prescribed warfarin and has a stroke. Sequencing?
+A The stroke first, then the underdosing code
+X The underdosing code first, then the stroke
+X A poisoning code first, then the stroke
+X An adverse effect code first, then the stroke
+W In {{underdosing}}, the medical condition is first, then the T-code and a noncompliance code. || Underdosing codes are never principal.
+
+Q A correctly prescribed sedative is taken with alcohol and causes respiratory depression. This is:
+A Poisoning
+X Adverse effect
+X Underdosing
+X A complication of care
+W A prescribed drug taken with {{alcohol}} is coded as poisoning. || The same applies to drugs taken with non-prescribed drugs.
+
+Q A fracture is not documented as open or closed. Default?
+A Closed
+X Open
+X Unspecified, query required
+X Displaced
+W A fracture not specified as open or closed is coded as {{closed}}. || One not specified as displaced or not is coded as displaced.
+
+Q For injury codes, 7th character 'A' means:
+A Initial encounter: active treatment
+X The first visit only, whatever care is given
+X Aftercare following completed treatment
+X A late effect of the original injury
+W 7th character A is used while the patient receives {{active treatment}}. || It is not limited to the first visit; D is for routine healing.
+
+Q A vertebral fracture occurs with minimal trauma in a patient with osteoporosis. What is needed to code it as pathological?
+A Provider documentation that it is pathological
+X The coder's judgment from the mechanism of injury
+X The radiology report describing low bone density
+X Nothing; osteoporosis makes it pathological by default
+W Pathological versus traumatic fracture must be documented by the {{provider}}. || If unclear, query; the coder cannot infer it.
+
+Q On a newborn's birth record, the principal diagnosis is from which category?
+A Z38
+X P07
+X O80
+X Z37
+W The birth admission's principal diagnosis is from {{Z38}}. || Z37, outcome of delivery, goes on the mother's record.
+
+Q The perinatal period runs from birth through day:
+A 28
+X 7
+X 30
+X 90
+W The perinatal period is birth through the {{28th day}}. || Chapter 16 codes can still be used later if the condition began in that period.
+
+Q Chapter 15 obstetric (O) codes are used on:
+A The mother's record only
+X The newborn's record only
+X Both records
+X Neither; they are outpatient only
+W Chapter 15 codes are used only on the {{maternal}} record. || Chapter 16 (P) codes are used only on the newborn's record.
+
+Q Can an external cause code be the principal diagnosis?
+A No, never
+X Yes, for trauma
+X Yes, for poisonings
+X Only in outpatient settings
+W External cause codes are {{never}} sequenced first. || They add detail to an injury or condition code.
+
+Q A pressure ulcer is documented as healed at admission. How is it coded?
+A It is not coded
+X Stage 1
+X Unspecified stage
+X History of ulcer always
+W A {{healed}} pressure ulcer is not coded. || A healing ulcer is coded at its current stage.
+
+Q A pressure ulcer is covered by eschar and cannot be staged. This is:
+A Unstageable
+X Unspecified stage
+X Stage 4
+X Deep tissue injury
+W An ulcer covered by eschar or slough is {{unstageable}}, a specific code. || Unspecified means the stage simply was not documented.
+
+Q CKD stage 5 patient on chronic dialysis. Which code?
+A End-stage renal disease (N18.6)
+X CKD stage 5 (N18.5)
+X Acute kidney failure
+X CKD unspecified
+W CKD requiring chronic dialysis is {{ESRD}}, N18.6. || ESRD is an MCC; stage 5 is only a CC.
+
+Q Which carries more MS-DRG weight when documented: AKI or acute tubular necrosis?
+A Acute tubular necrosis
+X AKI, unspecified
+X They are identical
+X Neither is a CC
+W {{ATN}} (N17.0) is an MCC; unspecified acute kidney failure (N17.9) is a CC. || ATN must be documented by the provider and clinically supported.
+
+Q COPD exacerbation with pneumonia. How is this coded?
+A J44.0 plus a code for the pneumonia
+X J44.1 only
+X Pneumonia only
+X J44.9
+W COPD with an acute lower respiratory infection is {{J44.0}}, with the infection also coded. || Sequencing depends on the circumstances of admission.
+
+Q Why does documenting 'aspiration pneumonia' instead of 'pneumonia' matter?
+A It groups to a higher-weighted DRG
+X It groups to a lower-weighted DRG
+X It changes the present on admission status
+X It makes the pneumonia uncodable
+W {{Aspiration}} and gram-negative pneumonias group to higher-weighted DRGs than simple pneumonia. || The provider must document the type; antibiotics alone are not enough.
+
+Q A wedge of the liver is removed. PCS root operation?
+A Excision
+X Resection
+X Extraction
+X Destruction
+W {{Excision}} is cutting out a portion of a body part. || Resection requires removing all of the body part.
+
+Q In PCS, a biopsy is identified by:
+A Qualifier 'Diagnostic'
+X Root operation 'Biopsy'
+X Approach 'External'
+X A device value
+W Biopsies use Excision, Extraction or Drainage with the qualifier {{Diagnostic}}. || There is no root operation called biopsy.
+
+Q A planned procedure is stopped after the incision; nothing further is done. PCS coding?
+A Inspection of the site reached
+X The intended procedure
+X No procedure code
+X Control
+W A discontinued procedure is coded to the extent performed; if nothing was done, {{Inspection}}. || The intended procedure is not coded.
+
+Q Excisional debridement of muscle is coded to which root operation?
+A Excision
+X Extraction
+X Destruction
+X Drainage
+W Excisional debridement is {{Excision}}; non-excisional debridement is Extraction. || The note must say 'excisional' and state the depth.
+
+Q A surgeon returns to the OR to stop postoperative bleeding. Root operation?
+A Control
+X Repair
+X Drainage
+X Inspection
+W Stopping postprocedural or other acute bleeding is {{Control}}. || If a more definitive root operation is needed to stop it, code that instead.
+
+Q A thrombus is removed from the femoral artery. Root operation?
+A Extirpation
+X Excision
+X Extraction
+X Drainage
+W Removing solid matter such as a clot from a body part is {{Extirpation}}. || Drainage is for fluids and gases.
+
+Q A below-knee amputation is coded to which root operation?
+A Detachment
+X Resection
+X Excision
+X Removal
+W Cutting off all or part of an extremity is {{Detachment}}. || Removal is for taking out a device.
+
+Q A laparoscopic cholecystectomy uses which PCS approach?
+A Percutaneous endoscopic
+X Open
+X Percutaneous
+X Via natural opening endoscopic
+W Laparoscopic procedures use the {{percutaneous endoscopic}} approach. || Percutaneous alone has no scope.
+
+Q Which letters are never used in ICD-10-PCS codes?
+A O and I
+X A and E
+X X and Z
+X Q and U
+W PCS omits the letters {{O and I}} to avoid confusion with 0 and 1. || Z is used, often meaning 'no device' or 'no qualifier'.
+
+Q The surgeon writes 'partial colectomy'. PCS has no such term. What should happen?
+A The coder maps it to the PCS root operation
+X Query the surgeon to use PCS terms
+X Leave the procedure uncoded
+X Code it as Repair
+W The {{coder}} is responsible for matching documentation to PCS definitions; no query is needed when the meaning is clear. || Physicians are not expected to use PCS vocabulary.
+
+Q A coronary artery is opened with a balloon and a stent is left in place. Root operation?
+A Dilation
+X Insertion
+X Supplement
+X Bypass
+W Expanding a tubular body part is {{Dilation}}; the stent is the device value. || Insertion is used only when placing the device is the sole objective.
+
+Q A total hip arthroplasty is coded to which root operation?
+A Replacement
+X Insertion
+X Supplement
+X Resection
+W Putting in a device that takes the place of a body part is {{Replacement}}. || Removal of the native joint is included.
+
+Q A hernia is repaired with mesh. Root operation?
+A Supplement
+X Repair
+X Replacement
+X Insertion
+W Mesh that reinforces a body part is {{Supplement}}. || Repair is used only when no more specific root operation applies.
+
+Q Debridement extends through skin, subcutaneous tissue and muscle. Which body part is coded?
+A Muscle, the deepest layer
+X Skin
+X Subcutaneous tissue
+X All three separately
+W For overlapping layers, code the {{deepest}} layer. || This is why depth must be documented.
+
+Q How many Major Diagnostic Categories do MS-DRGs have?
+A 25
+X 10
+X 17
+X 50
+W MS-DRGs are organized into {{25}} MDCs, mostly by body system. || The principal diagnosis determines the MDC.
+
+Q Which case is assigned to a Pre-MDC MS-DRG regardless of principal diagnosis?
+A Tracheostomy with prolonged ventilation
+X Simple pneumonia
+X Heart failure
+X Hip fracture repair
+W Transplants, tracheostomy and ECMO are {{Pre-MDC}}: grouped before the principal diagnosis is considered. || They are so resource-intensive that the procedure drives the DRG.
+
+Q A stay has two operating room procedures in the same MDC. Which sets the surgical DRG?
+A The highest in the surgical hierarchy
+X The one done first
+X The one coded first
+X The principal diagnosis alone
+W The grouper uses the {{surgical hierarchy}}: the most resource-intensive procedure class wins. || The order of the procedure codes does not matter to the grouper.
+
+Q A case groups to 'OR procedure unrelated to principal diagnosis'. First thing to check?
+A Whether the principal diagnosis is right
+X Whether the base rate changed
+X The discharge time
+X The patient's age
+W An {{unrelated OR procedure}} DRG often means the principal diagnosis is wrong. || It can be legitimate, but it always deserves review.
+
+Q A patient is transferred to another acute hospital well before the GMLOS. Payment to the first hospital is:
+A A per diem amount
+X The full DRG
+X Nothing
+X Double the DRG
+W Under the {{transfer policy}}, early transfers are paid per diem, not the full DRG. || Accurate discharge disposition is therefore a payment issue.
+
+Q Which non-clinical data element can change MS-DRG payment?
+A Discharge disposition
+X Attending physician's specialty
+X Room type
+X Admission day of the week
+W {{Discharge disposition}} can change the DRG or trigger the transfer payment policy. || It should be validated like any code.
+
+Q A hospital's MS-DRG base rate is adjusted for local labor costs by the:
+A Wage index
+X Case mix index
+X Relative weight
+X Outlier threshold
+W The {{wage index}} adjusts the labor share of the base rate. || CMI describes the patient mix, not the payment rate.
+
+Q An extraordinarily costly case may receive which additional payment?
+A Outlier payment
+X Per diem
+X Bundled payment
+X Capitation
+W An {{outlier}} payment is added when costs exceed a fixed-loss threshold. || It is added to, not substituted for, the DRG payment.
+
+Q A teaching hospital receives which adjustment to its DRG payments?
+A Indirect medical education (IME)
+X Disproportionate share (DSH)
+X Wage index
+X New technology
+W Teaching hospitals receive the {{IME}} adjustment. || DSH is for hospitals serving many low-income patients.
+
+Q In 'CC', what distinguishes a complication from a comorbidity?
+A A complication arises during the stay; a comorbidity is present before
+X A complication is always preventable; a comorbidity is not
+X A comorbidity is chronic; a complication is always acute
+X They are two names for the same thing
+W A {{comorbidity}} exists at admission; a complication develops during the stay. || Both count the same way for the MS-DRG tier.
+
+Q Cardiac arrest (I46.9) counts as an MCC only if the patient:
+A Is discharged alive
+X Dies
+X Is transferred
+X Is in the ICU
+W A few MCCs, such as cardiac arrest, count only when the patient is {{discharged alive}}. || This prevents a terminal event from raising payment in deaths.
+
+Q MS-DRGs replaced CMS DRGs in which fiscal year?
+A 2008
+X 1983
+X 2015
+X 2001
+W {{MS-DRGs}}, with CC and MCC tiers, began in FY 2008. || 1983 was the start of the inpatient prospective payment system.
+
+Q In an APR-DRG, severity of illness and risk of mortality are:
+A Calculated separately and can differ
+X Always the same number
+X Based on the principal diagnosis only
+X Assigned by the coder
+W {{SOI and ROM}} are calculated separately, each from 1 to 4. || They depend on the interaction of all secondary diagnoses, age and procedures.
+
+Q Within one HCC disease family, a patient has two categories documented. Which counts?
+A Only the most severe
+X Both
+X The first one coded
+X Neither
+W HCCs are {{hierarchical}}: only the most severe category in a family counts. || That is what the 'H' stands for.
+
+Q An active condition is documented as 'history of' in a clinic note. Risk adjustment effect?
+A The HCC is not captured
+X No effect
+X A higher risk score
+X An automatic audit
+W 'History of' for an active condition means the {{HCC}} is lost. || Active conditions should be documented as current, with their management.
+
+Q Hospital outpatient services are paid under OPPS using:
+A Ambulatory Payment Classifications (APCs)
+X MS-DRGs
+X HCCs
+X APR-DRGs
+W Outpatient hospital services are paid by {{APC}}, driven by CPT/HCPCS codes. || Diagnoses support medical necessity rather than set the payment.
+
+Q In outpatient coding, the main diagnosis is called the:
+A First-listed diagnosis
+X Principal diagnosis
+X Admitting diagnosis
+X Primary procedure
+W Outpatient encounters use the {{first-listed}} diagnosis. || The UHDDS principal-diagnosis definition does not apply.

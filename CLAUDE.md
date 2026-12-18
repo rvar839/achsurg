@@ -25,6 +25,8 @@ Do not create empty or filler commits to pad the graph.
   CDIP content lives in `tools/cdip_questions.py` and `tools/cdip_cards.py` and is built for the web app only.
   CDIP flashcards are key-term cards (`TERMS`: term, two bullets): the term is the hidden cloze and the bullets
   stay visible as clues, so a bullet must never name its term. New CDIP questions use the short `s()` helper.
+  The bulk CDIP question bank is plain text in `tools/cdip_bank/d1.txt` to `d5.txt` (one file per domain,
+  format in `load_bank()` in `tools/cdip_questions.py`). Append blocks only; keep answer choices similar in length.
   Focus exams, exam domains and the rate-of-improvement analytics are not in the iPhone app yet.
 - A user with `layout: 'qst'` in `USERS` gets the Qstream tests demo instead of the study tabs: a sidebar with
   Qstream (sources and test generation), Current (unfinished tests) and Completed (scores and review).

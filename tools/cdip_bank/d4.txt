@@ -1,0 +1,428 @@
+# Domain 4: CDI Metrics & Statistics
+
+Q 150 queries were issued on 600 reviewed cases. Query rate?
+A 25%
+X 15%
+X 40%
+X 4%
+W Query rate = queries issued / {{cases reviewed}} = 150 / 600 = 25%. || The denominator is cases reviewed, not total discharges.
+
+Q 171 of 190 queries were answered. Response rate?
+A 90%
+X 81%
+X 95%
+X 19%
+W Response rate = answered / {{issued}} = 171 / 190 = 90%. || It measures engagement, not agreement.
+
+Q 120 of 160 answered queries were agreed. Agreement rate?
+A 75%
+X 60%
+X 80%
+X 133%
+W Agreement rate = agreed / {{answered}} = 120 / 160 = 75%. || Unanswered queries are not in the denominator.
+
+Q 450 of 900 eligible discharges were reviewed. Review rate?
+A 50%
+X 45%
+X 200%
+X 90%
+W Review rate = reviewed / {{eligible}} = 450 / 900 = 50%. || A low rate points to staffing or prioritization.
+
+Q 200 discharges have a total relative weight of 310. CMI?
+A 1.55
+X 0.65
+X 3.10
+X 1.10
+W CMI = total relative weight / {{discharges}} = 310 / 200 = 1.55. || It is an average, so volume alone does not raise it.
+
+Q 300 of 1,000 discharges grouped to a DRG with a CC or MCC. Capture rate?
+A 30%
+X 3%
+X 70%
+X 33%
+W CC/MCC capture rate = discharges with CC or MCC / {{total discharges}}. || Compare it with peers, not with 100%.
+
+Q 30 observed deaths, 24 expected. O/E ratio?
+A 1.25
+X 0.80
+X 6.00
+X 0.25
+W O/E = 30 / 24 = {{1.25}}, worse than expected. || Documentation can raise the expected figure, not lower the observed.
+
+Q Working and final DRGs matched in 340 of 400 reconciled cases. Match rate?
+A 85%
+X 60%
+X 15%
+X 118%
+W DRG match rate = matches / {{cases reconciled}} = 85%. || The mismatches are reviewed for cause and education.
+
+Q A CDI specialist completes 8 new and 12 follow-up reviews in a day. Productivity?
+A 20 reviews
+X 8 reviews
+X 12 reviews
+X 96 reviews
+W Productivity counts {{new and follow-up}} reviews per day. || New reviews take longer, so many programs track them separately too.
+
+Q A program gains $900,000 and costs $300,000. ROI?
+A 200%
+X 300%
+X 33%
+X 67%
+W ROI = (benefit - cost) / {{cost}} = 600,000 / 300,000 = 200%. || Dividing benefit by cost without subtracting overstates it.
+
+Q 60 of 1,200 claims were denied. Denial rate?
+A 5%
+X 20%
+X 0.5%
+X 60%
+W Denial rate = claims denied / {{claims billed}} = 5%. || Track it by payer, type and diagnosis.
+
+Q 45 of 60 appeals were won. Overturn rate?
+A 75%
+X 45%
+X 25%
+X 133%
+W Overturn rate = appeals won / {{appeals filed}} = 75%. || A high rate suggests the documentation was sound.
+
+Q Relative weight changes from 1.8 to 1.3 after a clarification. Base rate $5,000. Financial impact?
+A A decrease of $2,500
+X An increase of $2,500
+X No impact
+X A decrease of $500
+W Impact = change in weight x {{base rate}} = -0.5 x $5,000. || Decreases are recorded too; accuracy runs both ways.
+
+Q Lengths of stay: 1, 2, 2, 3, 12. Mean?
+A 4
+X 2
+X 3
+X 12
+W Mean = sum / count = 20 / 5 = {{4}}. || The outlier of 12 pulls the mean above the median of 2.
+
+Q Lengths of stay: 1, 2, 2, 3, 12. Mode?
+A 2
+X 1
+X 3
+X 4
+W The {{mode}} is the most frequent value. || Here it also equals the median.
+
+Q Query counts by month: 40, 55, 30, 75. Range?
+A 45
+X 50
+X 30
+X 75
+W Range = highest - lowest = 75 - 30 = {{45}}. || It describes spread, not the typical value.
+
+Q Which query metric has 'cases reviewed' as its denominator?
+A Query rate
+X Response rate
+X Agreement rate
+X Review rate
+W {{Query rate}} is queries issued over cases reviewed. || Response rate uses queries issued; agreement rate uses queries answered.
+
+Q A very low query rate most likely suggests:
+A Missed opportunities or inexperienced reviewers
+X Leading queries
+X Disengaged physicians
+X Excellent documentation in every case
+W A very {{low query rate}} may mean opportunities are being missed. || It can reflect good documentation only if audits confirm it.
+
+Q A very high query rate most likely suggests:
+A Over-querying or an education need
+X Leading queries by CDI staff
+X Too few CDI staff for the volume
+X A low case mix index
+W A very {{high query rate}} suggests over-querying or poor provider habits. || The fix is education, not more queries.
+
+Q A low response rate points to a problem with:
+A Provider engagement or escalation
+X Query wording being leading
+X Coding accuracy
+X Case mix
+W {{Response rate}} measures provider engagement. || Agreement rate, not response rate, is the leading-query signal.
+
+Q A low agreement rate most likely means:
+A Queries are weakly supported
+X Queries are leading
+X Providers are not responding
+X The review rate is too high
+W {{Low agreement}} suggests weak clinical support or unclear questions. || Very high agreement is the leading-query warning.
+
+Q Why is no single CDI metric enough to judge a program?
+A Each shows only one part of performance
+X They all measure the same thing
+X Only the case mix index matters
+X Metrics are optional for small teams
+W Metrics must be read {{together}}. || For example, a high query rate with low agreement tells a different story from either alone.
+
+Q Which belongs on a CDI dashboard for hospital leadership?
+A Trended CMI and CC/MCC capture
+X The text of each query sent
+X Individual patient records
+X Staff timesheets and schedules
+W Leadership dashboards show {{trended}} outcome measures. || Detail belongs on the manager's view.
+
+Q What is a key performance indicator?
+A A metric tied directly to a program goal
+X Any number that appears in a report
+X A rule set by a payer contract
+X An edit applied by the encoder
+W A {{KPI}} measures progress toward a defined goal. || Not every statistic is a KPI.
+
+Q Which is an outcome metric rather than a process metric?
+A Case mix index
+X Number of reviews
+X Query turnaround time
+X Review rate
+W {{Outcome}} metrics show impact: CMI, CC/MCC capture, SOI/ROM, denials. || Reviews and turnaround measure activity.
+
+Q What does a query turnaround metric measure?
+A Time from query sent to response
+X Time taken to code the record
+X Time from admission to discharge
+X Time from discharge to billing
+W {{Turnaround time}} runs from query sent to response received. || The target is set in policy.
+
+Q Why track queries that had no financial impact?
+A They show accuracy was the purpose
+X They should not be tracked at all
+X To identify staff for retraining
+X To lower the reported response rate
+W Queries with {{no financial impact}} show a compliant, quality-focused program. || Tracking only revenue-producing queries is a red flag.
+
+Q CMI falls in a month with many short medical admissions for flu. Most likely reason?
+A Seasonal change in patient mix
+X Poor query practice by CDI staff
+X An error in final coding
+X A change in the base rate
+W CMI shifts with {{patient mix}}, including seasonal illness. || Check CDI process metrics before blaming documentation.
+
+Q Why track medical and surgical CMI separately?
+A Surgical volume can mask changes
+X Medicare requires separate reports
+X They use different base rates
+X Separate tracking adds nothing
+W Separate {{medical and surgical CMI}} isolates documentation effects from volume shifts. || A few high-weight surgeries can move overall CMI.
+
+Q Which event changes CMI each October regardless of documentation?
+A Recalibrated DRG weights
+X Release of new CPT codes
+X Publication of PEPPER
+X Changes in CDI staffing
+W Annual {{weight recalibration}} changes CMI on its own. || Compare like periods under the same weights.
+
+Q A hospital's CC/MCC capture rate is far above its peers. What should it do?
+A Audit for support of the reported diagnoses
+X Stop auditing; the result is good
+X Send more queries to raise it further
+X Reduce the CDI team's size
+W Capture {{far above peers}} is an audit risk and should be validated. || High is not automatically good.
+
+Q Who distributes PEPPER and what does it cost?
+A CMS, through a contractor; it is free
+X The OIG; a fee for each report
+X A private vendor; by subscription
+X The MAC; a fee for each claim
+W {{PEPPER}} is a free CMS report built from the hospital's own Medicare claims. || It is a comparison tool, not an audit finding.
+
+Q What does a PEPPER target area represent?
+A Services prone to improper payment
+X The hospital's best service lines
+X Commercial payer denials
+X Staff productivity
+W PEPPER {{target areas}} are DRGs and discharges at risk of improper payment. || They mirror what auditors examine.
+
+Q What is the right response to a PEPPER high outlier?
+A Review a sample of those records
+X Change coding immediately
+X Ignore it
+X Self-report fraud
+W An outlier prompts an {{audit}} of that target area. || It is a signal, not proof of error.
+
+Q In coding-focused PEPPER areas, a low outlier may indicate:
+A Undercoding
+X Overcoding
+X Fraud
+X Unnecessary admissions
+W At or below the {{20th percentile}} may indicate undercoding. || That is a documentation opportunity to review.
+
+Q PEPPER's 'one-day stays' target area mainly concerns:
+A Medical necessity of the admission
+X Coding of CCs
+X Discharge disposition codes
+X Outpatient coding
+W Short-stay target areas concern {{medical necessity}} of inpatient admission. || They relate to the Two-Midnight Rule.
+
+Q MedPAR is useful to CDI because it provides:
+A National Medicare inpatient data
+X Commercial payer claims by region
+X Individual physician compensation
+X Real-time alerts on open cases
+W {{MedPAR}} is a national Medicare inpatient claims file used for benchmarking. || It does not include commercial payers.
+
+Q Comparing this quarter's query rate with last quarter's is:
+A Internal benchmarking
+X External benchmarking
+X An audit
+X Risk adjustment
+W Comparing with your own history is {{internal}} benchmarking. || External benchmarking uses other organizations' data.
+
+Q What makes an external benchmark comparison fair?
+A Similar size and case mix
+X Location in the same city
+X Use of the same EHR vendor
+X The same ownership group
+W Benchmarks need {{like-for-like}} peers. || A community hospital and a transplant center are not comparable.
+
+Q How should physician comparison data be shown in a group meeting?
+A Blinded
+X By name
+X Ranked by revenue
+X Not at all
+W Group presentations use {{blinded}} data; individuals see their own privately. || Public naming damages trust.
+
+Q Which physician-level metric best shows engagement with CDI?
+A Query response rate
+X Number of admissions
+X Length of stay
+X CMI
+W {{Response rate}} by provider shows engagement. || Volume and CMI depend on case mix.
+
+Q What does a point outside the control limits on a control chart indicate?
+A Special-cause variation to investigate
+X Normal month-to-month variation
+X The benchmark has been reached
+X A data entry formatting rule
+W A point outside control limits signals {{special-cause}} variation. || Points inside the limits are common-cause noise.
+
+Q Which chart best shows the distribution of lengths of stay?
+A Histogram
+X Pie chart
+X Line chart
+X Pareto chart
+W A {{histogram}} shows the distribution of one numeric variable. || A line chart shows change over time.
+
+Q Which chart shows the relationship between two variables?
+A Scatter diagram
+X Bar chart
+X Pie chart
+X Run chart
+W A {{scatter diagram}} plots one variable against another. || Bar charts compare categories.
+
+Q Which chart shows each query type as a share of all queries?
+A Pie chart
+X Scatter diagram
+X Control chart
+X Histogram
+W A {{pie chart}} shows parts of a whole. || Use a bar chart when there are many categories.
+
+Q A single month's response rate dips. What is the best interpretation?
+A Wait for a trend before acting
+X The program is failing
+X Providers are disengaged
+X Change the policy at once
+W One data point is not a {{trend}}. || Reacting to noise wastes effort.
+
+Q Which sample gives an unbiased estimate of query compliance?
+A A random sample
+X Only agreed queries
+X Only one provider's queries
+X Queries the author selects
+W A {{random}} sample gives every query an equal chance of review. || Self-selected samples hide problems.
+
+Q An audit samples queries separately for each CDI specialist. This is:
+A Stratified sampling
+X Convenience sampling
+X Census
+X Benchmarking
+W {{Stratified}} sampling draws randomly within defined groups. || It ensures every specialist is represented.
+
+Q An audit targets only sepsis cases because of denials. Can the result be generalized to all cases?
+A No
+X Yes
+X Yes, if large
+X Yes, if random within sepsis
+W A {{focused}} sample describes only the group it targets. || It is still the right tool for a known risk area.
+
+Q Who should audit CDI specialists' queries?
+A Someone other than the author
+X The author
+X No one
+X The provider who answered
+W Audits need an {{independent}} reviewer. || Self-audit alone is not objective.
+
+Q What does a query audit check first?
+A Whether it was warranted and neutral
+X How much payment the query gained
+X Which specialty the provider is in
+X Whether the formatting was neat
+W Query audits check {{compliance}}: warranted, indicators cited, non-leading. || Financial result is not a quality criterion.
+
+Q After a query audit finds problems, the cycle is:
+A Feedback, education, re-audit
+X File and forget
+X Discipline first
+X Stop querying
+W Audit findings lead to feedback, {{education}} and re-audit. || Without re-audit there is no proof of improvement.
+
+Q Many retrospective queries are being sent. What workflow change helps most?
+A Strengthen concurrent review
+X Stop sending retrospective queries
+X Add more coding staff
+X Delay billing on every case
+W High retrospective volume suggests gaps in {{concurrent}} review. || Catching issues during the stay is more effective.
+
+Q Turnaround is slow on one unit only. Best adjustment?
+A Change how queries reach that unit
+X Rewrite hospital-wide query policy
+X Stop querying that unit
+X Escalate every query from that unit
+W Unit-level data support {{targeted}} workflow changes. || A hospital-wide fix is unnecessary for a local problem.
+
+Q DRG mismatches cluster around one guideline. Best response?
+A Joint education on that guideline
+X Let CDI's interpretation stand
+X Let coding's interpretation stand
+X Leave the mismatches unreviewed
+W Mismatch patterns drive {{joint}} education. || The aim is a shared interpretation.
+
+Q What should happen to a metric's definition over time?
+A It stays fixed for comparability
+X It is revised every month
+X It is left to each reviewer
+X It is kept informal and unwritten
+W Metrics need a {{written, stable}} definition. || Changing the formula breaks trend comparison.
+
+Q A falling agreement rate for one CDI specialist suggests:
+A A need to review that specialist's query quality
+X That specialist is writing leading queries
+X That specialist needs to query more
+X A problem with the providers only
+W Specialist-level {{agreement}} trends flag query quality for audit. || The cause may be weak indicators or unclear wording.
+
+Q Which data best support a request for CDI software?
+A A low review rate
+X A high query agreement rate
+X A low claim denial rate
+X A high case mix index
+W Technology requests are supported by {{coverage and efficiency}} data. || Good outcomes alone do not show a need.
+
+Q Why is a baseline period chosen before a new CDI initiative?
+A To have a fair point of comparison
+X To delay the start of the project
+X To make the targets easier to reach
+X A baseline is not actually needed
+W The {{baseline}} is the comparison point for any claimed improvement. || Choose a period representative of normal operations.
+
+Q Percent of cases at SOI level 3 or 4 rises after education. This measures:
+A Severity capture
+X Productivity
+X Query compliance
+X Turnaround
+W The share of cases at {{SOI 3 and 4}} tracks severity capture. || It should rise only where the clinical picture supports it.
+
+Q What is the risk of using financial impact as the main CDI metric?
+A It rewards querying for revenue
+X It is too difficult to calculate
+X Payers do not allow it to be tracked
+X There is no risk in doing so
+W A {{finance-only}} focus pushes behavior toward non-compliant querying. || Balance it with quality and compliance measures.

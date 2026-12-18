@@ -770,3 +770,39 @@ s(D5, "A bonus is offered to CDI staff for each MCC captured. This is:",
   "Pay tied to DRG outcomes creates pressure to lead. Raise it with compliance.",
   "Pay tied to MCC capture is a {{conflict of interest}}."),
 ]
+
+
+# ---- Question bank: plain-text files in tools/cdip_bank/, one per domain ----
+# Each question is a block separated by a blank line:
+#   Q stem
+#   A correct answer            (always written first; the build shuffles the order)
+#   X wrong answer              (three of these)
+#   W rule with one {{cloze}} || why the tempting wrong answer is wrong
+# The rule becomes the missed-question flashcard; the full line is the explanation.
+# Only ever APPEND blocks to a file, and add new files after the existing ones, so ids stay stable.
+def load_bank():
+    from pathlib import Path
+    out, seen = [], {x["stem"] for x in QUESTIONS}
+    folder = Path(__file__).parent / "cdip_bank"
+    for n, domain in enumerate([D1, D2, D3, D4, D5], start=1):
+        for path in sorted(folder.glob(f"d{n}*.txt")):
+            for block in path.read_text().split("\n\n"):
+                lines = [l.strip() for l in block.strip().split("\n") if l.strip() and not l.startswith("#")]
+                if not lines:
+                    continue
+                tags = [l[0] for l in lines]
+                assert tags == list("QAXXXW"), f"{path.name}: bad block: {lines[0]}"
+                stem, right = lines[0][2:], lines[1][2:]
+                wrong = [l[2:] for l in lines[2:5]]
+                rule, _, trap = lines[5][2:].partition(" || ")
+                assert "{{" in rule and "}}" in rule, f"{path.name}: no cloze: {stem}"
+                assert stem not in seen, f"{path.name}: duplicate stem: {stem}"
+                assert len({right, *wrong}) == 4, f"{path.name}: repeated choice: {stem}"
+                seen.add(stem)
+                plain = rule.replace("{{", "").replace("}}", "")
+                out.append(q(domain, stem, [right] + wrong, 0, (plain + " " + trap).strip(),
+                             (rule, trap or "Answer: " + right + ".")))
+    return out
+
+
+QUESTIONS += load_bank()

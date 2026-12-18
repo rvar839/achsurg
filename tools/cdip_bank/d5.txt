@@ -1,0 +1,701 @@
+# Domain 5: Compliance
+
+Q Which AHIMA document sets conduct rules specifically for CDI work?
+A Ethical Standards for CDI Professionals
+X Standards of Ethical Coding
+X The IPPS Final Rule
+X The OIG Work Plan
+W CDI conduct is governed by AHIMA's {{Ethical Standards for CDI Professionals}}. || The Standards of Ethical Coding cover code assignment.
+
+Q A coder is told to drop a valid complication code to improve a quality score. Which standard applies?
+A AHIMA Standards of Ethical Coding
+X The Stark Law
+X The Two-Midnight Rule
+X EMTALA
+W The {{Standards of Ethical Coding}} forbid omitting codes to misrepresent quality or payment. || Report what is documented, favorable or not.
+
+Q You see a colleague routinely send leading queries. What do the ethical standards require?
+A Report it through the proper channel
+X Say nothing; it is not your role
+X Adopt the same practice
+X Confront the provider who answered
+W Ethical standards require {{reporting}} unethical practice through proper channels. || Silence makes you part of the problem.
+
+Q A provider offers to 'document whatever you need'. Correct response?
+A Ask only for their clinical judgment
+X Give them a list of MCCs to add
+X Write the note for them to sign
+X Accept and send suggested wording
+W Documentation must reflect the provider's {{independent clinical judgment}}. || Supplying wanted diagnoses is leading.
+
+Q May a CDI specialist write a diagnosis into the record for the provider to sign?
+A No
+X Yes
+X Yes, if the provider agrees
+X Yes, for retrospective cases
+W CDI does not {{document diagnoses}} on a provider's behalf. || The provider authors the clinical record.
+
+Q CDI is asked to review only Medicare cases with DRG upside. What is the concern?
+A Selective review for revenue
+X The workload would be too high
+X A HIPAA privacy problem
+X There is no concern
+W Reviewing only for {{financial upside}} conflicts with the ethical standards. || Reviews should find clarifications that lower severity too.
+
+Q A CDI specialist accesses a neighbor's record out of curiosity. This violates:
+A HIPAA's minimum necessary standard
+X The False Claims Act
+X The Stark Law
+X No rule; staff may view any record
+W Access is limited to what the job requires: the {{minimum necessary}}. || Curiosity is never a permitted purpose.
+
+Q Does CDI need patient authorization to review a record?
+A No; it is a health care operations use
+X Yes, written consent for every review
+X Yes, for Medicare patients only
+X Yes, verbal consent at admission
+W CDI review falls under {{health care operations}} and needs no authorization. || The minimum necessary rule still applies.
+
+Q A query containing patient details is sent by unsecured personal text message. Problem?
+A A HIPAA security risk
+X None
+X It is leading
+X It violates Stark
+W Queries with PHI must go through {{secure}} channels. || Personal texting is not secure.
+
+Q What distinguishes fraud from abuse?
+A Fraud requires intent
+X Abuse requires intent
+X Fraud is always civil
+X There is no difference
+W {{Fraud}} is intentional deception; abuse needs no intent. || Both can lead to repayment and penalties.
+
+Q A pattern of unsupported codes from careless practice, without intent, is:
+A Abuse
+X Fraud
+X Waste
+X Compliant
+W Unintentional practices that cause improper payment are {{abuse}}. || It becomes fraud when done knowingly.
+
+Q Penalties under the False Claims Act include:
+A Triple damages plus a penalty per claim
+X Repayment of the claim only
+X A written warning for a first offence
+X Loss of the coder's credential only
+W The FCA carries {{triple damages}} plus per-claim penalties. || Each false claim counts separately.
+
+Q The False Claims Act dates from:
+A 1863
+X 1965
+X 1996
+X 2010
+W The False Claims Act was enacted in {{1863}}, the 'Lincoln Law'. || 1996 is HIPAA; 2010 is the Affordable Care Act.
+
+Q A whistleblower under the False Claims Act is called a:
+A Relator
+X Respondent
+X Plaintiff's agent
+X Auditor
+W The whistleblower is the {{relator}} in a qui tam suit. || Relators are protected from retaliation.
+
+Q An employer demotes an employee for reporting false claims. This is:
+A Prohibited retaliation
+X Permitted
+X Required
+X A HIPAA matter
+W The False Claims Act protects whistleblowers from {{retaliation}}. || Compliance programs must also have non-retaliation policies.
+
+Q Within how many days must an identified Medicare overpayment be reported and returned?
+A 60
+X 30
+X 90
+X 120
+W Identified overpayments must be returned within {{60 days}}. || Keeping them can become a false claim.
+
+Q Which law prohibits paying for patient referrals?
+A Anti-Kickback Statute
+X False Claims Act
+X HIPAA
+X Deficit Reduction Act
+W The {{Anti-Kickback Statute}} bars remuneration to induce referrals. || It is a criminal law requiring intent.
+
+Q Which law bars a physician from referring Medicare patients to an entity they have a financial relationship with?
+A Stark Law
+X Anti-Kickback Statute
+X False Claims Act
+X EMTALA
+W The {{Stark Law}} prohibits physician self-referral. || It is strict liability: intent is not required.
+
+Q Which agency can exclude a provider from Medicare?
+A OIG
+X AHIMA
+X The Joint Commission
+X ACDIS
+W The {{OIG}} can exclude individuals and entities from federal health programs. || Hospitals must not employ excluded persons.
+
+Q Before hiring CDI staff, a hospital checks which list?
+A The OIG exclusion list
+X The PEPPER list
+X The MedPAR file
+X The CC exclusion list
+W Employers screen against the OIG's {{exclusion list}} (LEIE). || Employing an excluded person brings penalties.
+
+Q Which compliance element is a hotline?
+A Open lines of communication
+X Enforcement
+X Auditing
+X Written standards
+W A hotline is part of {{open communication}}, with non-retaliation. || Staff need a safe way to report concerns.
+
+Q Which compliance element are regular query audits?
+A Auditing and monitoring
+X Training
+X Enforcement
+X Communication
+W Query audits are {{auditing and monitoring}}. || They are how problems are detected.
+
+Q Which compliance element is consistent discipline for violations?
+A Enforcement
+X Training
+X Auditing
+X Written standards
+W Consistent, publicized discipline is {{enforcement}}. || It must apply equally to all staff levels.
+
+Q Which compliance element is rebilling and retraining after an audit finding?
+A Prompt response and corrective action
+X Written standards
+X Communication
+X Compliance officer
+W Fixing detected problems is {{corrective action}}. || Detection without correction increases liability.
+
+Q Who leads a hospital's compliance program?
+A A compliance officer and committee
+X The chief financial officer alone
+X The coding manager
+X A representative of the main payer
+W A {{compliance officer}} and committee lead the program. || It should be independent of revenue targets.
+
+Q What triggers a Corporate Integrity Agreement?
+A A government fraud settlement
+X A PEPPER outlier report
+X A drop in the case mix index
+X Installation of a new EHR
+W A {{Corporate Integrity Agreement}} is imposed as part of a settlement. || It typically lasts five years with outside audits.
+
+Q Which contractor reviews claims before and after payment and runs Targeted Probe and Educate?
+A MAC
+X RAC
+X CERT
+X QIO
+W The {{MAC}} processes claims and runs Targeted Probe and Educate reviews. || RACs review after payment only.
+
+Q Targeted Probe and Educate allows up to how many rounds of review?
+A Three
+X One
+X Five
+X Unlimited
+W TPE has up to {{three}} rounds, each followed by education. || Continued failure leads to referral for further action.
+
+Q RAC reviews happen:
+A After payment
+X Before admission
+X Before payment only
+X At registration
+W RACs perform {{post-payment}} review. || They look for both overpayments and underpayments.
+
+Q Do RACs identify underpayments?
+A Yes
+X No
+X Only for commercial payers
+X Only on appeal
+W RACs correct both overpayments and {{underpayments}}. || They are paid a contingency fee for either.
+
+Q Which contractor handles a Medicare beneficiary's complaint about quality of care?
+A BFCC-QIO
+X RAC
+X UPIC
+X CERT
+W {{BFCC-QIOs}} handle beneficiary complaints and discharge appeals. || They also review short stays and higher-weighted DRGs.
+
+Q Quality Improvement Organizations were formerly called:
+A Peer Review Organizations
+X Fiscal intermediaries
+X Carriers
+X Zone Program Integrity Contractors
+W QIOs were formerly {{Peer Review Organizations}}. || Fiscal intermediaries and carriers became MACs.
+
+Q Medicare Administrative Contractors replaced:
+A Fiscal intermediaries and carriers
+X QIOs
+X RACs
+X State Medicaid agencies
+W MACs replaced {{fiscal intermediaries and carriers}}. || This came from the Medicare Modernization Act of 2003.
+
+Q CERT's purpose is to:
+A Measure the national improper payment rate
+X Recover overpayments from hospitals
+X Investigate suspected fraud
+X Accredit hospitals for Medicare
+W {{CERT}} measures error rates from a random sample. || Recovery is the RAC's role; fraud is the UPIC's.
+
+Q Which audits check the diagnoses behind Medicare Advantage risk scores?
+A RADV
+X CERT
+X TPE
+X PEPPER
+W {{RADV}} audits validate HCC diagnoses against the record. || Unsupported HCCs lead to repayment.
+
+Q Second level of a Medicare appeal is decided by the:
+A Qualified Independent Contractor
+X MAC
+X Administrative law judge
+X Federal court
+W Level 2, reconsideration, is decided by the {{QIC}}. || Level 1 is the MAC; level 3 is the ALJ.
+
+Q Third level of a Medicare appeal is a hearing before:
+A An administrative law judge
+X The MAC
+X The QIC
+X The OIG
+W Level 3 is an {{ALJ}} hearing. || It requires a minimum amount in controversy.
+
+Q How many levels does the Medicare appeals process have?
+A Five
+X Two
+X Three
+X Seven
+W There are {{five}} levels: MAC, QIC, ALJ, Appeals Council, federal court. || Most hospital appeals resolve in the first three.
+
+Q The final level of Medicare appeal is:
+A Federal district court
+X The Appeals Council
+X The ALJ
+X The QIC
+W The last level is {{federal district court}}. || The Medicare Appeals Council is level 4.
+
+Q A payer says the principal diagnosis was sequenced wrongly. What type of denial?
+A DRG (coding) validation
+X Clinical validation
+X Medical necessity
+X Technical
+W Sequencing disputes are {{DRG validation}} denials. || Defend with the Official Guidelines and Coding Clinic.
+
+Q A payer says the stay should have been observation. What type of denial?
+A Medical necessity (level of care)
+X Clinical validation
+X Coding validation
+X Technical
+W Setting disputes are {{medical necessity}} denials. || Defend with documentation of risk and expected length of stay.
+
+Q A claim is denied for late filing. What type of denial?
+A Technical
+X Clinical validation
+X Medical necessity
+X Coding validation
+W Administrative failures are {{technical}} denials. || They are fixed by process, not documentation.
+
+Q Which source best defends a coding validation denial?
+A Official Guidelines and Coding Clinic
+X A physician's opinion
+X The payer's own criteria
+X The patient's statement
+W Coding disputes are defended with {{official coding sources}}. || Clinical criteria defend clinical validation denials.
+
+Q Which source best defends a clinical validation denial?
+A Clinical indicators and criteria
+X Coding Clinic advice alone
+X The relative weight of the DRG
+X The time and date of discharge
+W Clinical validation appeals rest on {{clinical indicators}} and criteria. || A coding rule cannot prove a diagnosis was real.
+
+Q What is CDI's best contribution to preventing denials?
+A Consistent, well-supported documentation
+X Avoiding those diagnoses altogether
+X Holding claims until payers approve
+X Querying only after a denial arrives
+W Denials are prevented by {{consistent}}, well-supported documentation. || Avoiding valid diagnoses misrepresents the patient.
+
+Q Under the Two-Midnight Rule, a one-day stay may still be inpatient when:
+A The procedure is on the inpatient-only list
+X The patient asks to stay overnight
+X The hospital has no observation beds
+X The payer is a commercial plan
+W {{Inpatient-only}} procedures are an exception to the two-midnight expectation. || Other short stays need case-by-case documentation.
+
+Q Who must document the expectation of a two-midnight stay?
+A The admitting physician
+X The CDI specialist
+X The coder
+X Case management
+W The {{physician's}} documented expectation supports inpatient status. || Others can prompt, but not document, the judgment.
+
+Q What is the main risk of EHR templates with default 'normal' findings?
+A Recording exams never performed
+X Slower charting for the provider
+X Notes that cannot be read
+X Entries made after discharge
+W Defaults can record care that {{did not happen}}. || Each entry must reflect this encounter.
+
+Q A problem list carries forward 'pneumonia' from two years ago as active. Risk?
+A Outdated conditions coded as current
+X A HIPAA privacy breach
+X A late entry in the record
+X No risk; the list is historical
+W Unreconciled {{problem lists}} carry resolved conditions forward. || The provider must address a condition in the note for it to count.
+
+Q What is 'note bloat'?
+A Overlong notes that bury key information
+X Notes that are missing from the record
+X Handwriting that cannot be read
+X Notes that were never signed
+W {{Note bloat}} from copying and auto-fill hides what changed today. || It makes review slower and less reliable.
+
+Q What should a copy-paste policy require?
+A Attribution and review of copied text
+X Unlimited copying to save time
+X A complete ban on all templates
+X No record of where text came from
+W Copy-paste policies require {{attribution}} and verification of copied content. || The author is responsible for everything in the note.
+
+Q A scribe enters a note. What makes it valid?
+A The provider authenticates it
+X The scribe signs and dates it
+X The CDI specialist approves it
+X Nothing more is needed
+W Scribe and ambient notes must be reviewed and {{authenticated}} by the provider. || The provider remains accountable for the content.
+
+Q An NLP tool misses the word 'no' in 'no pneumonia'. This illustrates:
+A NLP output must be validated
+X That NLP may not be used in CDI
+X A copy-paste documentation error
+X A HIPAA security breach
+W NLP can miss {{negation}} and context, so a person must validate it. || Never code or query from NLP output alone.
+
+Q What is the coder's role when using computer-assisted coding?
+A Accept, edit or reject each one
+X Accept all suggestions
+X Ignore the software
+X Send suggestions to billing
+W The coder {{validates}} every CAC suggestion. || Automatic acceptance is a compliance risk.
+
+Q How should CAC accuracy be monitored?
+A Regular audits of its codes
+X Vendor assurances
+X It needs no monitoring
+X Payer feedback only
+W CAC needs ongoing {{audit}} for over- and under-coding. || The hospital, not the vendor, is liable for claims.
+
+Q An EHR alert says 'Consider documenting sepsis for accurate DRG'. Problems?
+A It is leading and refers to payment
+X It does not give a response deadline
+X It is too short to be useful
+X There is nothing wrong with it
+W Provider prompts must be {{non-leading}} and never mention payment. || Software is held to the query standard.
+
+Q Who is responsible for the compliance of software-generated queries?
+A The organization using the software
+X The software vendor alone
+X The payer that receives the claim
+X No one; software is exempt
+W The {{organization}} is responsible for what its tools ask providers. || Vendor design does not transfer liability.
+
+Q Which case most needs a second-level review?
+A A death with one MCC and a PSI flag
+X A routine two-day stay with consistent notes
+X A normal newborn
+X An outpatient visit
+W Deaths, PSI flags and single MCCs are {{second-level review}} triggers. || Routine consistent cases do not need it.
+
+Q Who typically performs a second-level review?
+A A senior reviewer or physician advisor
+X The reviewer who did the first review
+X The billing clerk for the account
+X The patient's bedside nurse
+W Second-level review is done by a {{more experienced}} or independent reviewer. || The original reviewer cannot be the second check.
+
+Q When does second-level review occur?
+A Before final billing
+X After payment
+X After appeal
+X At admission
+W Second-level review happens {{before the bill}} drops. || After payment, corrections require rebilling.
+
+Q A new CDI specialist's cases are all sent for second-level review. Why?
+A To verify competency during orientation
+X To raise the specialist's productivity
+X As a disciplinary measure
+X It is not an appropriate practice
+W Reviewing {{new staff}} work is a standard quality control. || It ends once competency is shown.
+
+Q Coding an unsupported diagnosis that raises payment can be:
+A A false claim
+X A technical error only
+X Acceptable if documented
+X A HIPAA breach
+W Billing a diagnosis without clinical support can be a {{false claim}}. || Documentation alone is not a defense if the condition was not there.
+
+Q When is a clinical validation query NOT appropriate?
+A When indicators reasonably support the diagnosis
+X When indicators are absent
+X When the diagnosis conflicts with the picture
+X When criteria are clearly unmet
+W Do not challenge a diagnosis that is {{reasonably supported}}. || Validation is not second-guessing sound judgment.
+
+Q May CDI query to remove a valid complication so a PSI does not trigger?
+A No
+X Yes
+X Yes, with quality's approval
+X Yes, if POA is unclear
+W Querying to hide a true event is {{unethical}}. || Clarifying POA status or exclusions for accuracy is legitimate.
+
+Q What does the legal health record consist of?
+A What facility policy defines it to be
+X Every file stored in the EHR
+X Physician notes only
+X The itemized bill and claim
+W The facility {{defines}} its legal health record in policy. || Policy states whether queries are included.
+
+Q Where are hospital medical record requirements found in federal regulation?
+A Medicare Conditions of Participation
+X The Stark Law
+X The OIG Work Plan
+X PEPPER
+W The {{Conditions of Participation}} require accurate, authenticated, timely records. || Hospitals must meet them to bill Medicare.
+
+Q Records must be completed within how long after discharge?
+A 30 days
+X 7 days
+X 60 days
+X 1 year
+W Records are completed within {{30 days}} of discharge. || Delinquent records are a compliance finding.
+
+Q Which body publishes the 'Do Not Use' abbreviation list?
+A The Joint Commission
+X AHIMA
+X CMS
+X OIG
+W {{The Joint Commission}} publishes the 'Do Not Use' list. || It also sets record-of-care accreditation standards.
+
+Q A provider back-dates a note to look contemporaneous. This is:
+A Falsification of the record
+X A late entry
+X An addendum
+X Acceptable
+W Back-dating is {{falsification}}. || A proper late entry carries the current date and time.
+
+Q How is an erroneous entry corrected in an EHR?
+A An amendment that preserves the original
+X Deleting the original entry
+X Overwriting the original entry
+X Printing a corrected page to scan
+W Corrections are {{amendments}} that keep the original visible. || Deleting destroys the audit trail.
+
+Q An addendum is written four months after discharge following a denial. How will auditors likely view it?
+A With little weight
+X As fully valid
+X As a new admission
+X As a late bill
+W Very {{late addenda}} carry little weight with auditors. || Contemporaneous documentation is far stronger.
+
+Q When is the IPPS Final Rule usually published?
+A Around August 1
+X January 1
+X October 1
+X April 1
+W The Final Rule is published around {{August 1}} and takes effect October 1. || The proposed rule comes in spring.
+
+Q ICD-10 code updates take effect on:
+A October 1 and April 1
+X January 1 only
+X July 1 only
+X Every month
+W Code sets update {{October 1 and April 1}}. || The April update was added in 2022.
+
+Q Who in the organization should monitor regulatory changes affecting CDI?
+A A designated person or team
+X Whoever notices
+X Payers
+X No one
+W Monitoring change must be {{assigned}}, with policy and education updated. || Unassigned tasks are missed.
+
+Q A new Coding Clinic contradicts current facility practice. What happens?
+A Practice changes from its effective date
+X It is ignored until policy changes
+X It applies retroactively to all claims
+X Facility policy overrides it
+W Coding Clinic advice applies from its {{effective date}}. || Facility policy cannot contradict official advice.
+
+Q What does a query policy say about queries unanswered at billing?
+A Code what is documented and bill
+X Code the answer that was expected
+X Hold the claim until it is answered
+X Delete the query and bill
+W Unanswered queries lead to coding {{as documented}}. || Assuming an answer would be a false claim.
+
+Q Why must queries be kept even when not part of the legal record?
+A Auditors may request them to check for leading
+X They are never requested by anyone
+X For use in staff performance reviews only
+X For hospital marketing reports
+W Queries are {{retained}} as evidence of a compliant practice. || Missing queries look like something to hide.
+
+Q A query is edited after the provider answered it. Problem?
+A It no longer shows what was asked
+X Nothing; editing improves clarity
+X Nothing; policy requires it
+X The query becomes a verbal query
+W Queries must be kept {{as the provider saw them}}. || Altering one afterward destroys its evidentiary value.
+
+Q A vendor's contract pays it a percentage of CDI-generated revenue. Concern?
+A An incentive toward upcoding
+X A HIPAA privacy problem only
+X A Stark Law problem only
+X There is no concern
+W {{Contingency}} arrangements create pressure toward upcoding. || The hospital remains liable for the claims.
+
+Q A CDI productivity target counts only queries that raise the DRG. Concern?
+A It rewards revenue, not accuracy
+X It is too easy to achieve
+X It is required by CMS
+X There is no concern
+W Metrics that reward only {{DRG increases}} drive non-compliant behavior. || Count all warranted clarifications.
+
+Q What is DRG creep?
+A A drift to higher DRGs without basis
+X The annual recalibration of DRG weights
+X A normal seasonal rise in CMI
+X A backlog of uncoded records
+W {{DRG creep}} is upcoding over time. || It is what PEPPER and auditors look for.
+
+Q What is undercoding, and is it a compliance issue?
+A Reporting less than documented; yes
+X Reporting more than documented; yes
+X Reporting exactly what is documented; no
+X It is never an issue
+W {{Undercoding}} is also inaccurate reporting and distorts data. || Compliance means accuracy in both directions.
+
+Q An internal audit finds systematic overpayment. First step?
+A Report it and begin repayment
+X Wait to see if a RAC finds it
+X Correct future coding only
+X Keep the audit results internal
+W Identified overpayments are {{reported and returned}}. || Fixing only future claims leaves known false claims in place.
+
+Q What should happen when an auditor requests records?
+A Send complete records on time
+X Send only the pages that help
+X Add missing documentation first
+X Wait for a second request
+W Respond {{completely and on time}}. || Missing a deadline can cause an automatic denial.
+
+Q A physician asks CDI to change a query response date to before discharge. Response?
+A Decline; dates must be true
+X Agree
+X Agree if the provider signs
+X Ask coding to do it
+W Record entries carry their {{true date and time}}. || Altering dates is falsification.
+
+Q Which statement about compliant queries and payer type is true?
+A The same standard applies to every payer
+X Rules apply to Medicare only
+X Commercial payers allow leading
+X Medicaid is exempt
+W Query standards apply to {{all payers}}. || One standard also keeps practice consistent.
+
+Q What makes a query 'non-compliant' even if the diagnosis turns out to be correct?
+A It led the provider or lacked indicators
+X It was sent after discharge
+X It was written as an open-ended query
+X It was answered after the deadline
+W Compliance is about {{how the question was asked}}. || A correct answer does not cure a leading query.
+
+Q How should a non-compliant query template be handled?
+A Fix the template for all users and re-educate
+X Leave it; only fix individual queries
+X Hide it from audit
+X Use it for Medicare only
+W A flawed {{template}} is a systemic problem and is corrected at the source. || Otherwise the error repeats.
+
+Q What does 'reckless disregard' mean in practice for a hospital?
+A Ignoring signs that claims are false
+X Making one typing error on a claim
+X Following the official guidelines
+X Appealing a payer's denial
+W Ignoring warning signs such as audit findings is {{reckless disregard}}. || That satisfies 'knowingly' under the False Claims Act.
+
+Q A hospital ignores repeated PEPPER outliers and audit warnings. Risk?
+A False Claims Act exposure
+X None
+X Loss of accreditation only
+X HIPAA fines
+W Ignoring known risk signals can amount to {{reckless disregard}}. || Outliers should trigger documented review.
+
+Q OIG's General Compliance Program Guidance was issued in:
+A November 2023
+X 1998
+X 2005
+X 2010
+W OIG issued its {{General Compliance Program Guidance}} in November 2023. || Hospital-specific guidance dates from 1998 and 2005.
+
+Q A CDI specialist's performance review is based on DRG increases. Best response?
+A Raise it as an ethics conflict
+X Accept it as a normal measure
+X Query more often to meet it
+X Report the providers who disagree
+W Performance measures tied to {{financial outcomes}} conflict with ethical standards. || Use compliance and quality measures instead.
+
+Q Which is a proper use of the OIG Work Plan by CDI leadership?
+A Aligning internal audit priorities
+X Predicting next year's DRG weights
+X Setting physician compensation
+X Deciding which queries to write
+W The Work Plan guides the internal {{audit plan}}. || It shows where federal scrutiny is headed.
+
+Q What must compliance training for CDI staff cover every year?
+A Compliant query practice
+X Revenue targets for the year
+X New vendor products
+X Hospital marketing goals
+W Annual training covers {{compliant querying}} and regulatory change. || Training is one of the seven compliance elements.
+
+Q A provider documents a diagnosis only because CDI asked and admits there is no clinical basis. What applies?
+A It should not be reported; escalate
+X Code it; it is in the record
+X Re-query until support is added
+X Bill now and audit it later
+W A diagnosis without {{clinical basis}} should not be reported, and the case is escalated. || Reporting it could be a false claim.
+
+Q Why should CDI not review its own queries for compliance exclusively?
+A Objectivity needs independence
+X Self-review takes too long
+X HIPAA prohibits self-review
+X It should; no one else is needed
+W Compliance monitoring needs {{independence}}. || Self-review misses one's own habits.
+
+Q A hospital outsources CDI. Who is accountable for the claims?
+A The hospital
+X The vendor only
+X The payer
+X No one
+W The {{hospital}} remains accountable for claims it submits. || Vendors need oversight and audit.
+
+Q Remote CDI staff must protect records by:
+A Secure access and a private work area
+X Using a personal email account
+X Printing records to review at home
+X Sharing one login within the team
+W Remote work needs {{secure access}} and privacy safeguards. || Shared logins defeat audit trails.
+
+Q An audit trail in the EHR records:
+A Who accessed or changed what, and when
+X Payment amounts for each claim
+X Query agreement rates by provider
+X Staff schedules and time off
+W The {{audit trail}} logs access and changes by user and time. || It is how improper access and alterations are found.
+
+Q Which is the best description of compliance in CDI?
+A Accurate documentation and reporting, in both directions
+X Capturing the most revenue that is supported
+X Avoiding audits of every kind
+X Following each payer's preferences
+W CDI compliance means {{accuracy}}, whether it raises or lowers payment. || Maximizing revenue is not a compliance goal.

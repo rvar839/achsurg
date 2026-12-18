@@ -1,0 +1,659 @@
+# Domain 2: Education and Leadership Development
+
+Q What is the primary purpose of a CDI program?
+A An accurate and complete health record
+X Higher reimbursement for each inpatient stay
+X A higher case mix index for the hospital
+X Fewer coding staff and faster billing
+W The purpose of CDI is an {{accurate and complete}} record. || Payment and CMI are results of accuracy, never the stated goal.
+
+Q A CDI program reports to finance. What is the main risk?
+A Being seen as revenue-driven
+X Losing access to records
+X Slower coding
+X Fewer queries
+W Reporting to finance risks CDI being seen as {{revenue-driven}}, which costs physician trust. || Wherever it reports, CDI needs independence to ask compliant questions.
+
+Q Which staffing model usually gives the strongest CDI team?
+A A blend of nursing, coding and physician backgrounds
+X Registered nurses only, for clinical credibility
+X Certified coders only, for guideline accuracy
+X Physicians only, for peer acceptance
+W A {{blended}} team covers both clinical knowledge and coding rules. || Each background alone has a predictable gap.
+
+Q A nurse new to CDI most needs training in:
+A Coding guidelines and DRG logic
+X Vital sign interpretation
+X Medication administration
+X Bedside assessment
+W Clinically trained staff usually need {{coding and guideline}} education. || Coders new to CDI need the opposite: clinical depth.
+
+Q A coder new to CDI most needs training in:
+A Clinical knowledge and pathophysiology
+X ICD-10-CM conventions and guidelines
+X Encoder and grouper navigation
+X Claim edits and billing rules
+W Coding-trained CDI staff usually need {{clinical}} education. || They already know the guidelines.
+
+Q Which organizations offer the two main CDI credentials?
+A AHIMA (CDIP) and ACDIS (CCDS)
+X AMA and AHA
+X CMS and OIG
+X AAPC and NCHS
+W The CDI credentials are AHIMA's {{CDIP}} and ACDIS's CCDS. || AAPC credentials are mainly for coding.
+
+Q A new CDI program with two staff should start by reviewing:
+A A defined, high-priority population
+X Every admission, regardless of payer
+X Surgical cases only, for the higher weights
+X Deaths only, for mortality reporting
+W A new program starts with a {{defined priority}} population and expands as it matures. || Trying to review everything with limited staff dilutes quality.
+
+Q What is the benefit of expanding CDI review from Medicare to all payers?
+A Consistent documentation for every patient
+X Fewer queries sent to providers overall
+X Lower staffing needs in the CDI team
+X Exemption from payer audits
+W All-payer review gives {{consistent}} documentation and better data. || Many non-Medicare payers use APR-DRGs, where all diagnoses matter.
+
+Q Which is a sign of a mature CDI program?
+A Clinical validation of diagnoses
+X Reviewing Medicare only
+X Tracking financial impact only
+X Querying only for MCCs
+W Mature programs add {{clinical validation}}, quality and denial prevention. || CC/MCC capture alone is an early-stage focus.
+
+Q Which is the best way to present CDI to hospital administration?
+A Its effect on quality, compliance and finance
+X The revenue gained from each query
+X The number of queries sent per month
+X The coder overtime it has saved
+W Present CDI's effect on {{quality, compliance and finance}} together. || A revenue-only case invites the wrong incentives.
+
+Q What makes a physician a good choice for physician champion?
+A Respect of peers and good communication
+X The highest admission volume
+X The longest tenure
+X Being on the finance committee
+W A champion needs {{peer respect}} and communication skill. || Seniority or volume alone does not make an effective advocate.
+
+Q Which task belongs to the physician advisor?
+A Resolving disputed or unanswered queries
+X Assigning the final codes and DRG
+X Writing every query sent to physicians
+X Approving CDI staffing and salaries
+W The physician advisor handles {{escalated}} queries and peer education. || Coding stays with coders; querying stays with CDI.
+
+Q A payer denies a diagnosis. Who conducts the peer-to-peer discussion?
+A The physician advisor
+X The CDI specialist
+X The coder
+X The billing clerk
+W Peer-to-peer calls with payers are done by the {{physician advisor}}. || CDI supplies the clinical summary.
+
+Q Who should help the medical staff adopt standard clinical definitions for diagnoses like sepsis?
+A The physician advisor and medical staff
+X The CDI specialist, working alone
+X The coding manager, using guidelines
+X The chief financial officer
+W Clinical definitions are developed {{with physicians}}, led by the physician advisor. || CDI and coding cannot impose clinical criteria on providers.
+
+Q How should sensitive performance feedback reach an individual physician?
+A Privately, physician to physician
+X In a department meeting, by name
+X By email to the whole staff
+X Through the nurse manager
+W Individual feedback is given {{privately}} by a physician peer. || Group settings use blinded data.
+
+Q What does the CDI steering committee approve?
+A Program goals and policies
+X Individual code assignments
+X Each query before it is sent
+X Physician contracts
+W The steering committee sets {{goals}} and approves policies. || It does not manage day-to-day queries or coding.
+
+Q Who should be on the CDI steering committee besides CDI and coding?
+A Quality, compliance, finance and physician leaders
+X The chief financial officer and finance staff only
+X Nursing leadership and unit managers only
+X Representatives of the main outside payers
+W The steering committee is {{cross-functional}}. || A single-department committee cannot remove barriers across departments.
+
+Q How often should CDI policies be reviewed?
+A At least annually
+X Every five years
+X Only after an audit
+X Never, once approved
+W CDI policies are reviewed {{at least annually}} and whenever guidance changes. || Codes, guidelines and the IPPS rule change every October.
+
+Q Which item belongs in a CDI query policy?
+A The time frame for provider responses
+X The hospital's Medicare base rate
+X Each physician's compensation terms
+X The terms of commercial payer contracts
+W Query policy defines formats, {{time frames}}, escalation and retention. || Financial terms have no place in a query policy.
+
+Q A facility's policy says query answers must be authenticated. That means:
+A Signed, dated and timed by its author
+X Typed by the CDI specialist
+X Approved by coding
+X Initialed by a nurse
+W An authenticated entry is {{signed, dated and timed}} by its author. || CDI staff do not document on the provider's behalf.
+
+Q What is the usual order of escalation for an unanswered query?
+A Provider, physician advisor, department chair, CMO
+X CMO, then provider
+X Coding manager, then CFO
+X Nurse manager, then provider
+W Escalation runs provider, {{physician advisor}}, department chair, CMO. || Skipping straight to the CMO breaks the chain.
+
+Q How should an escalation policy be applied?
+A Uniformly to all providers
+X Only to low-volume providers
+X Only for high-dollar cases
+X At the CDI specialist's discretion
+W Escalation is applied {{uniformly}} and is non-punitive in tone. || Selective escalation looks like targeting and undermines trust.
+
+Q A provider disagrees with a query's premise and answers 'no'. What does CDI do?
+A Accept the response
+X Re-query until agreement
+X Escalate immediately
+X Change the working DRG anyway
+W A provider's {{disagreement}} is a valid response. || Escalation is for no response or clinically inconsistent responses.
+
+Q Which data source best shows what providers need to be taught?
+A Query trends by topic and provider
+X Total admissions by month and unit
+X Nurse staffing ratios by unit
+X Patient satisfaction survey results
+W {{Query trends}}, audits, denials and PEPPER drive the needs assessment. || Education chosen by habit misses the real gaps.
+
+Q Denials for malnutrition are rising. What is the best educational response?
+A Targeted education on malnutrition criteria
+X A general lecture on coding conventions
+X Stopping the coding of malnutrition
+X Waiting for the next external audit
+W Denial trends point to {{targeted}} education on that diagnosis. || Avoiding the diagnosis would misrepresent the patients.
+
+Q Which education method reaches the most providers at one time?
+A Grand rounds or a staff meeting
+X One-on-one sessions
+X Chart-side conversations
+X Individual scorecards
+W Group settings such as {{grand rounds}} give broad reach. || They are less effective than one-on-one for changing an individual's habits.
+
+Q Which method suits a provider who cannot attend live sessions?
+A E-learning modules
+X Mandatory noon lectures
+X Hallway reminders only
+X No education
+W {{E-learning}} is flexible, repeatable and trackable. || Matching the method to the learner is part of adult learning.
+
+Q When is the best time to set documentation expectations for new residents?
+A At orientation
+X After their first denial
+X At the end of the year
+X Only if they ask
+W Expectations are set at {{orientation}}, then reinforced. || Early habits are easier to build than to correct.
+
+Q What makes provider education most persuasive?
+A The provider's own cases
+X National statistics only
+X Coding rule citations
+X Financial targets
+W Using the provider's {{own cases}} makes the gap concrete. || Coding rules alone rarely change clinical habits.
+
+Q Physicians respond well to data that:
+A Compare them with peers
+X Rank them publicly by revenue
+X Show hospital profit
+X Come without context
+W Physicians respond to {{peer comparison}} data. || Public ranking by revenue damages trust.
+
+Q How many diagnoses should a single short education session cover?
+A A few
+X As many as possible
+X Every MCC
+X The whole code book
+W Focus each session on a {{few}} diagnoses. || Overloading a brief session reduces retention.
+
+Q How do you know provider education worked?
+A Documentation improves on re-audit
+X Attendance at the session was high
+X The slides were clear and well designed
+X The session started and ended on time
+W Education is judged by {{behavior change}}: better documentation and fewer related queries. || Attendance measures reach, not effect.
+
+Q What should orientation for a new CDI specialist include?
+A A preceptor, competencies and early audits
+X Independent record review from the first day
+X A coding certification before any review
+X Online modules only, with no supervision
+W New CDI staff need a {{preceptor}}, competencies and early audits. || Unsupervised reviews by new staff are a compliance risk.
+
+Q What does inter-rater reliability testing check?
+A Whether reviewers agree on the same record
+X How many queries each reviewer sends
+X How quickly physicians answer queries
+X How fast reviewers complete each record
+W {{Inter-rater reliability}} checks consistency between reviewers. || Low agreement points to a training or policy gap.
+
+Q What is a tip sheet best used for?
+A A reminder at the point of care
+X Replacing formal education
+X Listing DRG payments
+X Recording query responses
+W A tip sheet is a {{point-of-care}} reminder that reinforces teaching. || It supports education; it does not replace it.
+
+Q What must a documentation tip sheet never include?
+A The reimbursement value of each diagnosis
+X Clinical criteria for each diagnosis
+X The specificity each diagnosis needs
+X Examples of clear, complete wording
+W Education materials should not tie diagnoses to {{reimbursement}}. || That turns education into a prompt for payment.
+
+Q What is the first step of a documentation improvement project?
+A Identify the gap with data
+X Deliver education
+X Report results
+X Buy software
+W A project starts by {{identifying the gap}} with data, then measuring a baseline. || Intervening before measuring makes improvement unprovable.
+
+Q In PDSA, what happens in the 'Act' step?
+A Adopt, adapt or abandon the change
+X Collect the baseline data
+X Write the plan and the prediction
+X Run the test on a small scale
+W In {{Act}}, the team adopts, adapts or abandons the change. || Then the cycle repeats.
+
+Q In PDSA, where is the prediction made about what the change will do?
+A Plan
+X Do
+X Study
+X Act
+W The prediction is made in {{Plan}} and checked in Study. || Without a prediction there is nothing to compare results against.
+
+Q A project goal reads 'Improve heart failure documentation.' What is missing?
+A A measurable target and a deadline
+X A project name and a team leader
+X An estimate of the financial return
+X A signature from a physician sponsor
+W Goals should be SMART: specific, {{measurable}}, achievable, relevant, time-bound. || 'Improve' cannot be verified.
+
+Q Which tool shows the possible causes of a problem by category?
+A Fishbone diagram
+X Run chart
+X Pie chart
+X Histogram
+W A {{fishbone}} (cause-and-effect) diagram organizes possible causes. || A run chart shows change over time, not causes.
+
+Q Heart failure is documented without type in 60% of cases. After education it is 25%. What next?
+A Keep monitoring to sustain the gain
+X End all monitoring
+X Stop education permanently
+X Declare the baseline invalid
+W After improvement, {{sustain}} it with ongoing monitoring. || Gains fade without reinforcement.
+
+Q Providers resist a new query workflow. Best first response?
+A Explain why and involve them
+X Mandate it without discussion
+X Abandon the change
+X Report them to compliance
+W Change management starts with the {{why}} and early involvement. || Mandates without explanation produce workarounds.
+
+Q What helps a change become routine?
+A Early wins and ongoing reinforcement
+X A single announcement to all staff
+X Penalties from the first day
+X Keeping the results within the team
+W {{Quick wins}} and reinforcement make change stick. || One announcement rarely changes behavior.
+
+Q A provider's note is unreadable. Which documentation criterion fails?
+A Legible
+X Precise
+X Reliable
+X Timely
+W Unreadable documentation fails the {{legible}} criterion. || Illegibility is itself a reason to query.
+
+Q A discharge summary is dictated six weeks after discharge. Which criterion fails?
+A Timely
+X Legible
+X Clear
+X Precise
+W Documentation long after the event fails the {{timely}} criterion. || Records should be completed within 30 days of discharge.
+
+Q An abnormal test result is in the record with no provider comment. Which criterion fails?
+A Complete
+X Legible
+X Timely
+X Consistent
+W Unaddressed findings make documentation not {{complete}}. || Complete means every concern is addressed.
+
+Q A note says 'patient unstable' with no detail on what or why. Which criterion fails?
+A Clear
+X Legible
+X Timely
+X Consistent
+W Vague, ambiguous wording fails the {{clear}} criterion. || The reader cannot tell what condition is meant.
+
+Q How many criteria define high-quality clinical documentation?
+A Seven
+X Three
+X Five
+X Ten
+W There are {{seven}}: legible, reliable, precise, complete, consistent, clear, timely. || Scenario questions ask which one a note fails.
+
+Q Why does documentation matter for Value-Based Purchasing?
+A Its measures rely on coded, risk-adjusted data
+X It pays hospitals for each query answered
+X It ignores secondary diagnoses entirely
+X It applies to physician offices only
+W {{Value-Based Purchasing}} adjusts payment using measures that depend on coded data. || Missing comorbidities weaken risk adjustment.
+
+Q The HAC Reduction Program penalizes:
+A The worst-performing quartile of hospitals
+X Every hospital that reports a single HAC
+X Teaching hospitals only
+X The physicians who documented the HAC
+W The HAC Reduction Program cuts payment for the {{worst quartile}}. || It is separate from the rule that removes a HAC's CC/MCC status.
+
+Q What does CDI do on a case flagged for a Patient Safety Indicator?
+A Check POA status and documented exclusions for accuracy
+X Remove the complication code from the claim
+X Change the principal diagnosis
+X Hold the claim until the flag clears
+W For PSI cases CDI verifies {{POA status}} and exclusions. || Hiding a true event is unethical.
+
+Q PSI 90 is best described as:
+A A composite of several patient safety indicators
+X A single hospital-acquired infection measure
+X A 30-day readmission rate
+X A CDI query performance metric
+W {{PSI 90}} is a composite safety measure calculated from coded data. || It feeds Medicare payment programs.
+
+Q How does CDI affect a hospital's observed-to-expected mortality ratio?
+A By capturing severity that raises expected deaths
+X By lowering the number of observed deaths
+X By removing deaths from the reported data
+X It cannot affect the ratio at all
+W CDI changes the {{expected}} side of the ratio only. || Observed deaths are facts and cannot be changed by documentation.
+
+Q Why does accurate coded data matter to public health?
+A It feeds disease surveillance and mortality statistics
+X It replaces laboratory reporting to the state
+X It sets local hospital licensing fees
+X It is not used outside billing
+W Coded data support {{disease surveillance}}, registries and mortality statistics. || Inaccurate codes distort all of them.
+
+Q Researchers identify a study cohort from hospital data mainly by:
+A Diagnosis and procedure codes
+X Room numbers
+X Payer names
+X Query counts
+W Research cohorts are found through {{coded data}}. || Miscoded or missing diagnoses bias the study.
+
+Q What does CDI share with case management early in the stay?
+A The working DRG and its GMLOS
+X The final bill
+X Physician scorecards
+X Query agreement rates
+W CDI shares the {{working DRG}} and expected length of stay. || Case management uses it for discharge planning.
+
+Q Case management tells CDI that inpatient status looks weak. What does this signal?
+A A medical necessity documentation gap
+X A coding sequencing error
+X A present on admission problem
+X A need for a query audit
+W Level-of-care concerns point to {{medical necessity}} documentation. || The record must show why inpatient care was needed.
+
+Q What must documentation show to support medical necessity?
+A Why the service and setting were needed
+X The relative weight of the expected DRG
+X The attending physician's specialty
+X The patient's insurance coverage
+W Medical necessity needs the {{clinical reasons}} for the service and setting. || A correct code alone does not prove necessity.
+
+Q Outpatient CDI reviews often happen:
+A Before the visit, to flag open conditions
+X Only after a claim has been denied
+X Only at the end of the calendar year
+X Only when the provider requests one
+W Outpatient CDI often uses {{pre-visit}} review. || The provider must still assess and document the condition at the visit.
+
+Q In risk-adjusted outpatient care, how often must a chronic condition be documented?
+A Every calendar year
+X Once in a lifetime
+X Every five years
+X Only at diagnosis
+W HCC conditions must be captured {{every year}}. || Risk scores reset each January.
+
+Q What does MEAT stand for in HCC documentation?
+A Monitored, Evaluated, Assessed, Treated
+X Measured, Entered, Audited, Tracked
+X Medical, Emergency, Acute, Transfer
+X Managed, Excluded, Added, Tested
+W {{MEAT}} shows a condition was actively addressed at the visit. || A diagnosis in a list with no assessment is weak support.
+
+Q CDI and coding disagree often. Best structural fix?
+A Regular joint meetings and shared education
+X Separate training sessions for each team
+X Letting CDI overrule the coders
+X Stopping DRG reconciliation
+W {{Joint}} meetings and shared references align CDI and coding. || Neither side overrules the other by rank.
+
+Q Who owns final code assignment?
+A The coder
+X The CDI specialist
+X The physician advisor
+X Case management
+W The {{coder}} owns the final codes and final DRG. || CDI influences documentation, not the code set.
+
+Q What can nursing and dietitian documentation provide to CDI?
+A Clinical indicators
+X Codable diagnoses
+X Final DRGs
+X Query responses
+W Other clinicians' notes supply {{clinical indicators}}. || Diagnoses still have to come from the provider.
+
+Q What does CDI give the denials team?
+A Clinical support for appeals
+X New diagnoses to add
+X Altered records
+X Payer contracts
+W CDI supplies {{clinical support}} for appeal letters. || It never alters the record to win an appeal.
+
+Q What should CDI ask of IT when note templates are built?
+A Fields for specificity that do not lead
+X Diagnoses that fill in automatically
+X Prompts that suggest the best-paying term
+X Default CC and MCC selections
+W Templates should capture {{specificity}} without leading the provider. || Auto-populated diagnoses create unsupported documentation.
+
+Q Why is the federal fiscal year important to CDI education?
+A New codes and weights start October 1
+X Hospital budgets close each October
+X Audits pause at the start of October
+X Physician contracts renew in October
+W Annual updates take effect {{October 1}}, so education is refreshed each fall. || Additional code updates can come April 1.
+
+Q Which publication announces each year's MS-DRG changes?
+A The IPPS Final Rule
+X The OIG Work Plan
+X PEPPER
+X CPT Assistant
+W MS-DRG changes are published in the {{IPPS Final Rule}}. || The OIG Work Plan lists audit topics.
+
+Q What is the best response to a physician who says queries waste time?
+A Show that specificity cuts future queries
+X Stop sending queries to that physician
+X Escalate the complaint immediately
+X Offer a payment for each response
+W Good documentation up front means {{fewer queries}} later. || Paying for responses would be an improper incentive.
+
+Q Should query response be linked to physician financial incentives?
+A No
+X Yes, per agreed query
+X Yes, per MCC
+X Yes, if disclosed
+W Incentives tied to query {{outcomes}} are not appropriate. || They create pressure toward particular answers.
+
+Q Which is an appropriate goal for a CDI program's annual plan?
+A Raise query response rate to 90%
+X Increase MCC capture by any means
+X Guarantee a CMI of 1.8
+X Cut physician query access
+W Good goals target {{process and quality}} measures. || Guaranteed financial outcomes invite non-compliant behavior.
+
+Q A new service line opens. What should CDI leadership do?
+A Assess its documentation needs and plan education
+X Leave it unreviewed for the first year
+X Assign it to the coding team only
+X Wait for the first denials to arrive
+W New services need a {{needs assessment}} and education plan. || Waiting for denials is reactive.
+
+Q Who should receive the same coding updates as coders?
+A CDI staff
+X No one else
+X Only physicians
+X Only finance
+W CDI and coding should get the {{same updates}} and train together. || Different information leads to DRG mismatches.
+
+Q Which is the best description of CDI's role between providers and coders?
+A A bridge between clinical and coding language
+X A replacement for the coding team
+X An auditor of physician performance
+X A function of the billing office
+W CDI {{bridges}} clinical language and classification language. || It does not replace either group.
+
+Q A physician asks, 'Why does it matter if I write CHF or acute systolic heart failure?' Best answer?
+A The specific term shows the patient's true severity
+X The specific term pays the hospital more
+X Coders find the specific term easier
+X The medical staff bylaws require it
+W Specific documentation reflects true {{severity}} of illness. || Leading with payment is the wrong message.
+
+Q What is the best format for hospitalists with ten minutes available?
+A A brief case-based huddle
+X A two-hour seminar
+X A 40-page manual
+X A test with no teaching
+W Short, {{case-based}} sessions fit adult learners and busy schedules. || Length is not the same as effectiveness.
+
+Q Before teaching surgeons, CDI should tailor content to:
+A Their specialty's common documentation gaps
+X The medical DRGs with the highest volume
+X Outpatient coding and billing rules
+X Nursing documentation workflows
+W Education should be {{specialty-specific}}. || Generic content loses the audience.
+
+Q What is the role of an executive sponsor?
+A Visible leadership support and barrier removal
+X Writing queries for complex cases
+X Coding records during staff shortages
+X Auditing physician documentation
+W The executive sponsor provides {{leadership support}} and resources. || Without it, programs stall when they meet resistance.
+
+Q Which statement about CDI staff continuing education is true?
+A It is required to maintain credentials and competence
+X It is optional once a credential is earned
+X It applies to coders but not CDI staff
+X It can be replaced by high productivity
+W {{Continuing education}} maintains credentials and keeps staff current. || Guidelines change every year.
+
+Q A CDI specialist's reviews often miss query opportunities. Best response?
+A Focused education and follow-up audit
+X Immediate termination
+X Ignore it
+X Raise their productivity target
+W Performance gaps are addressed with {{education}} and re-audit. || Raising volume targets would make accuracy worse.
+
+Q What should a CDI program communicate to the medical staff regularly?
+A Trends, successes and upcoming changes
+X Individual revenue totals
+X Nothing unless there is a problem
+X Payer contract rates
+W Regular {{communication}} of trends and wins keeps physicians engaged. || Silence makes CDI visible only when it asks for something.
+
+Q Which topic belongs in annual CDI staff training?
+A Compliant query practice
+X Hospital marketing
+X Supply chain
+X Parking policy
+W {{Compliant query practice}} is core annual training. || It is also what auditors look for.
+
+Q Why include compliance on the steering committee?
+A To review policies and audit results
+X To write queries for difficult cases
+X To assign DRGs when teams disagree
+X To schedule CDI and coding staff
+W Compliance provides {{oversight}} of policies and audits. || It does not perform CDI work.
+
+Q A physician champion is most effective when given:
+A Data on provider and service-line trends
+X Authority to change code assignments
+X A monthly quota of queries to issue
+X Control of the coders' schedules
+W The champion needs {{data}} to guide peer conversations. || Codes and schedules are outside the role.
+
+Q What does a physician scorecard usually show?
+A Response and agreement rates
+X Salary and productivity bonuses
+X Malpractice claims history
+X Patient satisfaction comments
+W Scorecards show {{query response}} behavior and documentation trends. || They are tools for education, not discipline.
+
+Q When CDI rounds with the care team, the main benefit is:
+A Real-time clarification and teaching
+X Faster billing
+X Fewer nurses needed
+X No need for written queries ever
+W Rounding allows {{real-time}} clarification and education. || Verbal clarifications still have to be documented.
+
+Q What is the downstream effect of vague documentation on the next clinician?
+A Poorer continuity of care
+X Faster handoffs between shifts
+X A lower documentation workload
+X No effect beyond the bill
+W The record's first purpose is {{continuity of care}}. || Coding and payment are secondary uses.
+
+Q What does the Readmissions Reduction Program measure?
+A Excess 30-day readmissions
+X All readmissions within a year
+X Emergency visits
+X Length of stay
+W HRRP measures {{30-day}} readmissions against a risk-adjusted expectation. || Risk adjustment depends on documented comorbidities.
+
+Q Which hospitals post quality data that the public can compare?
+A Those in CMS public reporting
+X None; quality data are confidential
+X Private hospitals only
+X Rural hospitals only
+W CMS {{public reporting}} lets patients compare hospitals. || The comparisons rest on coded, risk-adjusted data.
+
+Q Why does documentation affect physician profiles?
+A Outcomes are severity-adjusted from them
+X It determines their state licensure
+X It sets their on-call schedule
+X It has no effect on their profiles
+W Physician profiles use {{severity-adjusted}} data. || Under-documented severity makes outcomes look worse than they were.
+
+Q Which is the best reason to give providers for answering queries promptly?
+A The record is accurate during care
+X Bills are sent to payers sooner
+X CDI staff meet their query quotas
+X Reminder notices are avoided
+W Prompt answers keep the record {{accurate}} during the stay. || Billing speed is not the message.
+
+Q A CDI manager wants to justify more staff. Which data help most?
+A Review rate and unreviewed-case findings
+X The query agreement rate alone
+X The number of physicians on staff
+X The hospital's total revenue
+W A low {{review rate}} with opportunities in unreviewed cases supports staffing. || Agreement rate says nothing about coverage.
+
+Q Which statement about CDI in the emergency department is true?
+A It supports medical necessity documentation
+X It assigns the inpatient MS-DRG
+X It replaces nurse triage
+X It is not permitted in that setting
+W ED CDI supports {{medical necessity}} and accurate capture of presenting conditions. || These also support POA status later.
