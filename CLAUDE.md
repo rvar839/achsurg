@@ -21,6 +21,9 @@ Do not create empty or filler commits to pad the graph.
   It cannot be built in a Linux session; the `iOS` GitHub Action builds and tests it.
 - Content lives in `tools/questions.py` and `tools/cards.py`. After editing, run
   `python3 tools/build_content.py` to regenerate the JSON for both apps.
+- The web app gives each user a focus exam (`USERS` and `EXAMS` in `web/app.js`): ABSITE or CDIP.
+  CDIP content lives in `tools/cdip_questions.py` and `tools/cdip_cards.py` and is built for the web app only.
+  Focus exams, exam domains and the rate-of-improvement analytics are not in the iPhone app yet.
 - Scoring, scheduling and analytics exist twice and must stay in step:
   `web/core.js` and `Absite/Core/*.swift`.
 - Never put a plain-text passcode in the repo. Users are stored as SHA-256 of `absite.v1:` + passcode.

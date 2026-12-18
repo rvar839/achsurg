@@ -61,7 +61,7 @@
   // ---- Progress helpers --------------------------------------------------
 
   function emptyProgress() {
-    return { attempts: [], cards: {}, missed: [], days: [] };
+    return { attempts: [], cards: {}, missed: [], days: [], history: [] };
   }
 
   function dayKey(ms) {
@@ -70,6 +70,20 @@
     return d.getFullYear() + '-' + (m < 10 ? '0' : '') + m + '-' + (day < 10 ? '0' : '') + day;
   }
 
+  // Whole-day number for a 'YYYY-MM-DD' key, and back to a short label like 'Jan 5'.
+  function dayNum(key) {
+    var p = String(key).split('-');
+    return Math.round(Date.UTC(+p[0], +p[1] - 1, +p[2]) / DAY);
+  }
+  var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  function dayLabel(num) {
+    var d = new Date(num * DAY);
+    return MONTHS[d.getUTCMonth()] + ' ' + d.getUTCDate();
+  }
+
+  // The exam domain an item is filed under: a CDIP domain, or the ABSITE SCORE category.
+  function domainOf(item) { return item.domain || item.score || item.topic; }
+
   function lastResults(progress) {
     var out = {};
     progress.attempts.forEach(function (a) { out[a.id] = a.correct; });
@@ -77,8 +91,8 @@
   }
 
   function missedCard(q) {
-    return { id: 'missed-' + q.id, topic: q.topic, text: q.card.text, extra: q.card.extra,
-             points: q.card.points, fromMissed: true };
+    return { id: 'missed-' + q.id, topic: q.topic, score: q.score, domain: q.domain,
+             text: q.card.text, extra: q.card.extra, points: q.card.points, fromMissed: true };
   }
 
   // One fact per card: a sentence with several blanks becomes several cards,
@@ -161,12 +175,18 @@
   function pct(v) { return Math.round(v * 100) + '%'; }
 
   function summarize(progress, content, now) {
-    var stats = {};
-    function stat(topic) {
-      if (!stats[topic]) {
-        stats[topic] = { topic: topic, qTotal: 0, qSeen: 0, qCredit: 0, cTotal: 0, cSeen: 0, cCredit: 0, misses: 0 };
+    var goal = content.goal || GOAL;
+    var stats = {}, domainStats = {};
+    function entry(map, key) {
+      if (!map[key]) {
+        map[key] = { topic: key, qTotal: 0, qSeen: 0, qCredit: 0, cTotal: 0, cSeen: 0, cCredit: 0, misses: 0 };
       }
-      return stats[topic];
+      return map[key];
+    }
+    // Every item counts toward its topic and toward its exam domain.
+    function add(item, field, value) {
+      entry(stats, item.topic)[field] += value;
+      entry(domainStats, domainOf(item))[field] += value;
     }
     var last = lastResults(progress);
     var missCounts = {};
@@ -178,24 +198,22 @@
 
     content.questions.forEach(function (q) {
       byId[q.id] = q;
-      var t = stat(q.topic);
-      t.qTotal += 1;
+      add(q, 'qTotal', 1);
       if (last[q.id] !== undefined) {
-        t.qSeen += 1; s.questionsSeen += 1;
-        if (last[q.id]) { t.qCredit += 1; qCredit += 1; }
+        add(q, 'qSeen', 1); s.questionsSeen += 1;
+        if (last[q.id]) { add(q, 'qCredit', 1); qCredit += 1; }
       }
-      t.misses += missCounts[q.id] || 0;
+      add(q, 'misses', missCounts[q.id] || 0);
     });
 
     var all = deck(content, progress);
     all.forEach(function (card) {
-      var t = stat(card.topic);
-      t.cTotal += 1;
+      add(card, 'cTotal', 1);
       var state = progress.cards[card.id];
       if (state) {
-        t.cSeen += 1; s.cardsSeen += 1;
+        add(card, 'cSeen', 1); s.cardsSeen += 1;
         var credit = cardCredit(state);
-        t.cCredit += credit; cCredit += credit;
+        add(card, 'cCredit', credit); cCredit += credit;
         if (state.due <= now) s.cardsDue += 1;
       }
     });
@@ -218,7 +236,35 @@
       return a.topic < b.topic ? -1 : 1;
     });
     s.weak = s.topics.filter(function (t) { return t.started && t.score < 0.5; });
-    s.strong = s.topics.filter(function (t) { return t.score >= GOAL; });
+    s.strong = s.topics.filter(function (t) { return t.score >= goal; });
+    s.goal = goal;
+
+    // Domains: in exam order with weights when the exam defines them, otherwise weakest first.
+    var totalItems = s.questionsTotal + s.cardsTotal;
+    var domains = Object.keys(domainStats).map(function (k) {
+      var d = domainStats[k];
+      d.name = k;
+      d.started = d.qSeen + d.cSeen > 0;
+      d.score = blend(d.qCredit, d.qTotal, d.cCredit, d.cTotal);
+      d.share = totalItems ? (d.qTotal + d.cTotal) / totalItems : 0;
+      return d;
+    });
+    if (content.domains) {
+      var order = content.domains.map(function (d) { return d.name; });
+      domains.forEach(function (d) {
+        var i = order.indexOf(d.name);
+        d.order = i < 0 ? order.length : i;
+        d.weight = i < 0 ? null : content.domains[i].weight;
+      });
+      domains.sort(function (a, b) { return a.order - b.order; });
+    } else {
+      domains.sort(function (a, b) {
+        if (a.started !== b.started) return a.started ? -1 : 1;
+        if (a.score !== b.score) return a.score - b.score;
+        return a.name < b.name ? -1 : 1;
+      });
+    }
+    s.domains = domains;
     s.streak = streak(progress.days, now);
 
     s.missed = Object.keys(missCounts).filter(function (id) { return byId[id]; }).map(function (id) {
@@ -230,12 +276,12 @@
       return a.id < b.id ? -1 : 1;
     });
 
-    s.nextStep = nextStep(s);
-    s.insights = insights(s, progress);
+    s.nextStep = nextStep(s, goal);
+    s.insights = insights(s, progress, goal);
     return s;
   }
 
-  function nextStep(s) {
+  function nextStep(s, goal) {
     if (s.cardsDue > 0) {
       return s.cardsDue + (s.cardsDue === 1 ? ' flashcard is' : ' flashcards are') + ' due. Review them first.';
     }
@@ -246,14 +292,14 @@
     if (s.cardsSeen < s.cardsTotal) {
       return (s.cardsTotal - s.cardsSeen) + ' flashcards not yet started. Learn a new batch.';
     }
-    return s.score >= GOAL ? 'At goal. Keep up the daily reviews.' : 'Keep reviewing due cards to lift the score.';
+    return s.score >= goal ? 'At goal. Keep up the daily reviews.' : 'Keep reviewing due cards to lift the score.';
   }
 
-  function insights(s, progress) {
+  function insights(s, progress, goal) {
     var out = [];
-    var gap = GOAL - s.score;
-    out.push(gap > 0 ? pct(gap) + ' to go to reach the ' + pct(GOAL) + ' goal.'
-                     : 'You are at or above the ' + pct(GOAL) + ' goal.');
+    var gap = goal - s.score;
+    out.push(gap > 0 ? pct(gap) + ' to go to reach the ' + pct(goal) + ' goal.'
+                     : 'You are at or above the ' + pct(goal) + ' goal.');
 
     if (s.questionsSeen >= 5 && s.cardsSeen >= 5) {
       if (s.questionScore > s.cardScore + 0.15) {
@@ -279,6 +325,89 @@
     if (untouched > 0 && s.hasData) out.push(untouched + ' of ' + s.topics.length + ' topics not started yet.');
     if (s.streak >= 2) out.push(s.streak + '-day study streak.');
     return out;
+  }
+
+  // ---- Rate of improvement -----------------------------------------------
+
+  // Run one study action and log it in today's history entry:
+  // b = score when the day started, s = score now, n = items done today.
+  function track(progress, content, now, apply) {
+    var key = dayKey(now);
+    var history = progress.history || (progress.history = []);
+    var today = history.length && history[history.length - 1].d === key ? history[history.length - 1] : null;
+    if (!today) {
+      today = { d: key, b: round4(summarize(progress, content, now).score), s: 0, n: 0 };
+      history.push(today);
+    }
+    apply();
+    today.n += 1;
+    today.s = round4(summarize(progress, content, now).score);
+  }
+
+  function round4(v) { return Math.round(v * 10000) / 10000; }
+
+  // How fast the overall score is rising, and how fast it needs to rise.
+  // Rates are in score (0 to 1) per week. `s` is the result of summarize().
+  function trend(progress, s, content, now) {
+    var goal = content.goal || GOAL;
+    var today = dayNum(dayKey(now));
+    var history = (progress.history || []).map(function (h) {
+      return { day: dayNum(h.d), b: h.b || 0, s: h.s || 0, n: h.n || 0 };
+    }).sort(function (a, b) { return a.day - b.day; });
+    var days = (progress.days || []).map(dayNum).sort(function (a, b) { return a - b; });
+    var first = days.length ? days[0] : history.length ? history[0].day : null;
+    if (history.length && first !== null) first = Math.min(first, history[0].day);
+
+    var t = { goal: goal, started: first !== null, today: today, series: [], rate: null, span: 0 };
+
+    // Score over time: zero the day before the first study day, then each day's closing score.
+    if (first !== null) {
+      t.series.push({ day: first - 1, s: 0 });
+      history.forEach(function (h) {
+        var last = t.series[t.series.length - 1];
+        if (last.day < h.day - 1) t.series.push({ day: h.day - 1, s: h.b });
+        t.series.push({ day: h.day, s: h.s });
+      });
+      var end = t.series[t.series.length - 1];
+      if (end.day === today) end.s = s.score; else t.series.push({ day: today, s: s.score });
+
+      // Measured over the last 7 days, or since the start when there is less history.
+      var ref = t.series[0];
+      t.series.forEach(function (p) { if (p.day <= today - 7) ref = p; });
+      t.span = today - ref.day;
+      if (t.span >= 2) t.rate = (s.score - ref.s) / t.span * 7;
+    }
+
+    // Target: reach the goal by the exam date, or by a default 8-week plan when none is set.
+    var examDay = progress.examDate ? dayNum(progress.examDate) : null;
+    t.examPassed = examDay !== null && examDay <= today;
+    if (t.examPassed) examDay = null;
+    t.hasExamDate = examDay !== null;
+    t.targetDay = t.hasExamDate ? examDay : Math.max((first !== null ? first : today) + 56, today + 14);
+    t.daysLeft = t.targetDay - today;
+    t.gap = Math.max(0, goal - s.score);
+    t.targetRate = t.gap / t.daysLeft * 7;
+    t.status = t.gap === 0 ? 'atgoal' : t.rate === null ? 'new' : t.rate >= t.targetRate ? 'ahead' : 'behind';
+    t.projectedDay = t.gap > 0 && t.rate > 0 ? today + Math.ceil(t.gap / (t.rate / 7)) : null;
+
+    // Effort over the last 7 days.
+    var week = history.filter(function (h) { return h.day > today - 7 && h.n > 0; });
+    t.studyDays7 = week.length;
+    t.items7 = week.reduce(function (sum, h) { return sum + h.n; }, 0);
+    t.gain7 = week.reduce(function (sum, h) { return sum + ((h.day === today ? s.score : h.s) - h.b); }, 0);
+    t.itemsPerStudyDay = t.studyDays7 ? t.items7 / t.studyDays7 : 0;
+    t.gainPer100 = t.items7 >= 10 ? t.gain7 / t.items7 * 100 : null;
+    var todayEntry = history.filter(function (h) { return h.day === today; })[0];
+    t.todayGain = todayEntry ? s.score - todayEntry.b : 0;
+    t.todayItems = todayEntry ? todayEntry.n : 0;
+
+    // The domain with the most unearned credit: studying it moves the overall score most.
+    t.lever = null;
+    (s.domains || []).forEach(function (d) {
+      var room = (1 - d.score) * d.share;
+      if (!t.lever || room > t.lever.room) t.lever = { name: d.name, room: room, score: d.score };
+    });
+    return t;
   }
 
   // ---- SHA-256 (for the passcode check; works without HTTPS) -------------
@@ -331,7 +460,8 @@
     review: review, preview: preview, formatInterval: formatInterval, cardCredit: cardCredit, segments: segments, plain: plain,
     emptyProgress: emptyProgress, lastResults: lastResults, deck: deck,
     recordAnswer: recordAnswer, recordReview: recordReview, streak: streak,
-    summarize: summarize, pct: pct, sha256: sha256
+    summarize: summarize, track: track, trend: trend, domainOf: domainOf,
+    dayKey: dayKey, dayNum: dayNum, dayLabel: dayLabel, pct: pct, sha256: sha256
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = Core;
   else root.Core = Core;

@@ -1,0 +1,1143 @@
+[
+ {
+  "id": "cq001",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "An inpatient is treated with IV antibiotics for shortness of breath and fever. The discharge summary's final diagnosis reads 'probable pneumonia'. How is this reported?",
+  "choices": [
+   "Code pneumonia as if it were established",
+   "Do not report the encounter diagnosis until cultures return",
+   "Code only the symptoms, because the diagnosis is uncertain",
+   "Query is mandatory before any code is assigned"
+  ],
+  "answer": 0,
+  "explanation": "For inpatient admissions to short-term, acute, long-term care and psychiatric hospitals, a diagnosis documented at discharge as probable, suspected, likely or still to be ruled out is coded as if it existed. The outpatient rule is the opposite: code the signs and symptoms.",
+  "card": {
+   "text": "Inpatient: a diagnosis documented at discharge as 'probable' or 'suspected' is coded {{as if established}}.",
+   "extra": "Outpatient: uncertain diagnoses are not coded; report the signs and symptoms. A few conditions (HIV, COVID-19, Zika, novel influenza) are coded only when confirmed.",
+   "points": [
+    "Outpatient: uncertain diagnoses are not coded; report the signs and symptoms.",
+    "A few conditions (HIV, COVID-19, Zika, novel influenza) are coded only when confirmed."
+   ]
+  }
+ },
+ {
+  "id": "cq002",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "A patient has hypertension, stage 3 chronic kidney disease and chronic diastolic heart failure. The provider documents all three but never links them. What is correct?",
+  "choices": [
+   "Assign the hypertensive heart and chronic kidney disease combination code, plus codes for the heart failure type and CKD stage",
+   "Assign essential hypertension, heart failure and CKD as three unrelated codes",
+   "Query the provider to document the relationship before coding",
+   "Report only heart failure because it carries the highest severity"
+  ],
+  "answer": 0,
+  "explanation": "ICD-10-CM presumes a causal relationship between hypertension and heart involvement and between hypertension and CKD because they are linked by the term 'with' in the Alphabetic Index. The combination category I13 is used, with additional codes for the type of heart failure and the CKD stage, unless the provider states the conditions are unrelated.",
+  "card": {
+   "text": "Hypertension with heart failure and CKD goes to combination category {{I13}}; the relationship is {{presumed}} unless the provider says otherwise.",
+   "extra": "I11 is hypertensive heart disease. I12 is hypertensive CKD. Add codes for the heart failure type and CKD stage.",
+   "points": [
+    "I11 is hypertensive heart disease.",
+    "I12 is hypertensive CKD.",
+    "Add codes for the heart failure type and CKD stage."
+   ]
+  }
+ },
+ {
+  "id": "cq003",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "The physician documents 'sacral pressure ulcer'. The wound care nurse documents that it is stage 3. Which statement is correct?",
+  "choices": [
+   "The stage may be coded from the nurse's documentation because the provider documented the diagnosis",
+   "The ulcer must be reported as unstageable",
+   "Neither the ulcer nor the stage can be coded",
+   "The stage cannot be coded unless the physician repeats it"
+  ],
+  "answer": 0,
+  "explanation": "Code assignment for pressure ulcer stage may come from clinicians who are not the patient's provider, such as nurses, as long as the provider has documented the associated diagnosis. The same rule covers BMI, coma scale, NIHSS and social determinants of health.",
+  "card": {
+   "text": "Pressure ulcer {{stage}} and {{BMI}} may be coded from non-provider clinicians, but the diagnosis itself must come from the provider.",
+   "extra": "Also applies to coma scale, NIHSS, depth of non-pressure ulcers and social determinants of health. If the two conflict, query the provider.",
+   "points": [
+    "Also applies to coma scale, NIHSS, depth of non-pressure ulcers and social determinants of health.",
+    "If the two conflict, query the provider."
+   ]
+  }
+ },
+ {
+  "id": "cq004",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "A urinary catheter is placed on admission. On hospital day 5 the provider documents a catheter-associated urinary tract infection. Which present on admission (POA) indicator applies, and what is the MS-DRG effect?",
+  "choices": [
+   "N; as a hospital-acquired condition it does not count as a CC/MCC for payment",
+   "U; it counts as an MCC",
+   "Y; it counts as a CC",
+   "W; it counts as a CC"
+  ],
+  "answer": 0,
+  "explanation": "The infection developed after admission, so the indicator is N. Catheter-associated UTI is on the CMS hospital-acquired condition list, and a HAC reported with N or U is not treated as a CC or MCC when the MS-DRG is paid.",
+  "card": {
+   "text": "A hospital-acquired condition reported with POA indicator {{N}} or U does not count as a CC/MCC for MS-DRG payment.",
+   "extra": "POA indicators: Y present, N not present, U documentation insufficient, W clinically undetermined.",
+   "points": [
+    "POA indicators: Y present, N not present, U documentation insufficient, W clinically undetermined."
+   ]
+  }
+ },
+ {
+  "id": "cq005",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "A patient is admitted with both acute decompensated heart failure and pneumonia. Both are present on admission, both are treated with equal intensity, and no guideline gives sequencing direction. Which is the principal diagnosis?",
+  "choices": [
+   "Either condition may be sequenced first",
+   "The one with the longer treatment course",
+   "A query is always required",
+   "Whichever was documented first in the H&P"
+  ],
+  "answer": 0,
+  "explanation": "When two or more diagnoses equally meet the definition of principal diagnosis, and the circumstances of admission, therapy, Tabular List and Alphabetic Index do not indicate otherwise, any one of them may be sequenced first.",
+  "card": {
+   "text": "When two diagnoses equally meet the definition of principal diagnosis, {{either}} may be sequenced first.",
+   "extra": "Unless the circumstances of admission, the therapy provided, or the Tabular List or Index direct otherwise.",
+   "points": [
+    "Unless the circumstances of admission, the therapy provided, or the Tabular List or Index direct otherwise."
+   ]
+  }
+ },
+ {
+  "id": "cq006",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "A lab report shows a sodium of 126 mEq/L and the patient receives fluid restriction. No provider has documented a related diagnosis. What should happen?",
+  "choices": [
+   "The nurse's note of 'low sodium' is used to assign the code",
+   "Nothing; lab values are never relevant to coding",
+   "The coder assigns hyponatremia from the lab value",
+   "Query the provider about the clinical significance of the finding"
+  ],
+  "answer": 3,
+  "explanation": "Abnormal laboratory, radiology and pathology findings are not coded unless the provider indicates their clinical significance. When the finding was evaluated or treated and no diagnosis is documented, a query is appropriate.",
+  "card": {
+   "text": "Abnormal lab or imaging findings are not coded unless the {{provider}} documents their clinical significance.",
+   "extra": "A finding that was worked up or treated without a documented diagnosis is a classic query opportunity.",
+   "points": [
+    "A finding that was worked up or treated without a documented diagnosis is a classic query opportunity."
+   ]
+  }
+ },
+ {
+  "id": "cq007",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "An MS-DRG has a relative weight of 1.50. The hospital's base rate is $6,000. Ignoring adjustments and outliers, what is the payment?",
+  "choices": [
+   "$7,500",
+   "$4,000",
+   "$6,000",
+   "$9,000"
+  ],
+  "answer": 3,
+  "explanation": "MS-DRG payment is the relative weight multiplied by the hospital's base rate: 1.50 x $6,000 = $9,000.",
+  "card": {
+   "text": "MS-DRG payment = {{relative weight}} x the hospital's {{base rate}}.",
+   "extra": "The base rate is hospital specific (wage index, teaching and disproportionate share adjustments).",
+   "points": [
+    "The base rate is hospital specific (wage index, teaching and disproportionate share adjustments)."
+   ]
+  }
+ },
+ {
+  "id": "cq008",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "A surgeon removes the entire right upper lobe of the lung. Which ICD-10-PCS root operation applies?",
+  "choices": [
+   "Destruction",
+   "Resection",
+   "Excision",
+   "Extraction"
+  ],
+  "answer": 1,
+  "explanation": "Resection is cutting out or off, without replacement, all of a body part. Each lung lobe has its own body part value in ICD-10-PCS, so a lobectomy is a Resection. Excision is used when only a portion of a body part is removed.",
+  "card": {
+   "text": "ICD-10-PCS: Excision removes a {{portion}} of a body part; Resection removes {{all}} of a body part.",
+   "extra": "A lung lobe is its own body part, so a lobectomy is a Resection. A wedge of that lobe is an Excision.",
+   "points": [
+    "A lung lobe is its own body part, so a lobectomy is a Resection.",
+    "A wedge of that lobe is an Excision."
+   ]
+  }
+ },
+ {
+  "id": "cq009",
+  "topic": "Clinical Coding Practice",
+  "domain": "Clinical Coding Practice",
+  "stem": "During the stay the CDI specialist's working DRG is simple pneumonia with MCC. After discharge the coder's final DRG is simple pneumonia with CC. What is the appropriate next step?",
+  "choices": [
+   "Follow the DRG reconciliation process to resolve the mismatch",
+   "The CDI specialist changes the final DRG",
+   "The coder's DRG always stands without discussion",
+   "Send the provider a query asking which DRG is correct"
+  ],
+  "answer": 0,
+  "explanation": "Differences between the working and final DRG are resolved through a defined reconciliation (mismatch) process between CDI and coding, with escalation to a second-level reviewer when they cannot agree. Providers are queried about clinical documentation, never about DRG choice.",
+  "card": {
+   "text": "A difference between the CDI working DRG and the coder's final DRG is resolved through {{DRG reconciliation}}.",
+   "extra": "Mismatches are tracked as a quality metric and are a source of shared education for CDI and coding.",
+   "points": [
+    "Mismatches are tracked as a quality metric and are a source of shared education for CDI and coding."
+   ]
+  }
+ },
+ {
+  "id": "cq010",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "A concurrent query has gone unanswered past the time allowed by policy, despite a reminder. What should the CDI specialist do next?",
+  "choices": [
+   "Follow the organization's escalation policy",
+   "Document the likely answer on the provider's behalf",
+   "Close the query as 'no response'",
+   "Ask the coder to assign the code anyway"
+  ],
+  "answer": 0,
+  "explanation": "Organizations need a written escalation policy for unanswered queries. It usually moves from the CDI specialist to the CDI manager and then to the physician advisor or medical staff leadership.",
+  "card": {
+   "text": "Unanswered queries are handled through a written {{escalation policy}}, usually ending with the {{physician advisor}} or medical staff leadership.",
+   "extra": "Typical chain of command: CDI specialist, CDI manager, physician advisor, department chair.",
+   "points": [
+    "Typical chain of command: CDI specialist, CDI manager, physician advisor, department chair."
+   ]
+  }
+ },
+ {
+  "id": "cq011",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "A surgical group has low query response rates and is openly skeptical of CDI. Which approach is most likely to change behavior?",
+  "choices": [
+   "A hospital-wide email restating the query policy",
+   "A two-hour annual lecture on coding guidelines",
+   "Peer-to-peer education from the physician advisor using the group's own cases and data",
+   "Sending more queries to the group"
+  ],
+  "answer": 2,
+  "explanation": "Physician advisors (champions) are effective because they speak peer to peer. Education lands best when it is specific to the specialty and built on the providers' own cases and comparative data.",
+  "card": {
+   "text": "A {{physician advisor}} gives peer-to-peer education and helps resolve unanswered queries and clinical disagreements.",
+   "extra": "Provider education works best when it is specialty specific and uses the group's own cases and data.",
+   "points": [
+    "Provider education works best when it is specialty specific and uses the group's own cases and data."
+   ]
+  }
+ },
+ {
+  "id": "cq012",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "A physician says, 'CDI just exists to get the hospital more money.' Which reply best reflects the purpose of CDI?",
+  "choices": [
+   "'Each query adds revenue that supports your department.'",
+   "'Administration requires you to answer queries.'",
+   "'Queries are optional if you disagree with them.'",
+   "'Documentation should reflect how sick your patients really are, which drives quality scores, risk adjustment and data accuracy as well as payment.'"
+  ],
+  "answer": 3,
+  "explanation": "The aim of CDI is a record that accurately reflects the patient's clinical picture. That accuracy flows into severity of illness, risk-adjusted outcomes, public reporting, research and reimbursement. Framing CDI around revenue is inaccurate and undermines compliance.",
+  "card": {
+   "text": "CDI education should stress documenting the patient's true {{severity of illness}}, never documenting to increase reimbursement.",
+   "extra": "Accurate records drive risk adjustment, quality scores, public reporting, research and payment.",
+   "points": [
+    "Accurate records drive risk adjustment, quality scores, public reporting, research and payment."
+   ]
+  }
+ },
+ {
+  "id": "cq013",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "How does complete documentation of a patient's comorbidities affect a hospital's observed-to-expected (O/E) mortality ratio?",
+  "choices": [
+   "It has no effect because mortality is not risk adjusted",
+   "It raises observed mortality",
+   "It lowers expected mortality, which raises the ratio",
+   "It raises expected mortality, which lowers the ratio"
+  ],
+  "answer": 3,
+  "explanation": "Risk-adjustment models use coded diagnoses to estimate expected mortality. Sicker, well-documented patients have higher expected mortality, so the same number of observed deaths produces a lower O/E ratio.",
+  "card": {
+   "text": "Complete documentation of comorbidities raises {{expected}} mortality, which lowers the observed-to-expected ratio.",
+   "extra": "An O/E ratio under 1.0 means fewer deaths than the risk model predicted.",
+   "points": [
+    "An O/E ratio under 1.0 means fewer deaths than the risk model predicted."
+   ]
+  }
+ },
+ {
+  "id": "cq014",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "A CDI manager wants to launch a documentation improvement project on malnutrition. What should come first?",
+  "choices": [
+   "Collecting baseline data through a focused audit",
+   "Sending malnutrition queries on every patient",
+   "Changing the query templates",
+   "Presenting results to the board"
+  ],
+  "answer": 0,
+  "explanation": "Improvement projects start by measuring the current state so the gap is defined and later improvement can be shown. Education and process changes follow, and then the measure is repeated.",
+  "card": {
+   "text": "A documentation improvement project starts with {{baseline data}}, then education, then re-measurement.",
+   "extra": "The baseline defines the gap and makes the improvement provable.",
+   "points": [
+    "The baseline defines the gap and makes the improvement provable."
+   ]
+  }
+ },
+ {
+  "id": "cq015",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "Who should sit on a CDI steering committee?",
+  "choices": [
+   "A multidisciplinary group including CDI, coding/HIM, quality, case management, compliance, finance and medical staff",
+   "CDI and coding staff only",
+   "Only physicians",
+   "Only the CDI manager and the chief financial officer"
+  ],
+  "answer": 0,
+  "explanation": "CDI touches many functions, so oversight should be multidisciplinary. Broad membership builds collaboration and keeps the program from being seen as a finance-only initiative.",
+  "card": {
+   "text": "A CDI steering committee should be {{multidisciplinary}}: CDI, coding/HIM, quality, case management, compliance, finance and medical staff.",
+   "extra": "Broad ownership keeps the program focused on documentation integrity, not only revenue.",
+   "points": [
+    "Broad ownership keeps the program focused on documentation integrity, not only revenue."
+   ]
+  }
+ },
+ {
+  "id": "cq016",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "In a Medicare Advantage clinic, a patient's below-knee amputation status was documented and coded last year but is not mentioned in any visit note this year. What is the effect on risk adjustment?",
+  "choices": [
+   "It counts only if the hospital reports it",
+   "The condition will not count this year because HCC diagnoses must be documented and coded every year",
+   "None; chronic conditions carry forward automatically",
+   "It counts for two years once reported"
+  ],
+  "answer": 1,
+  "explanation": "Hierarchical Condition Category risk scores reset each year. Chronic and status conditions must be assessed and documented in a face-to-face encounter and coded annually to be included.",
+  "card": {
+   "text": "HCC risk adjustment: chronic conditions must be documented and coded {{every year}}.",
+   "extra": "Support each diagnosis with MEAT: Monitor, Evaluate, Assess/Address, Treat.",
+   "points": [
+    "Support each diagnosis with MEAT: Monitor, Evaluate, Assess/Address, Treat."
+   ]
+  }
+ },
+ {
+  "id": "cq017",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "New ICD-10-CM/PCS codes and MS-DRG changes are being finalized for the coming fiscal year. When do the main annual updates take effect?",
+  "choices": [
+   "January 1",
+   "July 1",
+   "October 1",
+   "April 15"
+  ],
+  "answer": 2,
+  "explanation": "The main ICD-10-CM/PCS update and the IPPS final rule changes take effect on October 1, the start of the federal fiscal year. A smaller code update can occur on April 1. CDI leaders should update education and query templates ahead of those dates.",
+  "card": {
+   "text": "The main annual ICD-10-CM/PCS and MS-DRG updates take effect on {{October 1}}.",
+   "extra": "A smaller code update can take effect April 1. The IPPS final rule is published around August.",
+   "points": [
+    "A smaller code update can take effect April 1. The IPPS final rule is published around August."
+   ]
+  }
+ },
+ {
+  "id": "cq018",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "Which format is most effective for educating busy hospitalists about documentation?",
+  "choices": [
+   "Posting MS-DRG tables in the workroom",
+   "A long policy document sent by email",
+   "A yearly lecture covering every coding guideline",
+   "Short, case-based sessions on topics relevant to their patients, using their own data"
+  ],
+  "answer": 3,
+  "explanation": "Adult learners engage when content is relevant, practical and immediately usable. Short, focused sessions built on real cases from their own service work better than broad lectures.",
+  "card": {
+   "text": "Adult learning: education sticks when it is {{relevant}} to the learner's daily work and immediately applicable.",
+   "extra": "Use short, case-based, specialty-specific sessions with the group's own data.",
+   "points": [
+    "Use short, case-based, specialty-specific sessions with the group's own data."
+   ]
+  }
+ },
+ {
+  "id": "cq019",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "An operative note says 'small serosal tear of the bowel, repaired'. It is unclear whether this was an unavoidable part of a difficult dissection or an accidental injury. Why does CDI clarification matter beyond coding accuracy?",
+  "choices": [
+   "It changes the patient's length of stay",
+   "It has no effect on quality reporting",
+   "It changes the anesthesia type",
+   "It can determine whether the case is reported under a Patient Safety Indicator"
+  ],
+  "answer": 3,
+  "explanation": "AHRQ Patient Safety Indicators are calculated from coded data. Whether a tear is documented as inherent to the procedure or as an accidental puncture or laceration decides whether it is coded as a complication and counted in the indicator.",
+  "card": {
+   "text": "AHRQ {{Patient Safety Indicators}} are calculated from coded administrative data, so documentation clarity directly affects them.",
+   "extra": "Example: a tear documented as inherent to the procedure versus an accidental puncture or laceration.",
+   "points": [
+    "Example: a tear documented as inherent to the procedure versus an accidental puncture or laceration."
+   ]
+  }
+ },
+ {
+  "id": "cq020",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "Which statement about CDI policies and procedures is most accurate?",
+  "choices": [
+   "They are optional when the team is experienced",
+   "They only need updating when an audit fails",
+   "They should be written by finance to protect revenue",
+   "They should be based on industry practice briefs and reviewed on a regular schedule"
+  ],
+  "answer": 3,
+  "explanation": "CDI policies should follow recognized guidance, such as the AHIMA and ACDIS query practice brief, and be reviewed regularly, commonly every year, so they stay current with regulatory and coding changes.",
+  "card": {
+   "text": "CDI policies and procedures should follow {{AHIMA and ACDIS}} practice briefs and be reviewed regularly.",
+   "extra": "Cover query formats, time frames, escalation, retention and who may be queried.",
+   "points": [
+    "Cover query formats, time frames, escalation, retention and who may be queried."
+   ]
+  }
+ },
+ {
+  "id": "cq021",
+  "topic": "Education and Leadership Development",
+  "domain": "Education and Leadership Development",
+  "stem": "Which metric shared with individual physicians is most likely to improve their engagement?",
+  "choices": [
+   "The CDI team's productivity",
+   "Their own query response and agreement rates compared with their peers",
+   "The hospital's total revenue",
+   "The number of coders employed"
+  ],
+  "answer": 1,
+  "explanation": "Physicians respond to credible, individual data shown against their peers. Comparative feedback makes the expectation concrete and taps professional motivation.",
+  "card": {
+   "text": "Physician engagement improves with {{peer-comparative}} feedback, such as individual response rates shown against colleagues.",
+   "extra": "Share data regularly and pair it with specific case examples.",
+   "points": [
+    "Share data regularly and pair it with specific case examples."
+   ]
+  }
+ },
+ {
+  "id": "cq022",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "Which of these queries is leading?",
+  "choices": [
+   "'What condition is being treated with IV furosemide?'",
+   "'Based on WBC 18, lactate 4.1 and hypotension, the patient has sepsis. Please document sepsis.'",
+   "'Can the type of heart failure be further specified?'",
+   "'Please clarify the clinical significance of the creatinine rise from 0.9 to 2.3.'"
+  ],
+  "answer": 1,
+  "explanation": "A leading query directs the provider to a specific answer. Stating the diagnosis and asking the provider to document it removes their independent judgment. A compliant query presents the indicators and asks an open question or offers reasonable options.",
+  "card": {
+   "text": "A {{leading}} query directs the provider to a specific response or is not supported by clinical indicators.",
+   "extra": "Present the clinical indicators and let the provider decide. Never tell the provider what to document.",
+   "points": [
+    "Present the clinical indicators and let the provider decide.",
+    "Never tell the provider what to document."
+   ]
+  }
+ },
+ {
+  "id": "cq023",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "Creatinine rises from 1.0 to 2.1 mg/dL within 36 hours, IV fluids are started, and the progress note says 'renal insufficiency'. What is the best action?",
+  "choices": [
+   "No action; 'renal insufficiency' is specific enough",
+   "Ask the nurse to document acute kidney injury",
+   "Send a query that lists the clinical indicators and asks the provider to clarify the diagnosis",
+   "Code acute kidney injury from the lab values"
+  ],
+  "answer": 2,
+  "explanation": "The indicators meet KDIGO criteria for acute kidney injury, but only the provider can make the diagnosis. 'Renal insufficiency' is vague. A compliant query cites the creatinine trend and treatment and offers clinically reasonable options.",
+  "card": {
+   "text": "KDIGO acute kidney injury: creatinine rise of at least {{0.3}} mg/dL in 48 hours, or to {{1.5}} times baseline within 7 days.",
+   "extra": "Or urine output under 0.5 mL/kg/h for 6 hours. 'Renal insufficiency' is vague and should be clarified.",
+   "points": [
+    "Or urine output under 0.5 mL/kg/h for 6 hours. 'Renal insufficiency' is vague and should be clarified."
+   ]
+  }
+ },
+ {
+  "id": "cq024",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "In which situation is a yes/no query acceptable?",
+  "choices": [
+   "To add a new diagnosis supported only by clinical indicators",
+   "Whenever it is faster than multiple choice",
+   "To confirm whether a documented pressure ulcer was present on admission",
+   "To ask whether the provider agrees to document sepsis for the first time"
+  ],
+  "answer": 2,
+  "explanation": "Yes/no queries are acceptable for POA status, for substantiating or further specifying a diagnosis that is already documented, for establishing a cause-and-effect relationship between documented conditions, and for resolving conflicting documentation. They may not be used to introduce a new diagnosis.",
+  "card": {
+   "text": "Yes/no queries may not be used to document a {{new diagnosis}} that is not already in the record.",
+   "extra": "Acceptable uses: POA status, specifying a documented diagnosis, cause and effect between documented conditions, and resolving conflicts.",
+   "points": [
+    "Acceptable uses: POA status, specifying a documented diagnosis, cause and effect between documented conditions, and resolving conflicts."
+   ]
+  }
+ },
+ {
+  "id": "cq025",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "What must a compliant multiple-choice query include?",
+  "choices": [
+   "The expected reimbursement for each option",
+   "Only the option with the highest severity",
+   "Exactly four diagnosis options",
+   "Clinically supported options plus choices such as 'other' and 'unable to determine'"
+  ],
+  "answer": 3,
+  "explanation": "Multiple-choice queries list the clinically significant and reasonable options supported by the indicators, and also allow the provider to give another answer or state that it cannot be determined. There is no required number of options.",
+  "card": {
+   "text": "Multiple-choice queries list clinically supported options plus '{{other}}' and '{{unable to determine}}'.",
+   "extra": "There is no required minimum or maximum number of options.",
+   "points": [
+    "There is no required minimum or maximum number of options."
+   ]
+  }
+ },
+ {
+  "id": "cq026",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "A provider answers a query verbally in the hallway: 'Yes, it's acute blood loss anemia.' What should the CDI specialist do?",
+  "choices": [
+   "Tell the coder to assign the code based on the conversation",
+   "Mark the query as agreed and take no further action",
+   "Ask the provider to document the response in the health record",
+   "Write the diagnosis into the record for the provider"
+  ],
+  "answer": 2,
+  "explanation": "A response only counts when the provider documents it in the health record. CDI specialists do not document diagnoses on a provider's behalf. Verbal queries themselves must also be recorded and meet the same compliance standards as written ones.",
+  "card": {
+   "text": "A query response must be documented by the {{provider}} in the health record; a verbal answer alone cannot be coded.",
+   "extra": "Verbal queries follow the same compliance rules as written ones and must be recorded.",
+   "points": [
+    "Verbal queries follow the same compliance rules as written ones and must be recorded."
+   ]
+  }
+ },
+ {
+  "id": "cq027",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "The attending documents 'CHF'. The cardiology consultant documents 'acute on chronic systolic heart failure'. There is no conflicting documentation. What is correct?",
+  "choices": [
+   "A query to the attending is required before coding the specificity",
+   "Only the attending's wording may be coded",
+   "The consultant's more specific diagnosis may be coded",
+   "Heart failure cannot be coded"
+  ],
+  "answer": 2,
+  "explanation": "Diagnoses may be coded from the documentation of any provider involved in the patient's care, as long as it does not conflict with the attending physician's documentation. Added specificity from a consultant is not a conflict.",
+  "card": {
+   "text": "Diagnoses may be coded from any provider involved in the patient's care unless they {{conflict}} with the attending's documentation.",
+   "extra": "More specificity from a consultant is not a conflict. A true conflict goes to the attending.",
+   "points": [
+    "More specificity from a consultant is not a conflict.",
+    "A true conflict goes to the attending."
+   ]
+  }
+ },
+ {
+  "id": "cq028",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "The attending documents 'pneumonia'. The pulmonology consultant documents 'no pneumonia; findings are from pulmonary edema'. What should the CDI specialist do?",
+  "choices": [
+   "Code pulmonary edema because the specialist documented it",
+   "Query the attending physician to resolve the conflict",
+   "Code pneumonia because the attending documented it",
+   "Code both conditions"
+  ],
+  "answer": 1,
+  "explanation": "When documentation from different providers conflicts, the attending physician is queried for clarification because the attending is responsible for the patient's overall care.",
+  "card": {
+   "text": "When the attending and a consultant document conflicting diagnoses, query the {{attending physician}}.",
+   "extra": "The attending is ultimately responsible for the patient's care and final diagnostic statement.",
+   "points": [
+    "The attending is ultimately responsible for the patient's care and final diagnostic statement."
+   ]
+  }
+ },
+ {
+  "id": "cq029",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "A chest x-ray shows a right lower lobe infiltrate. The patient has fever and WBC 16,000 and is on ceftriaxone. No related diagnosis is documented. Which query format is NOT appropriate?",
+  "choices": [
+   "Multiple choice with clinically supported options, 'other' and 'unable to determine'",
+   "Open-ended: 'What condition is being treated with ceftriaxone?'",
+   "Yes/no: 'Does the patient have pneumonia?'",
+   "A verbal open-ended query that is recorded per policy"
+  ],
+  "answer": 2,
+  "explanation": "A yes/no query cannot be used to obtain a diagnosis that is not yet documented. With indicators only, the query must be open-ended or multiple choice.",
+  "card": {
+   "text": "Clinical indicators with no documented diagnosis call for an {{open-ended}} or {{multiple-choice}} query, never yes/no.",
+   "extra": "Yes/no is reserved for conditions already documented in the record.",
+   "points": [
+    "Yes/no is reserved for conditions already documented in the record."
+   ]
+  }
+ },
+ {
+  "id": "cq030",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "A query ends with: 'Documenting this condition as an MCC would increase the DRG payment.' Why is the query non-compliant?",
+  "choices": [
+   "It is too short",
+   "It was sent concurrently",
+   "It mentions the impact on reimbursement",
+   "It used clinical indicators"
+  ],
+  "answer": 2,
+  "explanation": "Queries must not indicate the impact on reimbursement, quality measures or other reported data. The query should contain only the clinical indicators and a neutral question.",
+  "card": {
+   "text": "A compliant query never mentions the impact on {{reimbursement}} or quality scores.",
+   "extra": "Include clinical indicators and a neutral question only.",
+   "points": [
+    "Include clinical indicators and a neutral question only."
+   ]
+  }
+ },
+ {
+  "id": "cq031",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "A progress note reads: '↓K 2.9, replete.' How should this be handled?",
+  "choices": [
+   "Query the provider for the diagnosis being treated",
+   "Code it from the medication administration record",
+   "Code hypokalemia from the arrow and value",
+   "Ignore it"
+  ],
+  "answer": 0,
+  "explanation": "Arrows and symbols are not diagnostic statements and cannot be coded. Because the low potassium was treated, the provider should be asked to document the associated diagnosis.",
+  "card": {
+   "text": "Arrows and symbols such as '↓K' cannot be coded; query the provider for the {{diagnosis}}.",
+   "extra": "A treatment with no matching diagnosis is a query opportunity.",
+   "points": [
+    "A treatment with no matching diagnosis is a query opportunity."
+   ]
+  }
+ },
+ {
+  "id": "cq032",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "The only diagnostic statement is 'urosepsis'. What is correct?",
+  "choices": [
+   "Code both sepsis and UTI",
+   "Code sepsis",
+   "Query the provider; the term is nonspecific and has no default code",
+   "Code urinary tract infection"
+  ],
+  "answer": 2,
+  "explanation": "Urosepsis is a nonspecific term. It has no default code in ICD-10-CM and the provider must be queried for the specific condition, such as UTI alone or sepsis due to UTI.",
+  "card": {
+   "text": "'Urosepsis' is a {{nonspecific}} term with no default code; query for the specific condition.",
+   "extra": "Possible answers include UTI alone or sepsis due to UTI.",
+   "points": [
+    "Possible answers include UTI alone or sepsis due to UTI."
+   ]
+  }
+ },
+ {
+  "id": "cq033",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "A patient admitted with dyspnea is treated with IV diuretics and the provider documents 'CHF'. An echocardiogram from an admission three months ago showed an ejection fraction of 25%. May the CDI specialist cite that echo in a query about heart failure type?",
+  "choices": [
+   "Only if the patient consents",
+   "No; information from prior encounters can never appear in a query",
+   "Yes, and the type can be coded from the old echo without a query",
+   "Yes; prior-encounter information may be referenced when it is clinically pertinent to the current encounter"
+  ],
+  "answer": 3,
+  "explanation": "Query guidance allows relevant information from prior encounters to be referenced when it bears on the current encounter. It is not acceptable to mine old records for diagnoses that are not being addressed now, and old results never replace the provider's documentation.",
+  "card": {
+   "text": "Information from {{prior encounters}} may be cited in a query only when it is clinically pertinent to the current encounter.",
+   "extra": "Do not mine old records for conditions that are not relevant to the present stay.",
+   "points": [
+    "Do not mine old records for conditions that are not relevant to the present stay."
+   ]
+  }
+ },
+ {
+  "id": "cq034",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "With limited time, which record should the CDI specialist review first?",
+  "choices": [
+   "A patient admitted one hour ago with no notes yet",
+   "A patient awaiting discharge whose record already shows a well-supported MCC",
+   "A day-2 ICU patient on a ventilator and vasopressors whose only documented diagnosis is 'respiratory distress'",
+   "A patient reviewed yesterday with no new documentation"
+  ],
+  "answer": 2,
+  "explanation": "Prioritization targets records with the greatest gap between the clinical picture and the documentation. Intensive treatment with only a symptom documented signals missing diagnoses that affect severity, risk of mortality and the principal diagnosis.",
+  "card": {
+   "text": "Prioritize records where the documented diagnoses do not explain the {{intensity of treatment}}.",
+   "extra": "Other priorities: DRGs without a CC/MCC, long stays, mortalities and high-risk diagnoses.",
+   "points": [
+    "Other priorities: DRGs without a CC/MCC, long stays, mortalities and high-risk diagnoses."
+   ]
+  }
+ },
+ {
+  "id": "cq035",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "A progress note on day 2 says 'possible sepsis'. The discharge summary says 'sepsis ruled out; UTI'. What is reported?",
+  "choices": [
+   "Sepsis, because uncertain inpatient diagnoses are coded as established",
+   "UTI only; sepsis was ruled out",
+   "Both sepsis and UTI",
+   "Nothing until the provider is queried"
+  ],
+  "answer": 1,
+  "explanation": "The uncertain-diagnosis rule applies to diagnoses still uncertain at discharge. A condition that has been ruled out is never coded.",
+  "card": {
+   "text": "An uncertain diagnosis is coded as established only if it is still documented as uncertain at {{discharge}}; ruled-out conditions are never coded.",
+   "extra": "If 'possible' appears in progress notes but the final statement is silent, clarify before coding.",
+   "points": [
+    "If 'possible' appears in progress notes but the final statement is silent, clarify before coding."
+   ]
+  }
+ },
+ {
+  "id": "cq036",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "A pathology report returns after discharge showing adenocarcinoma. The discharge summary says only 'colon mass'. What should happen?",
+  "choices": [
+   "Ask the pathologist to amend the discharge summary",
+   "Send a retrospective query asking the attending to document the diagnosis",
+   "Code 'colon mass' and take no further action",
+   "Code adenocarcinoma directly from the pathology report"
+  ],
+  "answer": 1,
+  "explanation": "For inpatients, a diagnosis that appears only on a pathology report should be confirmed by the attending or treating provider. A retrospective query allows the provider to add a signed, dated addendum.",
+  "card": {
+   "text": "For inpatients, a diagnosis found only on a {{pathology or radiology}} report must be confirmed by the treating provider before it is coded.",
+   "extra": "After discharge, the provider adds a dated and signed addendum in response to a retrospective query.",
+   "points": [
+    "After discharge, the provider adds a dated and signed addendum in response to a retrospective query."
+   ]
+  }
+ },
+ {
+  "id": "cq037",
+  "topic": "Record Review & Document Clarification",
+  "domain": "Record Review & Document Clarification",
+  "stem": "A dietitian's assessment documents 'severe protein-calorie malnutrition' with supporting findings. The physician has not mentioned nutrition. What is correct?",
+  "choices": [
+   "Code unspecified malnutrition",
+   "Code severe malnutrition from the dietitian's note",
+   "Query the provider, citing the dietitian's assessment and findings",
+   "Nothing can be done"
+  ],
+  "answer": 2,
+  "explanation": "A dietitian is not a provider who can establish a diagnosis for coding. The dietitian's assessment is a strong clinical indicator and should be cited in a query to the provider.",
+  "card": {
+   "text": "A dietitian's finding of malnutrition cannot be coded until the {{provider}} documents the diagnosis.",
+   "extra": "Severe protein-calorie malnutrition is an MCC; moderate and mild are CCs.",
+   "points": [
+    "Severe protein-calorie malnutrition is an MCC; moderate and mild are CCs."
+   ]
+  }
+ },
+ {
+  "id": "cq038",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "Four discharges have MS-DRG relative weights of 1.2, 0.8, 2.0 and 1.0. What is the case mix index?",
+  "choices": [
+   "1.00",
+   "5.00",
+   "1.25",
+   "1.50"
+  ],
+  "answer": 2,
+  "explanation": "Case mix index is the sum of the relative weights divided by the number of discharges: 5.0 / 4 = 1.25.",
+  "card": {
+   "text": "Case mix index = sum of MS-DRG relative weights divided by the {{number of discharges}}.",
+   "extra": "It reflects the average resource intensity of the cases in that group and period.",
+   "points": [
+    "It reflects the average resource intensity of the cases in that group and period."
+   ]
+  }
+ },
+ {
+  "id": "cq039",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "In one month a CDI specialist reviews 400 records and issues 100 queries. Providers answer 90 of them and agree with 81. What is the query rate?",
+  "choices": [
+   "90%",
+   "20%",
+   "25%",
+   "22.5%"
+  ],
+  "answer": 2,
+  "explanation": "Query rate is queries issued divided by records reviewed: 100 / 400 = 25%.",
+  "card": {
+   "text": "Query rate = queries issued divided by {{records reviewed}}.",
+   "extra": "Read it alongside the agreement rate; a high query rate with low agreement suggests unnecessary queries.",
+   "points": [
+    "Read it alongside the agreement rate; a high query rate with low agreement suggests unnecessary queries."
+   ]
+  }
+ },
+ {
+  "id": "cq040",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "Using the same month (400 reviews, 100 queries, 90 answered, 81 agreed), what is the physician response rate?",
+  "choices": [
+   "22.5%",
+   "25%",
+   "90%",
+   "81%"
+  ],
+  "answer": 2,
+  "explanation": "Response rate is queries answered divided by queries issued: 90 / 100 = 90%. Agreement rate is commonly calculated as agreed responses divided by answered queries: 81 / 90 = 90%.",
+  "card": {
+   "text": "Physician response rate = queries answered divided by {{queries issued}}.",
+   "extra": "Agreement rate is commonly agreed responses divided by queries answered.",
+   "points": [
+    "Agreement rate is commonly agreed responses divided by queries answered."
+   ]
+  }
+ },
+ {
+  "id": "cq041",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "A CDI specialist's physician agreement rate has been 99 to 100% for six months. What should the manager do?",
+  "choices": [
+   "Audit the specialist's queries for leading language",
+   "Reward the specialist for outstanding results",
+   "Nothing; higher is always better",
+   "Reduce the number of reviews"
+  ],
+  "answer": 0,
+  "explanation": "An agreement rate near 100% can mean the queries are leading the provider to the answer. A quality audit should check that queries are compliant and clinically supported.",
+  "card": {
+   "text": "An agreement rate near 100% can signal {{leading}} queries; a very low rate suggests clinically unsupported queries.",
+   "extra": "Audit query quality, not just query volume.",
+   "points": [
+    "Audit query quality, not just query volume."
+   ]
+  }
+ },
+ {
+  "id": "cq042",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "The hospital's case mix index dropped this quarter while CDI review, query and agreement rates were stable. What should be analyzed first?",
+  "choices": [
+   "Changes in patient volume and service mix, such as fewer surgical cases",
+   "Whether to stop reviewing medical cases",
+   "Whether CDI staff should be replaced",
+   "The cafeteria budget"
+  ],
+  "answer": 0,
+  "explanation": "CMI moves for many reasons unrelated to documentation, including fewer surgical or high-weight cases, seasonal medical volume and service line changes. CMI alone is a poor measure of CDI performance.",
+  "card": {
+   "text": "CMI can fall for reasons unrelated to documentation, such as fewer {{surgical}} cases or a change in service mix.",
+   "extra": "Never judge a CDI program on CMI alone; review medical and surgical CMI separately.",
+   "points": [
+    "Never judge a CDI program on CMI alone; review medical and surgical CMI separately."
+   ]
+  }
+ },
+ {
+  "id": "cq043",
+  "topic": "CDI Metrics & Statistics",
+  "domain": "CDI Metrics & Statistics",
+  "stem": "A query response changes an MS-DRG's relative weight from 0.90 to 1.40. With a base rate of $6,000, what is the estimated financial impact?",
+  "choices": [
+   "$3,000",
+   "$5,400",
+   "$2,400",
+   "$8,400"
+  ],
+  "answer": 0,
+  "explanation": "Financial impact is the change in relative weight multiplied by the base rate: (1.40 - 0.90) x $6,000 = $3,000.",
+  "card": {
+   "text": "Financial impact of a query = change in {{relative weight}} x the hospital base rate.",
+   "extra": "Track it for reporting, but never use it to direct or reward queries.",
+   "points": [
+    "Track it for reporting, but never use it to direct or reward queries."
+   ]
+  }
+ },
+ {
+  "id": "cq044",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "A provider documents 'acute respiratory failure'. The patient is on room air with an oxygen saturation of 96%, a respiratory rate of 16 and no distress. What should the CDI specialist do?",
+  "choices": [
+   "Change the diagnosis in the record",
+   "Tell the coder to omit the diagnosis",
+   "Do nothing because the provider documented it",
+   "Send a clinical validation query"
+  ],
+  "answer": 3,
+  "explanation": "When a documented diagnosis does not appear to be supported by the clinical indicators, a clinical validation query asks the provider to confirm it and add support, or to revise it. Coders and CDI staff do not remove a documented diagnosis on their own.",
+  "card": {
+   "text": "A {{clinical validation}} query is sent when a documented diagnosis does not appear to be supported by the clinical indicators.",
+   "extra": "Code assignment rests on the provider's statement, so an unsupported diagnosis is queried, not silently dropped.",
+   "points": [
+    "Code assignment rests on the provider's statement, so an unsupported diagnosis is queried, not silently dropped."
+   ]
+  }
+ },
+ {
+  "id": "cq045",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "A director proposes paying each CDI specialist a bonus tied to the increase in case mix index from their queries. What is the best assessment?",
+  "choices": [
+   "Acceptable if it is disclosed to physicians",
+   "Acceptable for Medicare cases only",
+   "Acceptable, because it rewards productivity",
+   "Non-compliant; incentives should never be tied to financial outcomes"
+  ],
+  "answer": 3,
+  "explanation": "Tying compensation to revenue or CMI gives staff a reason to write leading or unsupported queries and conflicts with ethical standards for CDI and coding. Performance measures should focus on quality and compliance.",
+  "card": {
+   "text": "CDI incentives must never be tied to {{financial outcomes}} such as CMI gains or revenue per query.",
+   "extra": "Measure quality, accuracy and compliance instead.",
+   "points": [
+    "Measure quality, accuracy and compliance instead."
+   ]
+  }
+ },
+ {
+  "id": "cq046",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "An internal audit confirms the hospital was overpaid by Medicare for a group of claims with an unsupported MCC. Within how many days of identifying the overpayment must it be reported and returned?",
+  "choices": [
+   "One year",
+   "60 days",
+   "90 days",
+   "30 days"
+  ],
+  "answer": 1,
+  "explanation": "Federal law requires providers to report and return a Medicare overpayment within 60 days of identifying it. Keeping a known overpayment can create False Claims Act liability.",
+  "card": {
+   "text": "An identified Medicare overpayment must be reported and returned within {{60}} days.",
+   "extra": "Knowingly keeping an overpayment can become a False Claims Act violation.",
+   "points": [
+    "Knowingly keeping an overpayment can become a False Claims Act violation."
+   ]
+  }
+ },
+ {
+  "id": "cq047",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "Which law allows a whistleblower to sue on behalf of the government over false claims and share in the recovery?",
+  "choices": [
+   "EMTALA",
+   "The False Claims Act, through its qui tam provision",
+   "The Anti-Kickback Statute",
+   "HIPAA"
+  ],
+  "answer": 1,
+  "explanation": "The False Claims Act imposes liability for knowingly submitting false claims to the government. Its qui tam provision lets a private person, the relator, bring the action and receive a share of what is recovered.",
+  "card": {
+   "text": "The {{False Claims Act}} penalizes knowingly submitting false claims; whistleblower suits under it are called {{qui tam}} actions.",
+   "extra": "'Knowingly' includes reckless disregard and deliberate ignorance, not only intent.",
+   "points": [
+    "'Knowingly' includes reckless disregard and deliberate ignorance, not only intent."
+   ]
+  }
+ },
+ {
+  "id": "cq048",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "An EHR tool displays this prompt to physicians: 'Patient meets criteria for sepsis. Click here to add sepsis (MCC) to your note.' What is the compliance concern?",
+  "choices": [
+   "Only verbal queries can be leading",
+   "It is a leading prompt that also signals reimbursement impact",
+   "It is too slow",
+   "None; automated prompts are exempt from query rules"
+  ],
+  "answer": 1,
+  "explanation": "Technology-generated prompts, including NLP and computer-assisted tools, must meet the same standards as any query. This prompt directs the provider to a diagnosis and labels it an MCC.",
+  "card": {
+   "text": "EHR prompts and NLP-generated queries must meet the same {{compliant query}} standards as queries written by staff.",
+   "extra": "No leading language and no mention of CC/MCC or payment.",
+   "points": [
+    "No leading language and no mention of CC/MCC or payment."
+   ]
+  }
+ },
+ {
+  "id": "cq049",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "A quality audit finds that one CDI specialist regularly writes leading queries. What is the appropriate response?",
+  "choices": [
+   "Provide education, document it, and re-audit per policy",
+   "Ignore it if agreement rates are high",
+   "Delete the queries from the record",
+   "Report the physicians who answered them"
+  ],
+  "answer": 0,
+  "explanation": "Non-compliant queries call for corrective action: individual education, documentation and follow-up auditing. Patterns that continue are escalated under the compliance program. Records must not be altered or destroyed.",
+  "card": {
+   "text": "Non-compliant queries found on audit are addressed with {{education}} and follow-up auditing; patterns are escalated to compliance.",
+   "extra": "Never alter or delete the original queries.",
+   "points": [
+    "Never alter or delete the original queries."
+   ]
+  }
+ },
+ {
+  "id": "cq050",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "After a clinical validation query, the provider reaffirms the diagnosis without adding any clinical support, and it still appears unsupported. What should happen?",
+  "choices": [
+   "The CDI specialist edits the note",
+   "The case is escalated according to policy, for example to the physician advisor",
+   "Nothing more can be done",
+   "The coder omits the diagnosis"
+  ],
+  "answer": 1,
+  "explanation": "Organizations need an escalation policy for unresolved clinical validation concerns, often involving the physician advisor or a compliance review. The diagnosis is not removed unilaterally by coding or CDI.",
+  "card": {
+   "text": "If a diagnosis still looks unsupported after a clinical validation query, {{escalate}} per policy, typically to the physician advisor.",
+   "extra": "Coding and CDI staff do not unilaterally omit a documented diagnosis.",
+   "points": [
+    "Coding and CDI staff do not unilaterally omit a documented diagnosis."
+   ]
+  }
+ },
+ {
+  "id": "cq051",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "For six days in a row, a surgeon's progress notes say 'POD 2, tolerating clear liquids'. What does this suggest?",
+  "choices": [
+   "A coding error",
+   "Copy-and-paste documentation that may be inaccurate",
+   "Excellent consistency",
+   "A missing discharge summary"
+  ],
+  "answer": 1,
+  "explanation": "Copying notes forward without editing carries outdated or wrong information through the record. It weakens the record's reliability for care, coding and audit defense, and is a recognized EHR compliance risk.",
+  "card": {
+   "text": "Copy-and-paste (cloned) documentation can carry forward {{outdated}} information and is a compliance risk.",
+   "extra": "Other EHR risks: stale problem lists, auto-populated fields and leading prompts.",
+   "points": [
+    "Other EHR risks: stale problem lists, auto-populated fields and leading prompts."
+   ]
+  }
+ },
+ {
+  "id": "cq052",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "How are Recovery Audit Contractors (RACs) paid?",
+  "choices": [
+   "A contingency fee based on the improper payments they identify",
+   "A flat annual fee",
+   "They are volunteers",
+   "By the hospitals they audit"
+  ],
+  "answer": 0,
+  "explanation": "RACs review Medicare claims after payment and are paid a contingency fee based on the improper payments they identify and correct, both overpayments and underpayments.",
+  "card": {
+   "text": "Recovery Audit Contractors are paid on a {{contingency fee}} basis for the improper payments they identify.",
+   "extra": "They find both overpayments and underpayments in post-payment review.",
+   "points": [
+    "They find both overpayments and underpayments in post-payment review."
+   ]
+  }
+ },
+ {
+  "id": "cq053",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "What is the best practice for retaining queries?",
+  "choices": [
+   "Keep only the queries the provider agreed with",
+   "Follow a written policy that defines how queries are kept and whether they are part of the legal health record",
+   "Store them in personal files",
+   "Delete them once answered"
+  ],
+  "answer": 1,
+  "explanation": "Organizations should have a retention policy covering all queries, answered or not, and stating whether they are part of the legal health record or kept as business records. Auditors may ask to see them.",
+  "card": {
+   "text": "Query retention, and whether queries are part of the {{legal health record}}, must be defined in written policy.",
+   "extra": "Keep the query exactly as the provider saw it, including the indicators and options.",
+   "points": [
+    "Keep the query exactly as the provider saw it, including the indicators and options."
+   ]
+  }
+ },
+ {
+  "id": "cq054",
+  "topic": "Compliance",
+  "domain": "Compliance",
+  "stem": "A patient dies in the hospital. The final coded record shows minor severity of illness and minor risk of mortality. What should policy require before final billing?",
+  "choices": [
+   "Nothing; the record is complete",
+   "A complaint to the medical board",
+   "Changing the scores manually",
+   "A second-level review"
+  ],
+  "answer": 3,
+  "explanation": "A death with low severity and risk of mortality scores suggests documentation gaps. Policies commonly send mortalities, HAC and PSI cases, DRG mismatches and clinical validation concerns for second-level review.",
+  "card": {
+   "text": "A {{second-level review}} is triggered for cases such as mortalities, HAC/PSI cases, DRG mismatches and clinical validation concerns.",
+   "extra": "A death with low severity and risk-of-mortality scores usually means the documentation is incomplete.",
+   "points": [
+    "A death with low severity and risk-of-mortality scores usually means the documentation is incomplete."
+   ]
+  }
+ }
+]

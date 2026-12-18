@@ -3,17 +3,38 @@
   'use strict';
 
   var USERS = [
-    { name: 'Achi', hash: 'c7349cb0d25b2d0c27f7f896c67b605fc51e207205db15c50cca2818448354d0' },
-    { name: 'Mahe', hash: '368c0eafc2fbd8da7ea98c0d0429b1e3292c4ef7914eeb6e47a11fa1c26b184d' },
-    { name: 'Rahul', hash: '45878fb4be730f671a50907dcdc8c4f78a5ea05cc4b586d98200e55c274c6f84' },
-    { name: 'Meera', hash: '9367fb73c9f1d87053a4e03c77c288b804df94197be67706401a2751aa4bc496' },
-    { name: 'Pooja', hash: '130400b0812eda744d8376680827ebb819dbe1103fd9241dd5bb9140f7c1c57d' }
+    { name: 'Achi', exam: 'absite', hash: 'c7349cb0d25b2d0c27f7f896c67b605fc51e207205db15c50cca2818448354d0' },
+    { name: 'Mahe', exam: 'cdip', hash: '368c0eafc2fbd8da7ea98c0d0429b1e3292c4ef7914eeb6e47a11fa1c26b184d' },
+    { name: 'Rahul', exam: 'cdip', hash: '45878fb4be730f671a50907dcdc8c4f78a5ea05cc4b586d98200e55c274c6f84' },
+    { name: 'Meera', exam: 'absite', hash: '9367fb73c9f1d87053a4e03c77c288b804df94197be67706401a2751aa4bc496' },
+    { name: 'Pooja', exam: 'absite', hash: '130400b0812eda744d8376680827ebb819dbe1103fd9241dd5bb9140f7c1c57d' }
   ];
+  // Each user studies for one focus exam. It decides the content in Learn, the domains and the goal.
+  var EXAMS = {
+    absite: {
+      name: 'ABSITE', full: 'American Board of Surgery In-Training Examination', goal: 0.7,
+      files: ['content/questions.json', 'content/cards.json'], chip: 'SCORE: ', domainTitle: 'By SCORE category, weakest first'
+    },
+    cdip: {
+      name: 'CDIP', full: 'Certified Documentation Integrity Practitioner (AHIMA)', goal: 0.8,
+      files: ['content/cdip-questions.json', 'content/cdip-cards.json'], chip: '', domainTitle: 'By exam domain',
+      // AHIMA CDIP content outline (effective 06/01/2023): domains in exam order with their share of the exam.
+      domains: [
+        { name: 'Clinical Coding Practice', weight: '15-18%' },
+        { name: 'Education and Leadership Development', weight: '21-26%' },
+        { name: 'Record Review & Document Clarification', weight: '27-33%' },
+        { name: 'CDI Metrics & Statistics', weight: '8-11%' },
+        { name: 'Compliance', weight: '18-23%' }
+      ]
+    }
+  };
   var QUESTION_SHARE = 0.35; // share of Learn items that are multiple-choice questions
   var LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
 
   var app = document.getElementById('app');
-  var content = null;
+  var library = null; // content for every exam, keyed by exam id
+  var content = null; // the signed-in user's focus exam content
+  var exam = null;
   var user = null;
   var progress = Core.emptyProgress();
   var tab = 'learn';
@@ -29,7 +50,17 @@
     } catch (e) { /* private mode: keep working in memory */ }
     return null;
   }
-  function progressKey() { return 'absite.progress.' + user.toLowerCase(); }
+  // ABSITE keeps the original key; other exams get their own, so progress never mixes between exams.
+  function progressKey() {
+    return 'absite.progress.' + user.toLowerCase() + (exam === EXAMS.absite ? '' : '.' + examId());
+  }
+  function examId() { return Object.keys(EXAMS).filter(function (k) { return EXAMS[k] === exam; })[0]; }
+  function setUser(account) {
+    user = account.name;
+    exam = EXAMS[account.exam];
+    content = library[account.exam];
+    loadProgress();
+  }
   function loadProgress() {
     progress = Core.emptyProgress();
     try {
@@ -57,18 +88,14 @@
                       : '<b class="cloze blank" aria-label="blank">&nbsp;</b>';
     }).join('');
   }
-  function scoreClass(v) { return v >= Core.GOAL ? 'good' : v >= 0.5 ? 'warn' : 'bad'; }
-  // The SCORE curriculum category an item belongs to. A card made from a missed question takes the question's.
-  function scoreOf(item) {
-    if (item.score) return item.score;
-    if (item.fromMissed) {
-      var qid = String(item.parent || item.id).replace(/^missed-/, '');
-      var q = content.questions.filter(function (x) { return x.id === qid; })[0];
-      if (q && q.score) return q.score;
-    }
-    return item.topic;
+  function scoreClass(v) { return v >= content.goal ? 'good' : v >= 0.5 ? 'warn' : 'bad'; }
+  // The exam domain shown on every question and flashcard: a CDIP domain, or the ABSITE SCORE category.
+  function chip(item) { return '<span class="chip">' + esc(exam.chip + Core.domainOf(item)) + '</span>'; }
+  // Signed change in percentage points, e.g. "+4.2".
+  function points(v) {
+    var n = Math.round(v * 1000) / 10;
+    return (n > 0 ? '+' : n < 0 ? '-' : '') + Math.abs(n).toFixed(1);
   }
-  function chip(item) { return '<span class="chip">SCORE: ' + esc(scoreOf(item)) + '</span>'; }
   function shuffle(list) {
     var a = list.slice();
     for (var i = a.length - 1; i > 0; i--) {
@@ -157,14 +184,16 @@
     learn.selected = index;
     var correct = index === q.answer;
     if (!correct) learn.afterMiss = true; // its key-point flashcard comes next
-    Core.recordAnswer(progress, q, correct, Date.now());
+    var now = Date.now();
+    Core.track(progress, content, now, function () { Core.recordAnswer(progress, q, correct, now); });
     save();
   }
 
   function answerCard(knew) {
     var card = learn.item;
     if (learn.kind !== 'c' || !card || !learn.revealed) return;
-    Core.recordReview(progress, card, knew, Date.now());
+    var now = Date.now();
+    Core.track(progress, content, now, function () { Core.recordReview(progress, card, knew, now); });
     save();
     learn.recent.push(card.parent);
     if (learn.recent.length > 6) learn.recent.shift();
@@ -190,7 +219,7 @@
         '<div class="label">Key point</div><p>' + clozeHTML(q.card.text, true) + '</p>' +
         (ok ? '' : '<p class="note">Its flashcard comes next</p>') + '</div>';
     }
-    return { main: html, actions: answered ? '<button class="btn primary" data-action="next">Next</button>' : '' };
+    return { main: html, side: exam.name, actions: answered ? '<button class="btn primary" data-action="next">Next</button>' : '' };
   }
 
   function cardHTML(card) {
@@ -208,6 +237,7 @@
     var now = Date.now();
     return {
       main: html,
+      side: exam.name,
       actions: '<button class="btn bad two" data-action="dontknow"' + off + '><span>Don\'t know</span><small>again in ' +
                Core.formatInterval(Core.preview(state, false, now)) + '</small></button>' +
                '<button class="btn good two" data-action="know"' + off + '><span>Know</span><small>back in ' +
@@ -228,37 +258,109 @@
       '<circle class="ring-track" cx="100" cy="100" r="' + r + '"/>' +
       '<circle class="ring-value ' + scoreClass(score) + '" cx="100" cy="100" r="' + r + '" ' +
       'stroke-dasharray="' + Math.max(0.5, score * c).toFixed(1) + ' ' + c.toFixed(1) + '" transform="rotate(-90 100 100)"/>' +
-      '<line class="ring-goal" x1="100" y1="6" x2="100" y2="28" transform="rotate(' + (360 * Core.GOAL) + ' 100 100)"/>' +
+      '<line class="ring-goal" x1="100" y1="6" x2="100" y2="28" transform="rotate(' + (360 * content.goal) + ' 100 100)"/>' +
       '</svg><div class="ring-label"><div class="score">' + Core.pct(score) + '</div>' +
-      '<div class="goal">Goal ' + Core.pct(Core.GOAL) + '</div></div></div>';
+      '<div class="goal">Goal ' + Core.pct(content.goal) + '</div></div></div>';
+  }
+
+  function domainsHTML(s) {
+    var html = '<div class="label section">' + esc(exam.domainTitle) + '</div><div class="panel">';
+    var listed = exam.domains ? s.domains : s.domains.filter(function (d) { return d.started; });
+    listed.forEach(function (d) {
+      var cls = scoreClass(d.score);
+      html += '<div class="topic"><div class="row"><span>' + esc(d.name) + '</span>' +
+        '<b class="' + cls + '">' + Core.pct(d.score) + '</b></div>' +
+        '<div class="bar"><i class="bg-' + cls + '" style="width:' + Math.max(2, d.score * 100).toFixed(0) + '%"></i></div>' +
+        (d.weight ? '<div class="muted small sub">' + esc(d.weight) + ' of the exam</div>' : '') + '</div>';
+    });
+    var untouched = exam.domains ? [] : s.domains.filter(function (d) { return !d.started; });
+    if (!listed.length) html += '<p class="muted">Nothing studied yet.</p>';
+    if (untouched.length) {
+      html += '<p class="muted small">Not started: ' +
+        esc(untouched.map(function (d) { return d.name; }).join(', ')) + '</p>';
+    }
+    return html + '</div>';
+  }
+
+  // Score over time as a single line, with the goal as a dashed reference.
+  function trendChart(t) {
+    var W = 320, H = 132, L = 6, R = 40, T = 12, B = 22;
+    var x0 = t.series[0].day, x1 = Math.max(t.today, x0 + 7);
+    var top = Math.min(1, Math.max(t.goal, t.series.reduce(function (m, p) { return Math.max(m, p.s); }, 0)) * 1.12);
+    function x(day) { return L + (day - x0) / (x1 - x0) * (W - L - R); }
+    function y(v) { return T + (1 - v / top) * (H - T - B); }
+    var path = t.series.map(function (p, i) { return (i ? 'L' : 'M') + x(p.day).toFixed(1) + ' ' + y(p.s).toFixed(1); }).join(' ');
+    var end = t.series[t.series.length - 1];
+    var dots = t.series.length <= 31 ? t.series.slice(1).map(function (p) {
+      return '<circle class="trend-dot" cx="' + x(p.day).toFixed(1) + '" cy="' + y(p.s).toFixed(1) + '" r="3.5">' +
+        '<title>' + Core.dayLabel(p.day) + ': ' + Core.pct(p.s) + '</title></circle>';
+    }).join('') : '';
+    var gy = y(t.goal).toFixed(1), ey = y(end.s);
+    // Keep the two right-hand labels from colliding.
+    var labelY = Math.abs(ey - gy) < 13 ? (ey > gy ? +gy + 13 : +gy - 13) : ey;
+    return '<svg class="trend" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Overall score over time, now ' +
+      Core.pct(end.s) + ' against a goal of ' + Core.pct(t.goal) + '">' +
+      '<line class="trend-base" x1="' + L + '" y1="' + y(0) + '" x2="' + (W - R) + '" y2="' + y(0) + '"/>' +
+      '<line class="trend-goal" x1="' + L + '" y1="' + gy + '" x2="' + (W - R) + '" y2="' + gy + '"/>' +
+      '<text class="trend-text" x="' + (W - R + 6) + '" y="' + (+gy + 4) + '">Goal</text>' +
+      '<path class="trend-line" d="' + path + '"/>' + dots +
+      '<circle class="trend-end" cx="' + x(end.day).toFixed(1) + '" cy="' + ey.toFixed(1) + '" r="5"/>' +
+      '<text class="trend-text strong" x="' + (W - R + 6) + '" y="' + (labelY + 4).toFixed(1) + '">' + Core.pct(end.s) + '</text>' +
+      '<text class="trend-text" x="' + L + '" y="' + (H - 5) + '">Start</text>' +
+      '<text class="trend-text" x="' + (W - R) + '" y="' + (H - 5) + '" text-anchor="end">' +
+      (x1 === t.today ? 'Today' : Core.dayLabel(x1)) + '</text></svg>';
+  }
+
+  function rateHTML(s) {
+    var t = Core.trend(progress, s, content, Date.now());
+    var goal = Core.pct(t.goal);
+    var html = '<div class="label section">Rate of improvement</div><div class="panel">';
+    var status = {
+      atgoal: ['good', 'At goal', 'You have reached the ' + goal + ' goal. Keep reviewing to hold it.'],
+      ahead: ['good', 'On pace', 'You are improving faster than the target rate.'],
+      behind: ['bad', 'Behind pace', 'Raise your rate by ' + points(t.targetRate - (t.rate || 0)).replace('+', '') + ' points a week to hit the target.'],
+      'new': ['muted', 'Just started', t.started ? 'Your weekly rate appears after two days of history.'
+                                               : 'Study in Learn to start measuring your rate.']
+    }[t.status];
+    html += '<div class="metrics rate">' +
+      '<div><b>' + (t.rate === null ? '--' : points(t.rate)) + '</b><span>Your rate, points/week</span></div>' +
+      '<div><b>' + (t.gap > 0 ? points(t.targetRate) : '0.0') + '</b><span>Target rate, points/week</span></div></div>' +
+      '<p class="pace"><b class="' + status[0] + '">' + status[1] + '.</b> ' + esc(status[2]) + '</p>';
+    if (t.started) html += trendChart(t);
+
+    function row(label, value) { return '<div class="row stat"><span>' + label + '</span><b>' + value + '</b></div>'; }
+    html += '<hr>';
+    if (t.rate !== null) html += row('Measured over', 'last ' + t.span + ' days');
+    html += row('Today', points(t.todayGain) + ' points, ' + t.todayItems + (t.todayItems === 1 ? ' item' : ' items'));
+    if (t.gap > 0) {
+      html += row('Reach ' + goal + ' at your rate', t.projectedDay ? esc(Core.dayLabel(t.projectedDay)) : (t.rate === null ? 'Not enough data' : 'Not at this rate'));
+      html += row('Target date', esc(Core.dayLabel(t.targetDay)) + ' (' + t.daysLeft + ' days)');
+    }
+    html += row('Study days, last 7', t.studyDays7 + ' of 7');
+    html += row('Items per study day', t.studyDays7 ? Math.round(t.itemsPerStudyDay) : '--');
+    html += row('Gain per 100 items', t.gainPer100 === null ? '--' : points(t.gainPer100) + ' points');
+    if (t.lever && t.gap > 0) html += row('Most room to gain', esc(t.lever.name));
+    html += '</div><p class="muted small">Points are percentage points of your overall score. ' +
+      (t.hasExamDate ? 'The target rate gets you to ' + goal + ' by your exam date.'
+        : (t.examPassed ? 'Your exam date has passed. ' : '') +
+          'The target rate assumes an 8-week plan. Set your exam date in Settings for an exact target.') + '</p>';
+    return html;
   }
 
   function analyticsHTML() {
     var s = Core.summarize(progress, content, Date.now());
-    var html = ringHTML(s.score) +
+    var html = '<div class="label section first">Overall</div>' + ringHTML(s.score) +
       '<p class="next">' + esc(s.hasData ? s.nextStep.replace('Keep going in the Qstream.', 'Keep going in Learn.').replace('Learn a new batch.', 'Keep going in Learn.') : 'Answer questions and review flashcards in Learn to build your score.') + '</p>' +
       '<div class="metrics">' +
       '<div><b>' + Core.pct(s.questionScore) + '</b><span>Questions ' + s.questionsSeen + '/' + s.questionsTotal + '</span></div>' +
       '<div><b>' + Core.pct(s.cardScore) + '</b><span>Cards ' + s.cardsSeen + '/' + s.cardsTotal + '</span></div>' +
       '<div><b>' + s.cardsDue + '</b><span>Due now</span></div></div>';
+
+    html += domainsHTML(s) + rateHTML(s);
     if (!s.hasData) return { main: html };
 
     html += '<div class="label section">Insights</div><div class="panel">' +
       s.insights.map(function (line) { return '<p>' + esc(line) + '</p>'; }).join('') + '</div>';
-
-    html += '<div class="label section">Topics, weakest first</div><div class="panel">';
-    s.topics.filter(function (t) { return t.started; }).forEach(function (t) {
-      var cls = scoreClass(t.score);
-      html += '<div class="topic"><div class="row"><span>' + esc(t.topic) + '</span>' +
-        '<b class="' + cls + '">' + Core.pct(t.score) + '</b></div>' +
-        '<div class="bar"><i class="bg-' + cls + '" style="width:' + Math.max(2, t.score * 100).toFixed(0) + '%"></i></div></div>';
-    });
-    var untouched = s.topics.filter(function (t) { return !t.started; });
-    if (untouched.length) {
-      html += '<p class="muted small">Not started: ' +
-        esc(untouched.map(function (t) { return t.topic; }).join(', ')) + '</p>';
-    }
-    html += '</div>';
 
     if (s.missed.length) {
       html += '<div class="label section">Review manually</div><div class="panel">';
@@ -270,14 +372,19 @@
       });
       html += '</div>';
     }
-    return { main: html };
+    return { main: html, side: exam.name };
   }
 
   // ---- Settings & login --------------------------------------------------
 
   function settingsHTML() {
     return {
-      main: '<div class="label section">Account</div><div class="panel">' +
+      main: '<div class="label section first">Focus exam</div><div class="panel">' +
+        '<div class="exam">' + esc(exam.name) + '</div><p class="muted small">' + esc(exam.full) + '</p><hr>' +
+        '<label class="row"><span>Exam date</span><input type="date" data-field="examdate" value="' +
+        esc(progress.examDate || '') + '"></label></div>' +
+        '<p class="muted small">Learn and Analytics follow your focus exam. The exam date sets your target rate in Analytics.</p>' +
+        '<div class="label section">Account</div><div class="panel">' +
         '<div class="row"><span>Signed in as</span><b>' + esc(user) + '</b></div><hr>' +
         '<button class="link" data-action="signout">Sign out</button></div>' +
         '<p class="muted small">Progress is saved in this browser on this device. Use the same browser each time, and avoid private browsing.</p>' +
@@ -307,9 +414,8 @@
     var account = USERS.filter(function (u) { return u.name === login.selected; })[0];
     if (!input || !account) return;
     if (Core.sha256('absite.v1:' + input.value) === account.hash) {
-      user = account.name;
+      setUser(account);
       store('absite.user', user);
-      loadProgress();
       login = { selected: null, failed: false };
       startSession();
     } else {
@@ -328,7 +434,7 @@
   var TABS = [['learn', 'Learn'], ['analytics', 'Analytics'], ['settings', 'Settings']];
 
   function render(keepScroll) {
-    if (!content) { app.innerHTML = '<p class="empty">Loading...</p>'; return; }
+    if (!library) { app.innerHTML = '<p class="empty">Loading...</p>'; return; }
     if (!user) {
       app.innerHTML = loginHTML();
       var input = document.getElementById('passcode');
@@ -365,7 +471,7 @@
       case 'reveal': if (learn.kind !== 'c' || learn.revealed) return; learn.revealed = true; keepScroll = true; break;
       case 'know': answerCard(true); break;
       case 'dontknow': answerCard(false); break;
-      case 'signout': user = null; store('absite.user', null); progress = Core.emptyProgress(); break;
+      case 'signout': user = null; exam = null; content = null; store('absite.user', null); progress = Core.emptyProgress(); break;
       default: return;
     }
     render(keepScroll);
@@ -414,6 +520,13 @@
     render(learn.kind === 'c' && learn.revealed);
   });
 
+  app.addEventListener('change', function (event) {
+    if (!user || event.target.getAttribute('data-field') !== 'examdate') return;
+    var value = event.target.value;
+    if (/^\d{4}-\d{2}-\d{2}$/.test(value)) progress.examDate = value; else delete progress.examDate;
+    save();
+  });
+
   app.addEventListener('submit', function (event) {
     event.preventDefault();
     unlock();
@@ -430,12 +543,18 @@
   }
 
   render();
-  Promise.all([loadJSON('content/questions.json'), loadJSON('content/cards.json')]).then(function (data) {
-    content = { questions: data[0], cards: data[1] };
+  var examIds = Object.keys(EXAMS);
+  Promise.all(examIds.map(function (id) {
+    return Promise.all(EXAMS[id].files.map(loadJSON));
+  })).then(function (data) {
+    library = {};
+    examIds.forEach(function (id, i) {
+      library[id] = { questions: data[i][0], cards: data[i][1], goal: EXAMS[id].goal, domains: EXAMS[id].domains };
+    });
     var saved = store('absite.user');
-    if (saved && USERS.some(function (u) { return u.name === saved; })) {
-      user = saved;
-      loadProgress();
+    var account = USERS.filter(function (u) { return u.name === saved; })[0];
+    if (account) {
+      setUser(account);
       startSession();
     }
     render();

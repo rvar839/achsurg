@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Builds the app's content JSON from tools/questions.py and tools/cards.py.
+"""Builds the app's content JSON from tools/questions.py and tools/cards.py (ABSITE, both apps)
+and tools/cdip_questions.py and tools/cdip_cards.py (CDIP, web app only).
 
 Usage: python3 tools/build_content.py
 """
@@ -12,6 +13,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from cards import CARDS  # noqa: E402
 from questions import QUESTIONS  # noqa: E402
+from cdip_cards import CARDS as CDIP_CARDS  # noqa: E402
+from cdip_questions import QUESTIONS as CDIP_QUESTIONS  # noqa: E402
 
 OUT = Path(__file__).resolve().parent.parent / "Absite" / "Resources" / "Content"
 CLOZE = re.compile(r"\{\{.+?\}\}")
@@ -117,6 +120,54 @@ def build_cards():
     return out
 
 
+# The five AHIMA CDIP exam domains (content outline effective 06/01/2023), in exam order.
+CDIP_DOMAINS = [
+    "Clinical Coding Practice",
+    "Education and Leadership Development",
+    "Record Review & Document Clarification",
+    "CDI Metrics & Statistics",
+    "Compliance",
+]
+
+
+def build_cdip():
+    """CDIP content for the web app. Each item's topic is its exam domain."""
+    assert list(CDIP_CARDS) == CDIP_DOMAINS, "CDIP card domains must match the exam outline"
+    questions = []
+    for i, q in enumerate(CDIP_QUESTIONS, start=1):
+        assert q["topic"] in CDIP_DOMAINS, q["stem"]
+        assert 0 <= q["answer"] < len(q["choices"]), q["stem"]
+        assert CLOZE.search(q["card"]["text"]), q["stem"]
+        order = list(range(len(q["choices"])))
+        random.Random(i * 613).shuffle(order)
+        questions.append({
+            "id": f"cq{i:03d}",
+            "topic": q["topic"],
+            "domain": q["topic"],
+            "stem": q["stem"],
+            "choices": [q["choices"][j] for j in order],
+            "answer": order.index(q["answer"]),
+            "explanation": q["explanation"],
+            "card": with_points(q["card"]),
+        })
+    cards = []
+    for n, domain in enumerate(CDIP_DOMAINS, start=1):
+        for i, (text, extra) in enumerate(CDIP_CARDS[domain], start=1):
+            assert CLOZE.search(text), text
+            cards.append(with_points({"id": f"cdip-d{n}-{i:03d}", "topic": domain, "domain": domain,
+                                      "text": text, "extra": extra}))
+    ids = [x["id"] for x in questions + cards]
+    assert len(ids) == len(set(ids)), "duplicate CDIP ids"
+    folder = OUT.parents[2] / "web" / "content"
+    (folder / "cdip-questions.json").write_text(json.dumps(questions, indent=1, ensure_ascii=False) + "\n")
+    (folder / "cdip-cards.json").write_text(json.dumps(cards, indent=1, ensure_ascii=False) + "\n")
+    positions = [q["answer"] for q in questions]
+    print(f"CDIP: {len(questions)} questions, {len(cards)} cards")
+    for domain in CDIP_DOMAINS:
+        print("  ", domain, sum(q["topic"] == domain for q in questions), len(CDIP_CARDS[domain]))
+    print("CDIP answer positions:", {p: positions.count(p) for p in sorted(set(positions))})
+
+
 def main():
     questions, cards = build_questions(), build_cards()
     ids = [x["id"] for x in questions + cards]
@@ -133,6 +184,7 @@ def main():
     positions = [q["answer"] for q in questions]
     print(f"{len(questions)} questions, {len(cards)} cards, {len(CARDS)} topics")
     print("answer positions:", {p: positions.count(p) for p in sorted(set(positions))})
+    build_cdip()
 
 
 if __name__ == "__main__":
