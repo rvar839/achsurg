@@ -475,7 +475,15 @@
 
   app.addEventListener('click', function (event) {
     var el = event.target.closest('[data-action]');
-    if (!el) return;
+    if (!el) {
+      // An unrevealed flashcard: a tap anywhere above the answer buttons shows the answer.
+      if (user && !qst && tab === 'learn' && learn.kind === 'c' && !learn.revealed &&
+          !event.target.closest('nav, button')) {
+        learn.revealed = true;
+        render(true);
+      }
+      return;
+    }
     var action = el.getAttribute('data-action');
     var keepScroll = false;
     if (qst && action !== 'signout') {
