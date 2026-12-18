@@ -241,7 +241,7 @@
     }
     if (s.weak.length) return 'Weakest area: ' + s.weak[0].topic + '. Do its questions and cards next.';
     if (s.questionsSeen < s.questionsTotal) {
-      return (s.questionsTotal - s.questionsSeen) + ' questions not yet attempted. Keep going in the Qbank.';
+      return (s.questionsTotal - s.questionsSeen) + ' questions not yet attempted. Keep going in the Qstream.';
     }
     if (s.cardsSeen < s.cardsTotal) {
       return (s.cardsTotal - s.cardsSeen) + ' flashcards not yet started. Learn a new batch.';
@@ -259,7 +259,7 @@
       if (s.questionScore > s.cardScore + 0.15) {
         out.push('Questions are ahead of flashcards. More spaced repetition will lift the score fastest.');
       } else if (s.cardScore > s.questionScore + 0.15) {
-        out.push('Flashcards are ahead of questions. More Qbank practice will lift the score fastest.');
+        out.push('Flashcards are ahead of questions. More Qstream practice will lift the score fastest.');
       }
     }
 

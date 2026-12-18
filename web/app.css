@@ -72,7 +72,7 @@ nav button.on { color: var(--accent); font-weight: 600; }
 .empty h2 { color: var(--text); margin: 0 0 8px; font-size: 22px; }
 .empty .btn { margin-top: 22px; }
 
-/* Qbank */
+/* Qstream */
 .stem { margin: 16px 0 18px; line-height: 1.6; }
 .choices { display: grid; gap: 10px; margin-bottom: 18px; }
 .choice {

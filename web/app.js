@@ -237,7 +237,7 @@
   function analyticsHTML() {
     var s = Core.summarize(progress, content, Date.now());
     var html = ringHTML(s.score) +
-      '<p class="next">' + esc(s.hasData ? s.nextStep.replace('Keep going in the Qbank.', 'Keep going in Learn.').replace('Learn a new batch.', 'Keep going in Learn.') : 'Answer questions and review flashcards in Learn to build your score.') + '</p>' +
+      '<p class="next">' + esc(s.hasData ? s.nextStep.replace('Keep going in the Qstream.', 'Keep going in Learn.').replace('Learn a new batch.', 'Keep going in Learn.') : 'Answer questions and review flashcards in Learn to build your score.') + '</p>' +
       '<div class="metrics">' +
       '<div><b>' + Core.pct(s.questionScore) + '</b><span>Questions ' + s.questionsSeen + '/' + s.questionsTotal + '</span></div>' +
       '<div><b>' + Core.pct(s.cardScore) + '</b><span>Cards ' + s.cardsSeen + '/' + s.cardsTotal + '</span></div>' +
